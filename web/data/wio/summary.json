@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "months": [
   "2023-07",
   "2023-08",
@@ -43,7 +43,7 @@
   "2026-10",
   "2026-11"
  ],
- "collected": "2026-11-28",
+ "collected": "2026-11-29",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -68,21 +68,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=io.wio.retail",
   "store_rating": {
    "ios": {
-    "avg": 4.79853,
-    "count": 7187,
-    "version": "1.77.0"
+    "avg": 4.798580000000001,
+    "count": 7194,
+    "version": "1.77.1"
    },
    "android": {
-    "avg": 4.60241,
-    "count": 6302,
-    "reviews": 559,
+    "avg": 4.6062055,
+    "count": 6308,
+    "reviews": 560,
     "version": "1.77.0",
     "histogram": [
-     424,
+     421,
      13,
      120,
-     515,
-     5223
+     511,
+     5238
     ],
     "installs": "500,000+"
    }
@@ -92,14 +92,14 @@
     "all": {
      "trackName": "Wio Personal",
      "sellerName": "WIO BANK P.J.S.C",
-     "averageUserRating": 4.79853,
-     "userRatingCount": 7187,
-     "version": "1.77.0",
-     "currentVersionReleaseDate": "2026-11-20T08:51:50Z",
+     "averageUserRating": 4.79858,
+     "userRatingCount": 7194,
+     "version": "1.77.1",
+     "currentVersionReleaseDate": "2026-11-29T07:18:34Z",
      "releaseDate": "2023-07-25T07:00:00Z",
      "minimumOsVersion": "16.0",
      "contentAdvisoryRating": "4+",
-     "fileSizeBytes": "463623168",
+     "fileSizeBytes": "464210944",
      "genres": [
       "Finance",
       "Lifestyle"
@@ -110,20 +110,20 @@
    "android": {
     "all": {
      "title": "Wio Personal",
-     "score": 4.60241,
-     "ratings": 6302,
-     "reviews": 559,
+     "score": 4.6062055,
+     "ratings": 6308,
+     "reviews": 560,
      "histogram": [
-      424,
+      421,
       13,
       120,
-      515,
-      5223
+      511,
+      5238
      ],
      "version": "1.77.0",
      "installs": "500,000+",
      "released": "Apr 16, 2023",
-     "updated": 1795104097,
+     "updated": 1795780458,
      "developer": "Wio Bank PJSC",
      "genre": "Finance"
     }
@@ -131,26 +131,26 @@
   }
  },
  "totals": {
-  "all": 1338,
-  "ios": 498,
-  "android": 840,
+  "all": 1340,
+  "ios": 499,
+  "android": 841,
   "first": "2023-07-25",
-  "last": "2026-11-26",
-  "avg": 3.42,
-  "avg_ios": 3.19,
+  "last": "2026-11-27",
+  "avg": 3.43,
+  "avg_ios": 3.2,
   "avg_android": 3.56,
   "hist": [
    430,
    64,
    58,
-   80,
-   706
+   81,
+   707
   ],
   "hist_ios": [
    184,
    28,
    28,
-   23,
+   24,
    235
   ],
   "hist_android": [
@@ -158,17 +158,17 @@
    36,
    30,
    57,
-   471
+   472
   ],
   "sentiment": {
+   "positive": 812,
    "negative": 497,
-   "positive": 810,
    "neutral": 31
   },
   "langs": [
    [
     "en",
-    1228
+    1230
    ],
    [
     "ar",
@@ -202,7 +202,7 @@
   "storefronts_ios": [
    [
     "ae",
-    295
+    296
    ],
    [
     "in",
@@ -249,7 +249,7 @@
     5
    ]
   ],
-  "with_text": 1338,
+  "with_text": 1340,
   "untagged": 231
  },
  "monthly": {
@@ -816,16 +816,16 @@
    },
    {
     "month": "2026-11",
-    "count": 28,
-    "avg": 3,
+    "count": 30,
+    "avg": 3.1,
     "neg": 13,
-    "pos": 14,
+    "pos": 16,
     "hist": [
      12,
      1,
      2,
-     1,
-     12
+     2,
+     13
     ]
    }
   ],
@@ -1392,15 +1392,15 @@
    },
    {
     "month": "2026-11",
-    "count": 13,
-    "avg": 3.31,
+    "count": 14,
+    "avg": 3.36,
     "neg": 5,
-    "pos": 7,
+    "pos": 8,
     "hist": [
      5,
      0,
      1,
-     0,
+     1,
      7
     ]
    }
@@ -1968,16 +1968,16 @@
    },
    {
     "month": "2026-11",
-    "count": 15,
-    "avg": 2.73,
+    "count": 16,
+    "avg": 2.88,
     "neg": 8,
-    "pos": 7,
+    "pos": 8,
     "hist": [
      7,
      1,
      1,
      1,
-     5
+     6
     ]
    }
   ]
@@ -1986,13 +1986,13 @@
   {
    "key": "usability",
    "label": "Design & usability",
-   "count": 284,
+   "count": 286,
    "negative": 32,
-   "positive": 250,
+   "positive": 252,
    "neutral": 2,
    "avg": 4.47,
-   "ios": 132,
-   "android": 152,
+   "ios": 133,
+   "android": 153,
    "share_of_negative": 0.064,
    "monthly": {
     "ios": [
@@ -2197,9 +2197,9 @@
       0
      ],
      [
-      2,
+      3,
       1,
-      1
+      2
      ]
     ],
     "android": [
@@ -2404,9 +2404,9 @@
       3
      ],
      [
+      2,
       1,
-      1,
-      0
+      1
      ]
     ]
    }
@@ -10660,8 +10660,8 @@
   "count": 1275,
   "android": 819,
   "ios": 456,
-  "rate_android": 0.975,
-  "rate_ios": 0.916,
+  "rate_android": 0.974,
+  "rate_ios": 0.914,
   "median_lag_days": 2,
   "by_year": {
    "2026": 407,
@@ -10674,8 +10674,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 430,
-   "bytes": 255681
+   "count": 432,
+   "bytes": 256435
   },
   {
    "year": "2025",
@@ -10698,6 +10698,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 20172
+  "bytes": 20204
  }
 }

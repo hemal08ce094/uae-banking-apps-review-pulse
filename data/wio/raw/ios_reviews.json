@@ -390,5 +390,19 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14838309542",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 4,
+  "title": "Good fx rates, great UI",
+  "body": "Hello, I like the app and all the services, but you should try to set up a direct withdrawal integration with Deel.com. Revolut and Wise both have one, but Wio doesn’t, which really sucks.",
+  "author": "MusaKhanMirza",
+  "version": "1.77.0",
+  "date": "2026-11-26",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

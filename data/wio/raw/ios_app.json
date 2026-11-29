@@ -1,14 +1,14 @@
 {
  "trackName": "Wio Personal",
  "sellerName": "WIO BANK P.J.S.C",
- "averageUserRating": 4.79853,
- "userRatingCount": 7187,
- "version": "1.77.0",
- "currentVersionReleaseDate": "2026-11-20T08:51:50Z",
+ "averageUserRating": 4.79858,
+ "userRatingCount": 7194,
+ "version": "1.77.1",
+ "currentVersionReleaseDate": "2026-11-29T07:18:34Z",
  "releaseDate": "2023-07-25T07:00:00Z",
  "minimumOsVersion": "16.0",
  "contentAdvisoryRating": "4+",
- "fileSizeBytes": "463623168",
+ "fileSizeBytes": "464210944",
  "genres": [
   "Finance",
   "Lifestyle"

@@ -922,5 +922,19 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14838215901",
+  "platform": "ios",
+  "storefront": "us",
+  "rating": 5,
+  "title": "Very easy and supportive",
+  "body": "Highly recommended",
+  "author": "memo taha",
+  "version": "9.23.0",
+  "date": "2026-11-26",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]
