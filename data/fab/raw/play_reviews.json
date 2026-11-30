@@ -275767,5 +275767,50 @@
   "votes_helpful": 0,
   "votes_total": null,
   "reply": null
+ },
+ {
+  "id": "play-55b9a264-4b06-4bc4-9454-58a618e5d2b3",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good application",
+  "author": "Jonayed Mia",
+  "version": "3.7.96",
+  "date": "2026-11-29",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-2b7c625b-ddf9-4e9d-bcf7-1cfafa7ba1eb",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good experience",
+  "author": "Raja Gupta",
+  "version": "3.7.96",
+  "date": "2026-11-29",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-9597845e-005b-4676-a912-2c244c7be1a3",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "احسن تجربة مع بنك أبوظبي الأول",
+  "author": "Blouetone Blouetone",
+  "version": "3.7.79",
+  "date": "2026-11-28",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
  }
 ]

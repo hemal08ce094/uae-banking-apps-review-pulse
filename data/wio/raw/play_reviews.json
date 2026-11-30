@@ -15069,6 +15069,27 @@
   "date": "2026-11-27",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Thank you.",
+   "date": "2026-11-30"
+  }
+ },
+ {
+  "id": "play-ba881c57-0b16-40f8-892c-169dbca0e68e",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "i need a loan",
+  "author": "Yubraj Magar",
+  "version": "",
+  "date": "2026-11-29",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Yubraj. You can apply for a loan directly through your Wio Personal app.",
+   "date": "2026-11-30"
+  }
  }
 ]
