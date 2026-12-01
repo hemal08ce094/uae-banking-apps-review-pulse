@@ -146162,7 +146162,7 @@
   "author": "swapnil pande",
   "version": "1.63",
   "date": "2026-11-27",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "We're sorry to hear this. We'd like to better understand what went wrong so we can make it right. Please email us at appreview@adcb.com from your registered email address and please add N000002535 to the subject. M.A",
@@ -147211,6 +147211,418 @@
   "votes_helpful": 0,
   "votes_total": null,
   "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-68831297-146d-4e1d-8b1a-193b68eb1df7",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "GOOD",
+  "author": "Mohamed Farzis",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-aa3e4ed6-63ff-4d62-841f-7ef687d6d00d",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Horrible. I cannot log as the old app is not working anymore",
+  "author": "Cheap Imobiliare",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi, please open Settings on your Android device, then go to Accessibility. Select Installed Services or Accessibility Services and disable any active accessibility services. After that, reopen the ADCB Mobile Banking App and try logging in again. M.J",
+   "date": "2026-12-01"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-f763f661-08d8-4f72-b239-b0147eaa2887",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Nice and convenient 😊",
+  "author": "Martin Owomugisha",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. M.J",
+   "date": "2026-12-01"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-5796b055-6301-4915-95a5-1aae5c65053e",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "excellent",
+  "author": "TERESA JARILLO",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. M.J",
+   "date": "2026-12-01"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-4526dea0-abb4-4882-ad6f-96517f9fac21",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "nice",
+  "author": "Rajesh",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. M.J",
+   "date": "2026-12-01"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-fe955044-1073-4151-b7d5-fe268ef2f4e6",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good",
+  "author": "UAE Frames",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. M.J",
+   "date": "2026-12-01"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-bac1b5b1-a4af-4925-bc69-3e3e473886fa",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "worst experience app is freezing very badly in my honor v3 fold I have to open fold every second to do a transaction.",
+  "author": "Jeevan John",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi, please open Settings on your Android device, then go to Accessibility. Select Installed Services or Accessibility Services and disable any active accessibility services. After that, reopen the ADCB Mobile Banking App and try logging in again. M.J",
+   "date": "2026-12-01"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-29ced511-4d5f-4b01-b017-c47badc3be2b",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "satisfied services",
+  "author": "Carmela Nengasca Hapitan",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-009daee0-ddda-4456-a743-261af9e44c3b",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 4,
+  "title": "",
+  "body": "good 👍",
+  "author": "Muhammad Ameer",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. M.J",
+   "date": "2026-12-01"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-82a8853d-638c-4ed2-b27c-27d9e1399991",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "worst app..keep giving error",
+  "author": "Vijayakumar Pandiyan",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi, please open Settings on your Android device, then go to Accessibility. Select Installed Services or Accessibility Services and disable any active accessibility services. After that, reopen the ADCB Mobile Banking App and try logging in again. M.J",
+   "date": "2026-12-01"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-5d901826-e9ea-4ab7-91b7-26d9a667ddbf",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "app is still not working",
+  "author": "Sajit M",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi, please open Settings on your Android device, then go to Accessibility. Select Installed Services or Accessibility Services and disable any active accessibility services. After that, reopen the ADCB Mobile Banking App and try logging in again. M.J",
+   "date": "2026-12-01"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-8ff466e7-2311-4ebf-abb5-be7579696643",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "new application is very slow.",
+  "author": "Muhammad Zahed",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. M.J",
+   "date": "2026-12-01"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-28ec39b6-4b90-4d39-881b-1582c8f9cfba",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good",
+  "author": "Ravi adhikari",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. M.J",
+   "date": "2026-12-01"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-99dc21b6-1a60-4ac9-b7a4-ff70dc7a2945",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "when Update n modify this app. pls Ensure with easily handle with the own users type and one thing we send the money for any app via pls transfer the money for app quickly lot of time money sending process is we do more n more times It's difficult so pls consider with us Another all our app is very very safe n good",
+  "author": "Sakthi Ctpilliask",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. M.J",
+   "date": "2026-12-01"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-ef97c312-11fd-4691-bfd8-c4c45dfcb076",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "App not opening with one try.. sometimes biometric option is not responding at all 🙂",
+  "author": "BABI Dubai DXB",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi, please open Settings on your Android device, then go to Accessibility. Select Installed Services or Accessibility Services and disable any active accessibility services. After that, reopen the ADCB Mobile Banking App and try logging in again. M.J",
+   "date": "2026-12-01"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-2c4a72c3-22cf-4f80-99dd-f07c10ee8efb",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "fast and easy",
+  "author": "Tamerat Teshome",
+  "version": "1.62",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. M.A",
+   "date": "2026-11-30"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-7006d523-9982-4bed-85a4-2ffefe380d71",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Fantastuc service",
+  "author": "Nabil Mohd",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. M.A",
+   "date": "2026-11-30"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-f35b9450-c88e-44a2-8123-f34ac78c7afe",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Very good",
+  "author": "Ashok Chaulagain",
+  "version": "1.63",
+  "date": "2026-11-29",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. M.A",
+   "date": "2026-11-30"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-5a5fb0fc-9a85-4a14-887c-0002b2a1d6c3",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "excellent",
+  "author": "Salam Abdulla",
+  "version": "1.63",
+  "date": "2026-11-29",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. M.A",
+   "date": "2026-11-30"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-f91ecd37-36fb-4629-8a1e-075cae9c1c23",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "GOOD APP LOVELY",
+  "author": "Kasun Gayanath",
+  "version": "1.63",
+  "date": "2026-11-29",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. M.A",
+   "date": "2026-11-30"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-1fc42870-9716-496f-9df1-31d8268a942d",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "best service",
+  "author": "Asif Tyagi",
+  "version": "1.63",
+  "date": "2026-11-29",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "So glad to hear you're having a good experience! We're always here to make it even better M.A",
+   "date": "2026-11-30"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-1b776d57-df1a-42f7-b6b9-b7cd2f39e9a5",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "ممتاذ",
+  "author": "Naser Hamada",
+  "version": "1.63",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. M.J",
+   "date": "2026-12-01"
+  },
   "generation": "new"
  }
 ]

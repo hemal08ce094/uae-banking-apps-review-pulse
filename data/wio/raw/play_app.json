@@ -1,16 +1,16 @@
 {
  "title": "Wio Personal",
- "score": 4.6072288,
- "ratings": 6312,
+ "score": 4.6119046,
+ "ratings": 6318,
  "reviews": 561,
  "histogram": [
-  424,
+  419,
   13,
   120,
-  485,
-  5262
+  480,
+  5278
  ],
- "version": "1.77.0",
+ "version": "1.77.1",
  "installs": "500,000+",
  "released": "Apr 16, 2023",
  "updated": 1795780458,

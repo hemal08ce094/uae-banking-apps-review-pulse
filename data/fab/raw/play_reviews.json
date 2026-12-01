@@ -266673,10 +266673,10 @@
   "lang": "ru",
   "rating": 1,
   "title": "",
-  "body": "Card spending limits not working properly. Fix it.",
+  "body": "Card spending limits not working after midnight same as app is not opening till morning",
   "author": "Daliana Lady",
-  "version": "3.7.93",
-  "date": "2026-11-11",
+  "version": "3.7.96",
+  "date": "2026-11-29",
   "votes_helpful": 0,
   "votes_total": null,
   "reply": {
@@ -274866,10 +274866,10 @@
   "lang": "en",
   "rating": 1,
   "title": "",
-  "body": "since a very log update, no longer able to log in. constantly scanning EID, then nothing.",
+  "body": "since a very log update, no longer able to log in. constantly scanning EID, then nothing. Told to contact KYC refresh, did so and they told me to contact customer support. customer support no use. telling me to visit branch. locked from my account no warning, no help what so ever.",
   "author": "Andrew Beaton",
   "version": "3.7.96",
-  "date": "2026-11-18",
+  "date": "2026-11-30",
   "votes_helpful": 0,
   "votes_total": null,
   "reply": {
@@ -275641,7 +275641,7 @@
   "author": "Muhammad Sarfraz",
   "version": "3.7.96",
   "date": "2026-11-27",
-  "votes_helpful": 0,
+  "votes_helpful": 3,
   "votes_total": null,
   "reply": {
    "body": "Dear Muhammad, we appreciate your feedback and want to help resolve your concerns. Kindly write to us using the ‘Email us’ option under ‘Help & Support’ in the app. This will help us understand the issue better and provide a relevant solution.",
@@ -275751,7 +275751,10 @@
   "date": "2026-11-28",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Mudasser, we appreciate your positive feedback and are happy to hear you're enjoying the app. Thank you for sharing your experience.",
+   "date": "2026-12-01"
+  }
  },
  {
   "id": "play-840223b9-8197-4717-941c-2f19ca4f118c",
@@ -275766,7 +275769,10 @@
   "date": "2026-11-27",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Siddeg, thank you for your positive feedback. We truly appreciate your support and are glad you enjoy the app.",
+   "date": "2026-12-01"
+  }
  },
  {
   "id": "play-55b9a264-4b06-4bc4-9454-58a618e5d2b3",
@@ -275781,7 +275787,10 @@
   "date": "2026-11-29",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Jonayed, we're happy to hear you're enjoying the app. Thank you for your feedback.",
+   "date": "2026-12-01"
+  }
  },
  {
   "id": "play-2b7c625b-ddf9-4e9d-bcf7-1cfafa7ba1eb",
@@ -275796,7 +275805,10 @@
   "date": "2026-11-29",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Raja, thank you for sharing your positive experience. We appreciate your support.",
+   "date": "2026-12-01"
+  }
  },
  {
   "id": "play-9597845e-005b-4676-a912-2c244c7be1a3",
@@ -275811,6 +275823,45 @@
   "date": "2026-11-28",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "عميلنا العزيز، شكراً لك على ملاحظاتك القيّمة. يسعدنا أن نعلم أنك تستمتع بتجربتك معنا",
+   "date": "2026-12-01"
+  }
+ },
+ {
+  "id": "play-bcd68a86-8de7-4eee-86a3-bdc649f14035",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Thank you 😊 FAB.",
+  "author": "CHOCHO",
+  "version": "3.7.96",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer, we truly appreciate your positive review. Thank you for your support.",
+   "date": "2026-12-01"
+  }
+ },
+ {
+  "id": "play-ec446722-669a-41b3-9874-49ecc17e9434",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 3,
+  "title": "",
+  "body": "نزلت التطبيق عشان اشترك بعرض الاموال الجديدة وفتح حساب isave ولكن لم اجد هذا الحساب ووجدت حساب التوفير العادي فماذا افعل؟ إذا فتحت حساب التوفير اللي بالتطبيق هل سأكون مؤهل لربح نفس الارباح بحساب isave علماً انه حساب التوفير اللي بالتطبيق بدون ارباح تذكر ، والأرباح 0.02% بينما الأرباح المذكورة بأعلانات البنك اكثر من 5%",
+  "author": "الشاعر",
+  "version": "3.7.96",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "عميلنا العزيز، شكراً لتواصلك معنا. لفتح حساب \"توفيري\"، يلزمك أولاً فتح حساب جاري أو حساب توفير لدى بنك أبوظبي الأول. وبعد ذلك، يمكنك فتح حساب \"توفيري\" فوراً عبر التطبيق",
+   "date": "2026-12-01"
+  }
  }
 ]

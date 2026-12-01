@@ -1020,5 +1020,33 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14852829054",
+  "platform": "ios",
+  "storefront": "in",
+  "rating": 5,
+  "title": "Best",
+  "body": "Fast service",
+  "author": "Rafeek Annath",
+  "version": "9.23.0",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14851665646",
+  "platform": "ios",
+  "storefront": "ph",
+  "rating": 5,
+  "title": "Can’t open the app on my phone",
+  "body": "Please support to open the app on my mobile \nI can’t open it and it’s a problem for my online transaction are hold all",
+  "author": "ramc4879",
+  "version": "9.23.0",
+  "date": "2026-11-29",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

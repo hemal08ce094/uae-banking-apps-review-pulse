@@ -2308,5 +2308,47 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14848985868",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 3,
+  "title": "تعديل",
+  "body": "اتمنى تعديل البرنامج في تسريع المعامله لان يعلق وااايد",
+  "author": "Hmood69960",
+  "version": "3.0.02",
+  "date": "2026-11-29",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14848605780",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 2,
+  "title": "Can’t Set monthly limits on CC",
+  "body": "The lack of ability to set monthly limits and only daily doesn’t make any sense, there is a need for improvements for better budgets and financial means , also i have a bug which keeps outstanding amount on supplementary cards while it has been all paid , this pose a serious issue",
+  "author": "Mpalestine23",
+  "version": "3.0.02",
+  "date": "2026-11-29",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14848718503",
+  "platform": "ios",
+  "storefront": "eg",
+  "rating": 4,
+  "title": "Registration",
+  "body": "It’s diffeculte to open the app .everytime need password and update it",
+  "author": "Memoo95",
+  "version": "3.0.02",
+  "date": "2026-11-29",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

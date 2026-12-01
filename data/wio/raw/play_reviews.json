@@ -15091,5 +15091,41 @@
    "body": "Hello Yubraj. You can apply for a loan directly through your Wio Personal app.",
    "date": "2026-11-30"
   }
+ },
+ {
+  "id": "play-96f881ff-1b69-4b48-a6eb-165c55db7d52",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "super b",
+  "author": "Anoop Singh",
+  "version": "1.76.1",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you.",
+   "date": "2026-11-30"
+  }
+ },
+ {
+  "id": "play-510622f1-44d1-4ecc-bd2a-e063a1dcfe8c",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good experience",
+  "author": "Hakam Hammoud",
+  "version": "1.77.0",
+  "date": "2026-11-29",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you.",
+   "date": "2026-11-30"
+  }
  }
 ]
