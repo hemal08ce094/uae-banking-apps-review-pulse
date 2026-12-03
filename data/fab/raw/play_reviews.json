@@ -1748,19 +1748,19 @@
  {
   "id": "play-40a4202a-663f-4978-974f-ab3993918eb3",
   "platform": "android",
-  "storefront": "ae",
+  "storefront": "eg",
   "lang": "en",
   "rating": 4,
   "title": "",
-  "body": "نتمنى المزيد من التطوير والتحسين الإلكتروني",
+  "body": "نتمنى من قسم تقنية المعلومات في البنك انه يعملون خاصية تفعيل والغاء تفعيل للبطاقات الائتمانية او الخصم المباشر عن طريق نفس تطبيق البنك بخلاف ما يتم حاليآ من تجميد البطاقات او الغاءها....حيث ان خاصية تفعيل او الغاء التفعيل لأفراد الأسرة او الأشخاص المصرح لهم من قبل صاحب الحساب باستخدام البطاقة يتم عن طريقه هو والتحكم من طرفه بدل التجميد والتبديل بطاقة أخرى بحذف الشخص من القائمة لديه فقط نفس موضوع إضافة اسماء الأشخاص المراد تحويل المبالغ لهم ...أتمنى انه وضحت الفكرة لكم",
   "author": "UAE SHJ",
-  "version": "3.7.79",
-  "date": "2026-10-01",
+  "version": "3.7.96",
+  "date": "2026-12-01",
   "votes_helpful": 0,
   "votes_total": null,
   "reply": {
-   "body": "عميلنا العزيز، شكراً لصبرك. يسعدنا إبلاغك أن معظم خدماتنا المصرفية عبر الهاتف والإنترنت أصبحت متاحة الآن بعد الانقطاع التقني الذي أثر على المنطقة. للاطلاع على قائمة الخدمات المتاحة والمبادرات التي أطلقناها لتسهيل تجربتك، يمكنك زيارة موقعنا www.bankfab.com",
-   "date": "2026-03-11"
+   "body": ".عميلنا العزيز، شكراً على ملاحظاتك، لقد قمنا بتسجيلها وسنشاركها مع الفريق المعني",
+   "date": "2026-11-26"
   }
  },
  {
@@ -233244,10 +233244,10 @@
   "lang": "ar",
   "rating": 1,
   "title": "",
-  "body": "واليوم تاريخ 2025 / 7 / 25 تم زيادت السلفة من قبل البنك والاسباب غير معروفه و زاد القسط و وتم زيادة سنتين شو السبب مادري والمشكله يوم اكلمهم محد يجاوبك لا انصح . فوضت أمري إلى الله. ملاحظة : النجمة لتعليق فقط",
+  "body": "واليوم تاريخ 2025 / 7 / 25 تم زيادت السلفة من قبل البنك والاسباب غير معروفه و زاد القسط و وتم زيادة سنتين شو السبب مادري والمشكله يوم اكلمهم محد يجاوبك لا انصح . فوضت أمري إلى الله. ملاحظة : بعد مرور سنة و 5 أشهر السلفة مانقص منها شي و زادت 100.000 الف وكلمت أكثر من فرع وأكثر من اتصال و أكثر من إيميل ومافي فايدة واليوم تاريخ 2026 / 12 / 01 و للأسف مافي جهة رسمية في الإمارات تحمينا من هذي البنوك . حسبنا الله ونعم الوكيل على كل مسؤل في هذا البنك لا بارك الله فيكم ملاحظة : النجمة لتعليق فقط",
   "author": "الإمارات إسمي",
-  "version": "3.5",
-  "date": "2025-07-25",
+  "version": "3.7.96",
+  "date": "2026-12-01",
   "votes_helpful": 12,
   "votes_total": null,
   "reply": {
@@ -275713,7 +275713,7 @@
   "author": "Ram Mahto",
   "version": "3.7.96",
   "date": "2026-11-26",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "Dear Ram, we appreciate your positive feedback about our app. Thank you for your support.",
@@ -275863,5 +275863,89 @@
    "body": "عميلنا العزيز، شكراً لتواصلك معنا. لفتح حساب \"توفيري\"، يلزمك أولاً فتح حساب جاري أو حساب توفير لدى بنك أبوظبي الأول. وبعد ذلك، يمكنك فتح حساب \"توفيري\" فوراً عبر التطبيق",
    "date": "2026-12-01"
   }
+ },
+ {
+  "id": "play-ccc7b9be-4e98-4094-89fc-6191aa48c099",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "very good",
+  "author": "Ubm UmarZ",
+  "version": "3.7.96",
+  "date": "2026-12-01",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-d22899fb-e8d4-4c05-b7c0-5828d8fd2ef0",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Excellent Banking experience and very easy to use! FAB app perfectly meets my Banking needs. Highly recommended!",
+  "author": "Mohamed Najmal",
+  "version": "3.7.96",
+  "date": "2026-12-01",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Mohamed, thank you for your kind words. We appreciate your support and recommendation.",
+   "date": "2026-12-01"
+  }
+ },
+ {
+  "id": "play-52c0cc6c-7447-4fc0-9daf-feafb708edf2",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "worst app ever I see not login and automatically log out",
+  "author": "Sameerullah S",
+  "version": "3.7.96",
+  "date": "2026-12-01",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Sameerullah, thank you for reaching out. We're sorry to hear you're having trouble logging in. Kindly share your details in a private message on Facebook @FAB or X (formerly Twitter) @FABConnects so that our team can assist you.",
+   "date": "2026-12-01"
+  }
+ },
+ {
+  "id": "play-6e0197ba-2a5d-4ed4-b54a-096566ffb781",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "I'm reting 5 star",
+  "author": "Kajol Sekh",
+  "version": "",
+  "date": "2026-12-01",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Kajol, we appreciate your outstanding support and rating. Thank you!",
+   "date": "2026-12-01"
+  }
+ },
+ {
+  "id": "play-e1a3fe66-218a-4d02-bcdf-9bb0d9212e10",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "بنك جيد",
+  "author": "Bilal Jafar",
+  "version": "3.7.96",
+  "date": "2026-12-01",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
  }
 ]

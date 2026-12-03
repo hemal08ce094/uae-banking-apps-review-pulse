@@ -365994,5 +365994,21 @@
   "votes_total": null,
   "reply": null,
   "generation": "old"
+ },
+ {
+  "id": "play-e467384b-9e48-4f76-aa25-655247bee7d2",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 3,
+  "title": "",
+  "body": "لدي مشكله في فتح التطبيق بيقول لي لازم أحدثه اخر نسخه من التطبيق وبالفعل محدث",
+  "author": "Hassan Mohamed",
+  "version": "21.6.0",
+  "date": "2026-12-01",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "old"
  }
 ]

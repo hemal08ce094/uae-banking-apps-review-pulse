@@ -404,5 +404,33 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14853593427",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "Good banking",
+  "body": "Banking as it should be",
+  "author": "ameer1421",
+  "version": "1.77.1",
+  "date": "2026-11-30",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14857024621",
+  "platform": "ios",
+  "storefront": "ca",
+  "rating": 5,
+  "title": "Seamless & Efficient",
+  "body": "Very impressed with developers and the Organisation’s commitment to provide an absolutely brilliant Mobile App.",
+  "author": "DrBayB",
+  "version": "1.77.1",
+  "date": "2026-12-01",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

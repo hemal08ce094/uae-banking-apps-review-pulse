@@ -1048,5 +1048,33 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14858753871",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "Excellent App, user friendly",
+  "body": "Excellent banking app with a clean, user friendly interface. Easy to navigate and manage everyday banking needs. The overall digital banking experience is smooth, convenient and efficient. Keep up the great work, Mashreq!",
+  "author": "Sathiashi",
+  "version": "9.24.0",
+  "date": "2026-12-01",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14857285424",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "The best UAE BANK",
+  "body": "I love your bank <3 Please give me credit card ^_^",
+  "author": "NikolArnatska",
+  "version": "9.24.0",
+  "date": "2026-12-01",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]
