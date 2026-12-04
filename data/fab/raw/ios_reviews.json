@@ -2462,5 +2462,33 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14861416188",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "Great Mobile Application",
+  "body": "Very useful, convenient and friendly using app",
+  "author": "Art_Camp",
+  "version": "3.0.02",
+  "date": "2026-12-02",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14860744278",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "It is a user friendly app and performs the banking transactions at a convenient speed",
+  "body": "Fantastic Banking App",
+  "author": "MathewThomas123",
+  "version": "3.0.02",
+  "date": "2026-12-01",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

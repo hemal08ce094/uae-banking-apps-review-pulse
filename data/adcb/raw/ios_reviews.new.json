@@ -1963,5 +1963,50 @@
   "votes_total": 0,
   "reply": null,
   "generation": "new"
+ },
+ {
+  "id": "ios-14861837818",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "Swift transfer",
+  "body": "Excellent",
+  "author": "Dars777",
+  "version": "1.63",
+  "date": "2026-12-02",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "ios-14861824126",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 4,
+  "title": "Good",
+  "body": "Good",
+  "author": "124mallu",
+  "version": "1.63",
+  "date": "2026-12-02",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "ios-14861601005",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "ADCB",
+  "body": "So good",
+  "author": "Liptu chando",
+  "version": "1.63",
+  "date": "2026-12-02",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null,
+  "generation": "new"
  }
 ]

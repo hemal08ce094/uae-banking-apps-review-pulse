@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "months": [
   "2023-07",
   "2023-08",
@@ -44,7 +44,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-03",
+ "collected": "2026-12-04",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -69,21 +69,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=io.wio.retail",
   "store_rating": {
    "ios": {
-    "avg": 4.79823,
-    "count": 7216,
-    "version": "1.77.1"
+    "avg": 4.79789,
+    "count": 7219,
+    "version": "1.78.0"
    },
    "android": {
-    "avg": 4.6072288,
-    "count": 6328,
+    "avg": 4.6153846,
+    "count": 6342,
     "reviews": 561,
     "version": "1.77.1",
     "histogram": [
      426,
      15,
-     121,
-     486,
-     5275
+     106,
+     472,
+     5320
     ],
     "installs": "500,000+"
    }
@@ -93,14 +93,14 @@
     "all": {
      "trackName": "Wio Personal",
      "sellerName": "WIO BANK P.J.S.C",
-     "averageUserRating": 4.79823,
-     "userRatingCount": 7216,
-     "version": "1.77.1",
-     "currentVersionReleaseDate": "2026-11-29T07:18:34Z",
+     "averageUserRating": 4.79789,
+     "userRatingCount": 7219,
+     "version": "1.78.0",
+     "currentVersionReleaseDate": "2026-12-03T08:23:03Z",
      "releaseDate": "2023-07-25T07:00:00Z",
      "minimumOsVersion": "16.0",
      "contentAdvisoryRating": "4+",
-     "fileSizeBytes": "464210944",
+     "fileSizeBytes": "466653184",
      "genres": [
       "Finance",
       "Lifestyle"
@@ -111,20 +111,20 @@
    "android": {
     "all": {
      "title": "Wio Personal",
-     "score": 4.6072288,
-     "ratings": 6328,
+     "score": 4.6153846,
+     "ratings": 6342,
      "reviews": 561,
      "histogram": [
       426,
       15,
-      121,
-      486,
-      5275
+      106,
+      472,
+      5320
      ],
      "version": "1.77.1",
      "installs": "500,000+",
      "released": "Apr 16, 2023",
-     "updated": 1795780458,
+     "updated": 1796210271,
      "developer": "Wio Bank PJSC",
      "genre": "Finance"
     }
@@ -132,11 +132,11 @@
   }
  },
  "totals": {
-  "all": 1345,
+  "all": 1346,
   "ios": 501,
-  "android": 844,
+  "android": 845,
   "first": "2023-07-25",
-  "last": "2026-12-01",
+  "last": "2026-12-02",
   "avg": 3.43,
   "avg_ios": 3.2,
   "avg_android": 3.57,
@@ -144,7 +144,7 @@
    430,
    64,
    58,
-   81,
+   82,
    712
   ],
   "hist_ios": [
@@ -158,18 +158,18 @@
    246,
    36,
    30,
-   57,
+   58,
    475
   ],
   "sentiment": {
-   "positive": 817,
+   "positive": 818,
    "negative": 497,
    "neutral": 31
   },
   "langs": [
    [
     "en",
-    1235
+    1236
    ],
    [
     "ar",
@@ -250,7 +250,7 @@
     5
    ]
   ],
-  "with_text": 1345,
+  "with_text": 1346,
   "untagged": 233
  },
  "monthly": {
@@ -831,15 +831,15 @@
    },
    {
     "month": "2026-12",
-    "count": 1,
-    "avg": 5,
+    "count": 2,
+    "avg": 4.5,
     "neg": 0,
-    "pos": 1,
+    "pos": 2,
     "hist": [
      0,
      0,
      0,
-     0,
+     1,
      1
     ]
    }
@@ -2011,15 +2011,15 @@
    },
    {
     "month": "2026-12",
-    "count": 0,
-    "avg": null,
+    "count": 1,
+    "avg": 4,
     "neg": 0,
-    "pos": 0,
+    "pos": 1,
     "hist": [
      0,
      0,
      0,
-     0,
+     1,
      0
     ]
    }
@@ -4219,13 +4219,13 @@
   {
    "key": "transfers",
    "label": "Transfers & payments",
-   "count": 139,
+   "count": 140,
    "negative": 82,
-   "positive": 51,
+   "positive": 52,
    "neutral": 6,
-   "avg": 2.51,
+   "avg": 2.52,
    "ios": 79,
-   "android": 60,
+   "android": 61,
    "share_of_negative": 0.165,
    "monthly": {
     "ios": [
@@ -4647,9 +4647,9 @@
       0
      ],
      [
+      1,
       0,
-      0,
-      0
+      1
      ]
     ]
    }
@@ -10903,7 +10903,7 @@
   "count": 1279,
   "android": 823,
   "ios": 456,
-  "rate_android": 0.975,
+  "rate_android": 0.974,
   "rate_ios": 0.91,
   "median_lag_days": 2,
   "by_year": {
@@ -10917,8 +10917,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 437,
-   "bytes": 258105
+   "count": 438,
+   "bytes": 258570
   },
   {
    "year": "2025",
@@ -10941,6 +10941,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 20282
+  "bytes": 20296
  }
 }

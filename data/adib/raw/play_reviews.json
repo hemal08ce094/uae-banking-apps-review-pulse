@@ -290893,12 +290893,12 @@
   "platform": "android",
   "storefront": "ae",
   "lang": "ar",
-  "rating": 2,
+  "rating": 4,
   "title": "",
-  "body": "بعد تحديث نظام تشغيل الهاتف اصبح التطبيق يغلق مباشرة بعد فتحه قمت بإلغاء التثبيت ومسح الكاش وإعادة تشغيل الهاتف وفحص كل البرامج ولم تحل المشكلة راسلت الدعم الفني ولم يتواصل معي أحد ولم تحل المشكلة تعديل تم التواصل مع الدعم وبانتظار الحل (لم تحل المشكلة إلى الآن) التطبيق لا يعمل",
+  "body": "بعد تحديث نظام تشغيل الهاتف اصبح التطبيق يغلق مباشرة بعد فتحه قمت بإلغاء التثبيت ومسح الكاش وإعادة تشغيل الهاتف وفحص كل البرامج ولم تحل المشكلة راسلت الدعم الفني ولم يتواصل معي أحد ولم تحل المشكلة تعديل تم التواصل مع الدعم وبانتظار الحل (لم تحل المشكلة إلى الآن) التطبيق لا يعمل تم حل المشكلة الحل معي كان: ١. افتح الإعدادات ثم إمكانية الوصول. ٢. اضغط على \"التطبيقات التي نزّلتها\" (أو التطبيقات المثبتة). ٣. اقفل أي تطبيق مفعّل هناك. ٤. ارجع لتطبيق البنك",
   "author": "Ahmedkayed",
   "version": "8.11.0",
-  "date": "2026-11-27",
+  "date": "2026-12-02",
   "votes_helpful": 5,
   "votes_total": null,
   "reply": {
@@ -291295,7 +291295,7 @@
   "author": "Elsayed Ahmed",
   "version": "8.11.0",
   "date": "2026-11-24",
-  "votes_helpful": 1,
+  "votes_helpful": 2,
   "votes_total": null,
   "reply": {
    "body": "\"عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-257322)\nع.ح\"\n",
@@ -291745,7 +291745,7 @@
   "author": "ali almazmi",
   "version": "8.11.0",
   "date": "2026-11-24",
-  "votes_helpful": 4,
+  "votes_helpful": 5,
   "votes_total": null,
   "reply": {
    "body": "عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-257510)\nع.ح",
@@ -291763,7 +291763,7 @@
   "author": "Abudhabi Mr",
   "version": "8.11.0",
   "date": "2026-11-29",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "\"السلام عليكم عميلنا العزيز،\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-#257496)\nس.ع\"\n",
@@ -291889,7 +291889,7 @@
   "author": "eslam eltotongy",
   "version": "8.11.0",
   "date": "2026-11-25",
-  "votes_helpful": 3,
+  "votes_helpful": 4,
   "votes_total": null,
   "reply": {
    "body": "عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-257642)\nع.ح",
@@ -292575,6 +292575,111 @@
   "reply": {
    "body": "\"Hi Dear Customer,\nWe're grateful for your positive feedback! Enhancing our app features is an ongoing process to elevate your experience. Your star rating and feedback are truly valued. Don't hesitate to contact us with any queries!\n\nS.A\"\n",
    "date": "2026-12-01"
+  }
+ },
+ {
+  "id": "play-8de42511-14f2-4fba-bc96-3c56c7de1634",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "The ADIB app keeps closing on my [Nothing Phone 2a] . It closes right after opening . I have tried restarting the phone, reinstalling the app, clearing the cache, and it still happens. I have already Contacted the team via email but no reply from the team .Please resolve my issue as soon as possible",
+  "author": "Arshad Hassan",
+  "version": "8.11.0",
+  "date": "2026-12-02",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-bf3a346d-4d44-4a26-b72f-6ada0ccc4e6a",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "great bank and service",
+  "author": "Zaheer Ahmad",
+  "version": "8.11.0",
+  "date": "2026-12-02",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"Hello Dear Customer,\nYour fantastic feedback is much appreciated! Our commitment to improving the app experience includes the addition of new features. Thank you for your star rating and valuable input. Feel free to reach out for any inquiries!\n\nS.A\"\n",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "play-b156e87c-9a86-4762-9148-7491495f7999",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 3,
+  "title": "",
+  "body": ". v.deyuy.",
+  "author": "Jahangir Alam",
+  "version": "8.11.0",
+  "date": "2026-12-02",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"Hi Dear Customer,\nWe're grateful for your positive rating! Enhancing our app features is an ongoing process to elevate your experience. Your star rating and feedback are truly valued. Don't hesitate to contact us with any queries!\n\nS.A\"\n",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "play-64ff51d4-d67d-450b-941e-aef93c59a0c2",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 4,
+  "title": "",
+  "body": "الرجاء اضافه تحويل مباشر لكل البنوك",
+  "author": "Amr alsawydubai",
+  "version": "8.11.0",
+  "date": "2026-12-02",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"السلام عليكم متعاملنا العزيز،\nنشكرك على تقييمك لتطبيق المصرف للهاتف المتحرك ونفتخر برضاك عن خدماتنا.\nتم رفع ملاحظتك الى القسم المختص بالمصرف. شكرا على مشاركتك و نتمنى لك يومًا سعيدًا!\n\nس.ع\"\n",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "play-916e100d-4b0b-4477-bc0c-12ff213174fe",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "مؤخرا التطبيق لا يعمل عندي عند فتح التطبيق ترجع الشاشه الرئيسيه جربت كل التحديثات ومسحته وحملته كل الاذونات الخاصه في التطبيق في وضع السماح حدثت الجهاز إلى آخر اصدار نفس المشكله .. ملاحظه جهازي نضيف لا يحتوي على اي ادوات خارجيه او انضمه اخرى .. جميع التطبيقات البنكيه الأخرى والتطبيقات الرسميه الحكوميه تشتغل بدون مشاكل",
+  "author": "Maged Mohammed",
+  "version": "",
+  "date": "2026-12-02",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"السلام عليكم عميلنا العزيز،\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-#258539)\n\nس.ع\"\n",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "play-64f85fc9-1702-490f-97f7-e90705a611c8",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "ممتاز جدا جدا",
+  "author": "ali Mos",
+  "version": "8.11.0",
+  "date": "2026-12-02",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"السلام عليكم متعاملنا العزيز,\nنشكرك على تقييمك لتطبيق المصرف للهاتف المتحرك ونفتخر برضاك عن خدماتنا.\nنعمل دائما على إضافة مزايا وخدمات جديدة لتطبيق المصرف من أجل تزويدكم بتجربة أفضل.\nفي حال كان لديكم أي استفسارات، الرجاء التواصل معنا في أي وقت!\n\nس.ع\"\n",
+   "date": "2026-12-02"
   }
  }
 ]
