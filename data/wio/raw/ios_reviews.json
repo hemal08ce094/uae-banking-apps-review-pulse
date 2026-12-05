@@ -432,5 +432,33 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14865897383",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "The best banking app  in uae",
+  "body": "Great .simple,powerful",
+  "author": "Shameer17000",
+  "version": "1.78.0",
+  "date": "2026-12-03",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14865242930",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "Wio app",
+  "body": "Very good but only customized statement i do not received",
+  "author": "IAK 726",
+  "version": "1.77.1",
+  "date": "2026-12-02",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

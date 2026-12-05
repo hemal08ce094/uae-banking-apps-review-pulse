@@ -275877,7 +275877,10 @@
   "date": "2026-12-01",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Customer, we appreciate your kind words and support. Thank you for sharing!",
+   "date": "2026-12-04"
+  }
  },
  {
   "id": "play-d22899fb-e8d4-4c05-b7c0-5828d8fd2ef0",
@@ -275946,7 +275949,10 @@
   "date": "2026-12-01",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "عميلنا العزيز، شكراً لك على ملاحظاتك القيّمة. يسعدنا أن نعلم أنك تستمتع بتجربتك معنا",
+   "date": "2026-12-04"
+  }
  },
  {
   "id": "play-dd6ce6a7-af3c-4174-b16c-27db5c27d04d",
@@ -275976,7 +275982,10 @@
   "date": "2026-12-02",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Chandan, thank you for your kind words. We appreciate your support and feedback.",
+   "date": "2026-12-04"
+  }
  },
  {
   "id": "play-3bbcde73-05e4-4e62-80d7-61424a6b4fe8",
@@ -275991,7 +276000,10 @@
   "date": "2026-12-02",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Madan, thank you for your positive feedback. We're glad that you enjoy the app.",
+   "date": "2026-12-04"
+  }
  },
  {
   "id": "play-efbf2677-1a4f-4494-8922-9ffbfb0fb0ac",
@@ -276022,5 +276034,38 @@
   "votes_helpful": 0,
   "votes_total": null,
   "reply": null
+ },
+ {
+  "id": "play-c9578b75-b9b4-4663-b728-6a66a5f0e97c",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 3,
+  "title": "",
+  "body": "random glitches on screens of transfers. worked after a couple of retries",
+  "author": "Aizaz",
+  "version": "",
+  "date": "2026-12-04",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-3a53f36c-c32e-433a-a66f-d04025d40fab",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "excellent banking experience",
+  "author": "Nana Sekoati",
+  "version": "3.7.96",
+  "date": "2026-12-03",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Nana, we're happy to hear you had such a positive banking experience. Your feedback means a lot to us.",
+   "date": "2026-12-04"
+  }
  }
 ]

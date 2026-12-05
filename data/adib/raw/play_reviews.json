@@ -292590,7 +292590,10 @@
   "date": "2026-12-02",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "\"Hi Dear Customer,\nWe are truly sorry that your experience with us has been less than satisfactory. We would like to help change that.\nPlease write to us with your contact details on adibAppSupport@adib.com for us to address your concerns. Please mention (TH-#258345) in the subject line of your email.\n\nS.A\"\n",
+   "date": "2026-12-04"
+  }
  },
  {
   "id": "play-bf3a346d-4d44-4a26-b72f-6ada0ccc4e6a",
@@ -292680,6 +292683,42 @@
   "reply": {
    "body": "\"السلام عليكم متعاملنا العزيز,\nنشكرك على تقييمك لتطبيق المصرف للهاتف المتحرك ونفتخر برضاك عن خدماتنا.\nنعمل دائما على إضافة مزايا وخدمات جديدة لتطبيق المصرف من أجل تزويدكم بتجربة أفضل.\nفي حال كان لديكم أي استفسارات، الرجاء التواصل معنا في أي وقت!\n\nس.ع\"\n",
    "date": "2026-12-02"
+  }
+ },
+ {
+  "id": "play-222a8d12-5477-47f3-95aa-f82d22859ed3",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "It stopped working on my mobiles z fold 7 and s 23 ultra suddenly I know why. I believe something related to latest updates of Samsung, or may be your app needs update to work again with Samsung mobiles?",
+  "author": "ahmad AL SODI",
+  "version": "8.11.0",
+  "date": "2026-12-03",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"Hi Dear Customer,\nWe are truly sorry that your experience with us has been less than satisfactory. We would like to help change that.\nPlease write to us with your contact details on adibAppSupport@adib.com for us to address your concerns. Please mention (TH-#258619) in the subject line of your email.\n\nS.A\"\n",
+   "date": "2026-12-04"
+  }
+ },
+ {
+  "id": "play-94dd3186-d921-481d-ab01-f6f097b5b11e",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "great banking experience",
+  "author": "Abner De La Peña",
+  "version": "8.11.0",
+  "date": "2026-12-03",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"Hello Dear Customer,\nThank you for the encouraging feedback! We're dedicated to enhancing our app with more features for an improved user experience. Your star rating and feedback mean a lot. Reach out anytime for assistance!\n\nS.A\"\n",
+   "date": "2026-12-03"
   }
  }
 ]
