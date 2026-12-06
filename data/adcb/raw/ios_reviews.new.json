@@ -2023,5 +2023,20 @@
   "votes_total": 0,
   "reply": null,
   "generation": "new"
+ },
+ {
+  "id": "ios-14866796264",
+  "platform": "ios",
+  "storefront": "us",
+  "rating": 1,
+  "title": "Terrible service",
+  "body": "I have been trying to close my account for 2 months!!!  ALWAYS SOMETHING else needs to be done .   No direct contact!!!",
+  "author": "Kc2693",
+  "version": "1.63",
+  "date": "2026-12-03",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null,
+  "generation": "new"
  }
 ]

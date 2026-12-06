@@ -460,5 +460,33 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14867744178",
+  "platform": "ios",
+  "storefront": "in",
+  "rating": 5,
+  "title": "Best banking app",
+  "body": "Probably the best banking app ever made.  So responsive, such beautifully made user journeys, such intuitive designs, beautiful UI.  Hats off!",
+  "author": "Viciousvineet",
+  "version": "1.78.0",
+  "date": "2026-12-03",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14865641134",
+  "platform": "ios",
+  "storefront": "gb",
+  "rating": 4,
+  "title": "iPhone Duo Support",
+  "body": "Love the app but when are you going to support iPhone Duo, all banking apps updated right away.",
+  "author": "HjayZ",
+  "version": "1.78.0",
+  "date": "2026-12-03",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "months": [
   "2016-10",
   "2016-11",
@@ -125,7 +125,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-05",
+ "collected": "2026-12-06",
  "coverage": {
   "phase": 1,
   "text": "deep crawl phase 1 of 2 complete, phase 2 running",
@@ -150,21 +150,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.adib.mobile",
   "store_rating": {
    "ios": {
-    "avg": 4.69066,
-    "count": 260868,
+    "avg": 4.69055,
+    "count": 260950,
     "version": "8.11.10"
    },
    "android": {
-    "avg": 4.5896273,
-    "count": 46576,
+    "avg": 4.5908766,
+    "count": 46578,
     "reviews": 15474,
     "version": "8.11.0",
     "histogram": [
-     3361,
+     3347,
      544,
-     867,
-     2292,
-     39506
+     866,
+     2290,
+     39524
     ],
     "installs": "1,000,000+"
    }
@@ -174,8 +174,8 @@
     "all": {
      "trackName": "ADIB Mobile Banking",
      "sellerName": "ABU DHABI ISLAMIC BANK",
-     "averageUserRating": 4.69066,
-     "userRatingCount": 260868,
+     "averageUserRating": 4.69055,
+     "userRatingCount": 260950,
      "version": "8.11.10",
      "currentVersionReleaseDate": "2026-11-16T07:25:46Z",
      "releaseDate": "2016-09-29T11:47:00Z",
@@ -191,15 +191,15 @@
    "android": {
     "all": {
      "title": "ADIB Mobile Banking",
-     "score": 4.5896273,
-     "ratings": 46576,
+     "score": 4.5908766,
+     "ratings": 46578,
      "reviews": 15474,
      "histogram": [
-      3361,
+      3347,
       544,
-      867,
-      2292,
-      39506
+      866,
+      2290,
+      39524
      ],
      "version": "8.11.0",
      "installs": "1,000,000+",

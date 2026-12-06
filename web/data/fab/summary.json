@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "months": [
   "2018-12",
   "2019-01",
@@ -99,7 +99,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-05",
+ "collected": "2026-12-06",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -124,21 +124,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.fab.personalbanking",
   "store_rating": {
    "ios": {
-    "avg": 4.63366,
-    "count": 118643,
+    "avg": 4.63381,
+    "count": 118710,
     "version": "3.0.02"
    },
    "android": {
-    "avg": 4.2850533,
-    "count": 45179,
-    "reviews": 12791,
+    "avg": 4.333147,
+    "count": 45191,
+    "reviews": 12796,
     "version": "3.7.96",
     "histogram": [
-     6580,
-     639,
-     921,
-     2212,
-     34821
+     6054,
+     631,
+     909,
+     2198,
+     35394
     ],
     "installs": "1,000,000+"
    }
@@ -148,8 +148,8 @@
     "all": {
      "trackName": "FAB Mobile",
      "sellerName": "FIRST ABU DHABI BANK PJSC",
-     "averageUserRating": 4.63366,
-     "userRatingCount": 118643,
+     "averageUserRating": 4.63381,
+     "userRatingCount": 118710,
      "version": "3.0.02",
      "currentVersionReleaseDate": "2026-11-18T04:17:02Z",
      "releaseDate": "2018-12-04T03:28:01Z",
@@ -165,15 +165,15 @@
    "android": {
     "all": {
      "title": "FAB Mobile",
-     "score": 4.2850533,
-     "ratings": 45179,
-     "reviews": 12791,
+     "score": 4.333147,
+     "ratings": 45191,
+     "reviews": 12796,
      "histogram": [
-      6580,
-      639,
-      921,
-      2212,
-      34821
+      6054,
+      631,
+      909,
+      2198,
+      35394
      ],
      "version": "3.7.96",
      "installs": "1,000,000+",
@@ -186,20 +186,20 @@
   }
  },
  "totals": {
-  "all": 18948,
+  "all": 18953,
   "ios": 2846,
-  "android": 16102,
+  "android": 16107,
   "first": "2018-12-04",
-  "last": "2026-12-04",
+  "last": "2026-12-05",
   "avg": 3.81,
   "avg_ios": 3.0,
   "avg_android": 3.96,
   "hist": [
-   4717,
+   4720,
    538,
    496,
    985,
-   12212
+   12214
   ],
   "hist_ios": [
    1223,
@@ -209,25 +209,25 @@
    1242
   ],
   "hist_android": [
-   3494,
+   3497,
    387,
    367,
    884,
-   10970
+   10972
   ],
   "sentiment": {
+   "positive": 13334,
    "neutral": 259,
-   "positive": 13332,
-   "negative": 5357
+   "negative": 5360
   },
   "langs": [
    [
     "en",
-    15637
+    15640
    ],
    [
     "ar",
-    2918
+    2920
    ],
    [
     "es",
@@ -304,8 +304,8 @@
     10
    ]
   ],
-  "with_text": 18948,
-  "untagged": 2920
+  "with_text": 18953,
+  "untagged": 2922
  },
  "monthly": {
   "all": [
@@ -1655,16 +1655,16 @@
    },
    {
     "month": "2026-12",
-    "count": 22,
-    "avg": 3.41,
-    "neg": 8,
-    "pos": 13,
+    "count": 27,
+    "avg": 3.26,
+    "neg": 11,
+    "pos": 15,
     "hist": [
-     8,
+     11,
      0,
      1,
      1,
-     12
+     14
     ]
    }
   ],
@@ -4375,16 +4375,16 @@
    },
    {
     "month": "2026-12",
-    "count": 14,
-    "avg": 3.36,
-    "neg": 5,
-    "pos": 8,
+    "count": 19,
+    "avg": 3.16,
+    "neg": 8,
+    "pos": 10,
     "hist": [
-     5,
+     8,
      0,
      1,
      1,
-     7
+     9
     ]
    }
   ]
@@ -5388,7 +5388,7 @@
    "avg": 1.77,
    "ios": 396,
    "android": 1006,
-   "share_of_negative": 0.214,
+   "share_of_negative": 0.213,
    "monthly": {
     "ios": [
      [
@@ -7357,13 +7357,13 @@
   {
    "key": "transfers",
    "label": "Transfers & payments",
-   "count": 1310,
-   "negative": 605,
+   "count": 1311,
+   "negative": 606,
    "positive": 664,
    "neutral": 41,
    "avg": 3.08,
    "ios": 463,
-   "android": 847,
+   "android": 848,
    "share_of_negative": 0.113,
    "monthly": {
     "ios": [
@@ -8335,8 +8335,8 @@
       5
      ],
      [
-      3,
-      1,
+      4,
+      2,
       1
      ]
     ]
@@ -9340,7 +9340,7 @@
    "avg": 2.58,
    "ios": 369,
    "android": 632,
-   "share_of_negative": 0.111,
+   "share_of_negative": 0.11,
    "monthly": {
     "ios": [
      [
@@ -10321,13 +10321,13 @@
   {
    "key": "update",
    "label": "App updates",
-   "count": 917,
-   "negative": 706,
+   "count": 919,
+   "negative": 708,
    "positive": 184,
    "neutral": 27,
    "avg": 1.94,
    "ios": 245,
-   "android": 672,
+   "android": 674,
    "share_of_negative": 0.132,
    "monthly": {
     "ios": [
@@ -11299,8 +11299,8 @@
       3
      ],
      [
-      0,
-      0,
+      2,
+      2,
       0
      ]
     ]
@@ -17244,7 +17244,7 @@
    "avg": 2.19,
    "ios": 124,
    "android": 278,
-   "share_of_negative": 0.052,
+   "share_of_negative": 0.051,
    "monthly": {
     "ios": [
      [
@@ -24897,15 +24897,15 @@
   {
    "platform": "android",
    "version": "3.7.96",
-   "count": 51,
-   "avg": 3.86,
-   "neg_share": 0.275,
+   "count": 56,
+   "avg": 3.75,
+   "neg_share": 0.304,
    "first": "2026-11-19",
-   "last": "2026-12-03",
+   "last": "2026-12-05",
    "top_themes": [
     "login",
     "features",
-    "branch"
+    "update"
    ]
   },
   {
@@ -24988,8 +24988,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 3517,
-   "bytes": 1848469
+   "count": 3522,
+   "bytes": 1850358
   },
   {
    "year": "2025",
@@ -25042,6 +25042,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 266088
+  "bytes": 266154
  }
 }
