@@ -2504,5 +2504,61 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14877538339",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "Dr.",
+  "body": "Thanks a lot",
+  "author": "Sabreka",
+  "version": "3.0.02",
+  "date": "2026-12-05",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14874262940",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 4,
+  "title": "بطيء",
+  "body": "التطبيق بطيء جدا \nبيحتاج ساعة حتى يفتح ويسجل دخول\nياريت حل لهالمشكلة",
+  "author": "Dr rur",
+  "version": "3.0.02",
+  "date": "2026-12-05",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14873525465",
+  "platform": "ios",
+  "storefront": "in",
+  "rating": 5,
+  "title": "Zal",
+  "body": "Nice",
+  "author": "Zalhmz",
+  "version": "3.0.02",
+  "date": "2026-12-04",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14871959577",
+  "platform": "ios",
+  "storefront": "us",
+  "rating": 5,
+  "title": "Good",
+  "body": "Good and safe app",
+  "author": "Ajas abdulla",
+  "version": "3.0.02",
+  "date": "2026-12-04",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

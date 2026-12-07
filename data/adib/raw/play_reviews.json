@@ -292720,5 +292720,41 @@
    "body": "\"Hello Dear Customer,\nThank you for the encouraging feedback! We're dedicated to enhancing our app with more features for an improved user experience. Your star rating and feedback mean a lot. Reach out anytime for assistance!\n\nS.A\"\n",
    "date": "2026-12-03"
   }
+ },
+ {
+  "id": "play-5e91ce35-e2bb-471e-9411-1a5543d8ec31",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "it's been over a month now I can't open the app",
+  "author": "3mr Mohy",
+  "version": "",
+  "date": "2026-12-06",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer, We are sorry for the inconvenient caused for while using ADIB App. We would like to know more about your experience.\nPlease write to us with your contact details on adibAppSupport@adib.com and our team will make this right for you. Please mention (TH-258970) in the subject line of your email.\nK.Y",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "play-7ad593fc-29b9-4d16-b68a-2ade53b8e27f",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 1,
+  "title": "",
+  "body": "سيء احاول تحديث بياناتي منذ اكثر من شهرين و لم ينجح التحديث رغم ادخال جميع المعلومات وراجعت مقر المصرف مرتين ولم يساعدوني بشيء",
+  "author": "Maryam Ali K",
+  "version": "8.11.0",
+  "date": "2026-12-05",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-258808)\nك.ي",
+   "date": "2026-12-07"
+  }
  }
 ]

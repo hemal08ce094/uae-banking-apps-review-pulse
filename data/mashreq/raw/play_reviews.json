@@ -277330,7 +277330,7 @@
   "author": "Mahmoud Magdy",
   "version": "9.23.0",
   "date": "2026-11-30",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "لأستاذ محمود مجدي،\nنقدّر ما سبّبته لك هذه التجربة من إزعاج، ونتقدّم إليك بخالص الاعتذار. نرجو منك إرسال بيانات التواصل الخاصة بك إلى بريدنا الإلكتروني smfeedback@mashreq.com، مع الإشارة إلى الرقم المرجعي ‎#682039، ليتولّى فريقنا متابعة طلبك وتقديم المساعدة في أقرب وقت ممكن.",
@@ -277510,7 +277510,7 @@
   "author": "kalpana manjiani",
   "version": "9.24.0",
   "date": "2026-12-01",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "Dear Kalpana,\nThank you for taking the time to share your suggestion. We would like to inform you that biometric authentication is a mandatory security feature of the Mashreq Mobile App, designed to ensure secure access to your banking services. We appreciate your understanding.\nRegards,\nMashreq",
@@ -277636,7 +277636,7 @@
   "author": "مذكرات ليالي حزينه",
   "version": "9.23.0",
   "date": "2026-11-30",
-  "votes_helpful": 0,
+  "votes_helpful": 2,
   "votes_total": null,
   "reply": {
    "body": "عميلنا العزيز،\nإنه لمن المشجع لنا معرفة أنك أحببت خدمتنا. لا شيء يسعدنا أكثر من سماع آراء عملائنا الإيجابية.\nتحياتنا،\nالمشرق",
@@ -278324,6 +278324,186 @@
   "votes_total": null,
   "reply": {
    "body": "عميلنا العزيز،\nإنه لمن المشجع لنا معرفة أنك أحببت خدمتنا. لا شيء يسعدنا أكثر من سماع آراء عملائنا الإيجابية.\nتحياتنا،\nالمشرق",
+   "date": "2026-12-05"
+  }
+ },
+ {
+  "id": "play-31f1a760-f626-4dbf-bbf4-8650c9e21cfd",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "very good app",
+  "author": "Shoaib Ahmed Shoaib Ahmed",
+  "version": "",
+  "date": "2026-12-06",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Shoaib Ahmed,\nWe greatly appreciate your positive rating! Your continued support means the world to us, and we’re here for you anytime.\nRegards,\nMashreq.",
+   "date": "2026-12-06"
+  }
+ },
+ {
+  "id": "play-aecba598-8d05-4d09-9161-076f40d62c54",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "great bank app",
+  "author": "Blaise Egbe",
+  "version": "9.24.0",
+  "date": "2026-12-06",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Blaise Egbe,\nThank you for your positive feedback! We’re glad to know you’re happy with our offerings. We truly appreciate your support and trust.\nRegards,\nMashreq",
+   "date": "2026-12-06"
+  }
+ },
+ {
+  "id": "play-31625ba2-74c8-4099-996a-f9c93eec31bc",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good👍",
+  "author": "VASIM BABU",
+  "version": "9.24.0",
+  "date": "2026-12-06",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Vasim,\nWe’re delighted to hear your positive feedback. Thank you for your support.\nRegards,\nMashreq",
+   "date": "2026-12-06"
+  }
+ },
+ {
+  "id": "play-b34c9f5a-562f-4418-adf0-169c4fbf3936",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good 👍",
+  "author": "Moriyam Khan",
+  "version": "9.24.0",
+  "date": "2026-12-06",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Moriyam Khan,\nWe appreciate your kind words and continued support. Thank you for choosing Mashreq.\nRegards,\nMashreq",
+   "date": "2026-12-06"
+  }
+ },
+ {
+  "id": "play-f6afc6f5-fff4-4b47-90eb-1c27b29a4ae8",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "very poor experience take lot time to connect with agent at the same time no response promptly",
+  "author": "Mohamed Fawais",
+  "version": "9.23.0",
+  "date": "2026-12-05",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Mohamed Fawais, We regret to learn about your experience. Please reach out to us at smfeedback@mashreq.com with reference number #684123, and our team will review this and assist you accordingly.",
+   "date": "2026-12-05"
+  }
+ },
+ {
+  "id": "play-3a288a34-4420-4da9-ac31-6f60e31f7052",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "good",
+  "author": "IMTIAZ AHMED IMTIAZ AHMED",
+  "version": "9.24.0",
+  "date": "2026-12-05",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Imtiaz, thanks for your feedback. We noticed your rating and review don’t match. Could you help us understand your experience better? If the rating was added by mistake, please update it to reflect your experience accurately. Your input helps us improve.",
+   "date": "2026-12-05"
+  }
+ },
+ {
+  "id": "play-c180cea8-4bbe-4ae2-aafa-e60ccf092d2d",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "شكرا لكم على جهودكم",
+  "author": "Amer Sy",
+  "version": "9.24.0",
+  "date": "2026-12-06",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "أهلاً Amer Sy\nنحن نقدر الوقت الذي استغرقته لتقديم هذه الملاحظات القيمة. كما أننا سعداء لأنك أحببت تجرتك معنا. شكراً على كونك عميلاً مخلصاً.\nتحياتنا\nالمشرق",
+   "date": "2026-12-06"
+  }
+ },
+ {
+  "id": "play-b5d6e605-e5ec-422b-9c6f-5ebf8feb7f1f",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "ممتاز",
+  "author": "مصطفى محمد مصطفى عبدالرحمن البارودى",
+  "version": "9.24.0",
+  "date": "2026-12-06",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "أهلاً\nشكراً على مشاركة تقييمك الإيجابي لخدماتنا. نحن نسعى إلى تقديم أفضل الخدمات الممكنة لعملائنا ويسعدنا سماع أننا كنا عند حسن ظنكم بنا.\nتحياتنا\nالمشرق",
+   "date": "2026-12-06"
+  }
+ },
+ {
+  "id": "play-a02ca5e3-bcf2-41cd-9336-1b0468dafd9b",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "احسن",
+  "author": "سعيد عبيد",
+  "version": "9.24.0",
+  "date": "2026-12-05",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "عميلنا العزيز،\nإنه لمن المشجع لنا معرفة أنك أحببت خدمتنا. لا شيء يسعدنا أكثر من سماع آراء عملائنا الإيجابية.\nتحياتنا،\nالمشرق",
+   "date": "2026-12-06"
+  }
+ },
+ {
+  "id": "play-9187a314-20fb-4887-955f-6f3d2bd5fcc4",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "ممتاز",
+  "author": "عبداللاه فراج زكى",
+  "version": "9.24.0",
+  "date": "2026-12-05",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "أهلاً عبداللاه فراج زكى\nشكراً على مشاركة تقييمك الإيجابي لخدماتنا. نحن نسعى إلى تقديم أفضل الخدمات الممكنة لعملائنا ويسعدنا سماع أننا كنا عند حسن ظنكم بنا.\nتحياتنا\nالمشرق",
    "date": "2026-12-05"
   }
  }

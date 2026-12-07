@@ -13113,7 +13113,7 @@
   "author": "Pierre Andrieu",
   "version": "1.63",
   "date": "2026-12-02",
-  "votes_helpful": 3,
+  "votes_helpful": 5,
   "votes_total": null,
   "reply": {
    "body": "We're sorry to hear about your experience. We will share your feedback with the dedicated team.\n",
@@ -145645,8 +145645,8 @@
   "votes_helpful": 0,
   "votes_total": null,
   "reply": {
-   "body": "Hello, please try clearing the app data by following the steps below: Settings → Apps → ADCB App → Storage → Clear Data Once completed, please open the app and try logging in again. M.A",
-   "date": "2026-11-25"
+   "body": "We're sorry for the repeated inconvenience, Arun. We're aware of an issue affecting Honor devices that may prevent the app from opening. Our team is working on a fix for the next app update. Thank you for your patience and understanding. M.I",
+   "date": "2026-12-07"
   },
   "generation": "new"
  },
@@ -147465,7 +147465,7 @@
   "author": "Sakthi Ctpilliask",
   "version": "1.63",
   "date": "2026-11-30",
-  "votes_helpful": 3,
+  "votes_helpful": 6,
   "votes_total": null,
   "reply": {
    "body": "Thank you for your review! We're happy the app is meeting your expectations. M.J",
@@ -147671,7 +147671,7 @@
   "author": "Zamhar Ismail",
   "version": "1.63",
   "date": "2026-12-01",
-  "votes_helpful": 0,
+  "votes_helpful": 2,
   "votes_total": null,
   "reply": {
    "body": "We're sorry to hear about your experience. We will share your feedback with the dedicated team.\nS.A",
@@ -148166,7 +148166,7 @@
   "author": "Ronin Ibn Albertha",
   "version": "1.62",
   "date": "2026-11-30",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "Thank you for your review! We're happy the app is meeting your expectations. M.J",
@@ -148553,7 +148553,7 @@
   "author": "Abo Asser",
   "version": "1.63",
   "date": "2026-12-02",
-  "votes_helpful": 5,
+  "votes_helpful": 6,
   "votes_total": null,
   "reply": null,
   "generation": "new"
@@ -148603,7 +148603,10 @@
   "date": "2026-12-04",
   "votes_helpful": 1,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "Hi Vishwa, we understand your frustration, especially after all the steps you've already taken. Kindly share more details at appreview@adcb.com from your registered email address so we can look into the issue. M.I",
+   "date": "2026-12-07"
+  },
   "generation": "new"
  },
  {
@@ -148911,7 +148914,10 @@
   "date": "2026-12-05",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "Hi Aftab, we're sorry you're still having trouble logging in despite trying these steps. Please email us at appreview@adcb.com from your registered email address with more details so we can look into the issue and assist you further. M.I",
+   "date": "2026-12-07"
+  },
   "generation": "new"
  },
  {
@@ -148927,7 +148933,10 @@
   "date": "2026-12-05",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "Hi Benny, please tell us more about what happened by emailing appreview@adcb.com from your registered email address so we can review the matter. M.I",
+   "date": "2026-12-07"
+  },
   "generation": "new"
  },
  {
@@ -149023,7 +149032,10 @@
   "date": "2026-12-05",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "We understand your concern, Asim. The restriction you're seeing is part of our app's security measures. Kindly follow the steps provided in the warning message to restore access. If you need further assistance, please email us at appreview@adcb.com from your registered email address. M.I",
+   "date": "2026-12-07"
+  },
   "generation": "new"
  },
  {
@@ -149039,7 +149051,10 @@
   "date": "2026-12-05",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "We're sorry for the inconvenience. We're aware of an issue affecting Honor devices, which may cause the app to freeze or fail to open. Our team is working on a fix that will be included in the next app update. Thank you for your patience. M.I",
+   "date": "2026-12-07"
+  },
   "generation": "new"
  },
  {
@@ -149087,7 +149102,10 @@
   "date": "2026-12-05",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "We're sorry for the repeated inconvenience and understand your frustration. We're aware of an issue affecting Honor devices, and our team is working on a fix that will be included in the next app update. We sincerely apologize for the disruption and appreciate your patience. M.I",
+   "date": "2026-12-07"
+  },
   "generation": "new"
  },
  {
@@ -149231,7 +149249,10 @@
   "date": "2026-12-04",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "We're sorry the app isn't working after the update. Please try clearing the app's cache or reinstalling it. If the issue persists, kindly email us at appreview@adcb.com from your registered email address so we can assist further. M.I",
+   "date": "2026-12-07"
+  },
   "generation": "new"
  },
  {
@@ -149247,7 +149268,10 @@
   "date": "2026-12-04",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "We're sorry to hear about your experience, Elungat. If your account restriction is related to updating your Tax Identification Number (TIN), please visit your nearest ADCB branch or update your TIN through the ADCB Mobile App. M.I",
+   "date": "2026-12-07"
+  },
   "generation": "new"
  },
  {
@@ -149343,7 +149367,10 @@
   "date": "2026-12-04",
   "votes_helpful": 1,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "نأسف لعدم تمكنك من فتح التطبيق طوال هذه الفترة. يرجى إرسال تفاصيل المشكلة إلى appreview@adcb.com من بريدك الإلكتروني المسجل لدى البنك، حتى نتمكن من التحقق منها وتقديم المساعدة اللازمة. M.I",
+   "date": "2026-12-07"
+  },
   "generation": "new"
  },
  {
@@ -149375,7 +149402,233 @@
   "date": "2026-12-04",
   "votes_helpful": 1,
   "votes_total": null,
+  "reply": {
+   "body": "نعتذر عن المشكلة التي تواجهها في تحديد الموقع عبر التطبيق. نرجو منك مشاركة المزيد من التفاصيل حول المشكلة عبر البريد الإلكتروني appreview@adcb.com من بريدك الإلكتروني المسجل لدى البنك، حتى نتمكن من التحقق منها ومساعدتك. M.I",
+   "date": "2026-12-07"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-9d20a8e8-f892-43c8-8fe2-e6c198a90808",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "very bad",
+  "author": "Sathish Ganesan",
+  "version": "1.63",
+  "date": "2026-12-06",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Sathish, we'd like to understand what we could do better. Please email us at appreview@adcb.com from your registered email address with more details. M.I",
+   "date": "2026-12-07"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-95592693-5173-44ea-b22a-583dfeea267e",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "Always facing problem in login, sometimes unable to login. please improve Mobile application",
+  "author": "Piyush Kumar",
+  "version": "",
+  "date": "2026-12-06",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Piyush, we're sorry you're experiencing difficulties logging in. Please ensure you're using the latest version of the app and try clearing its cache. If the issue persists, kindly email us at appreview@adcb.com from your registered email address so we can assist further. M.I",
+   "date": "2026-12-07"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-e51f718c-f458-42cc-a98c-bb5790a44ff4",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "👍",
+  "author": "Kaish Sadekar",
+  "version": "1.63",
+  "date": "2026-12-06",
+  "votes_helpful": 0,
+  "votes_total": null,
   "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-61b9dda5-173a-4739-932b-48f6bb875678",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "best",
+  "author": "Kojo Nana Wrenkyi",
+  "version": "1.63",
+  "date": "2026-12-06",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-3d7acbb7-279e-4a41-95a8-2acc7af61a1b",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "The best",
+  "author": "Abdulshakul Lwenda",
+  "version": "1.63",
+  "date": "2026-12-06",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-5128a665-dd48-47ba-90ed-2e76c14af142",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good 👍",
+  "author": "abdelsabor shahin",
+  "version": "1.63",
+  "date": "2026-12-05",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-61f9f95b-1a5d-4fd4-8955-d50a737d3d9b",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Good",
+  "author": "shaik kaleel",
+  "version": "1.63",
+  "date": "2026-12-05",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-6eeb88c1-4bc4-46b5-bc8d-131e658a8da7",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "not working and freezing all the time in honor magic v6. you need to clear the cash then it works for a couple of days then again it freezes and stop working",
+  "author": "Adnan Alqassem",
+  "version": "1.63",
+  "date": "2026-12-05",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "We're sorry for the inconvenienc, Adnan. We're aware of this issue affecting Honor devices, and our team has identified a fix that will be included in the next app update. We appreciate your patience and understanding. M.I",
+   "date": "2026-12-07"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-36aacaa5-3552-47a3-b480-51b5e78090e7",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 3,
+  "title": "",
+  "body": "Nice",
+  "author": "Anup Thapa",
+  "version": "1.63",
+  "date": "2026-12-05",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-d3b0f802-3ee0-431f-9127-091a39bb39e5",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good service",
+  "author": "Rajon Mridha",
+  "version": "1.63",
+  "date": "2026-12-05",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-5c77f646-bfee-4f59-b245-17b9288d73ce",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "The application is not working properly. Try to fix the bug guys. I think you guys don't have the good App developer.",
+  "author": "Barathwaj T",
+  "version": "1.63",
+  "date": "2026-12-05",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "We're sorry for the inconvenience, Barathwaj. We're aware of this issue affecting Honor devices, and our team has identified a fix that will be included in the next app update. We appreciate your patience and understanding. M.I",
+   "date": "2026-12-07"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-0d173b3b-3a53-46c9-9dfa-e56b4c9ea10d",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good",
+  "author": "shaukat aziz",
+  "version": "1.63",
+  "date": "2026-12-05",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-ec2f095b-2dde-4892-b7c7-bdc798d2b8bb",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 1,
+  "title": "",
+  "body": "فتحت حساب ولما بدي اسوي تسجيل دخول بيطلب بصمة الوجه صار ٥ج مرة عملتها وبيعطيني خطأ لهلا مش عارف افعل حسابي عشان مش بقدر افوت ليه من لتطبيق ولا راضي يفتح",
+  "author": "Mohammad Nabhan",
+  "version": "1.63",
+  "date": "2026-12-05",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "نتفهم مدى الإزعاج الذي تواجهه، يُرجى التأكد من وجودك في مكان ذي إضاءة جيدة عند إتمام عملية التحقق. وفي حال استمرار المشكلة، نرجو التواصل معنا عبر البريد الإلكتروني appreview@adcb.com من عنوان بريدك الإلكتروني المسجل لدى البنك، حتى نتمكن من التحقق من المشكلة ومساعدتك. M.I",
+   "date": "2026-12-07"
+  },
   "generation": "new"
  }
 ]
