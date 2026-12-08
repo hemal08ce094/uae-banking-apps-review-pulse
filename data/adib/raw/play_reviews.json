@@ -291763,7 +291763,7 @@
   "author": "Abudhabi Mr",
   "version": "8.11.0",
   "date": "2026-11-29",
-  "votes_helpful": 1,
+  "votes_helpful": 2,
   "votes_total": null,
   "reply": {
    "body": "\"السلام عليكم عميلنا العزيز،\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-#257496)\nس.ع\"\n",
@@ -292516,7 +292516,7 @@
   "author": "Sebha adem",
   "version": "8.11.0",
   "date": "2026-11-29",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "عزيزي المتعامل,\nنعتذر منك عن أي إزعاج قد واجهته خلال استخدام تطبيق المصرف. نود الحصول على المزيد من المعلومات منك, لذا نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-#258120)\nر.م",
@@ -292754,6 +292754,96 @@
   "votes_total": null,
   "reply": {
    "body": "عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-258808)\nك.ي",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "play-55514d8a-8b5f-48cf-a08c-db7dbb89861e",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "This bank is the best bank",
+  "author": "Asghar Ali",
+  "version": "8.11.0",
+  "date": "2026-12-07",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"Dear Customer, Your positive feedback is a delight! We're continuously enhancing our app with additional features to enhance your overall experience. Thank you for the star rating and feedback. Feel free to contact us for any questions!\nA.H\"\n",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "play-6ad7f055-955c-4f9d-982a-eda8e7b8aaee",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 3,
+  "title": "",
+  "body": "It is again down today, the app and the website , if it is because of maintenance do it at night like other banks, very annoying and inconvenient.",
+  "author": "Sana AlZabadi",
+  "version": "8.11.0",
+  "date": "2026-12-07",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer,\nWe apologize for the inconvenience caused. Please be informed that some system updates were being implemented, which temporarily affected certain services for a limited period. The updates have been completed, and services are now operating normally. Thank you for your patience and understanding.\nA.H",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "play-4dba8c4b-f961-4caa-bc6f-79ee0538f9d4",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good",
+  "author": "Emon",
+  "version": "",
+  "date": "2026-12-06",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer,\nThank you for your wonderful feedback. We are continuously working on adding more features to our app to make your experience better.\nWe appreciate your feedback and star rating. Please feel free to reach out to us anytime if you have any questions!\nK.Y",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "play-fe7035eb-a3df-487e-8493-9a3064a96dec",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 1,
+  "title": "",
+  "body": "برامج مايشتغل من اليوم شو سالفة",
+  "author": "خالد العبيدلي",
+  "version": "8.11.0",
+  "date": "2026-12-07",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "عزيزي المتعامل، نعتذر عن الإزعاج الذي واجهته. نود إفادتك بأنه تم تنفيذ بعض التحديثات على الأنظمة مما أثر على بعض الخدمات لفترة محدودة، وقد تم الانتهاء من التحديثات وعادت الخدمات للعمل بشكل طبيعي. نشكركم على صبركم وتفهمكم.\nع.ح",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "play-c9e42737-68be-418b-80a6-9282f27ee613",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 1,
+  "title": "",
+  "body": "دعايه ممله",
+  "author": "Ahmed Alhameli",
+  "version": "8.11.0",
+  "date": "2026-12-06",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-258986)\nك.ي",
    "date": "2026-12-07"
   }
  }

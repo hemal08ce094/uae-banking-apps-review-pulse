@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "months": [
   "2010-08",
   "2010-09",
@@ -187,7 +187,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-07",
+ "collected": "2026-12-08",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -212,21 +212,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.vipera.ts.starter.MashreqAE",
   "store_rating": {
    "ios": {
-    "avg": 4.79412,
-    "count": 149749,
+    "avg": 4.7941,
+    "count": 149847,
     "version": "9.24.0"
    },
    "android": {
-    "avg": 4.7603874,
-    "count": 162156,
-    "reviews": 12044,
+    "avg": 4.761065,
+    "count": 162266,
+    "reviews": 12056,
     "version": "9.24.0",
     "histogram": [
-     4446,
-     1033,
-     3231,
-     11498,
-     141943
+     4475,
+     983,
+     3202,
+     11500,
+     142099
     ],
     "installs": "1,000,000+"
    }
@@ -236,8 +236,8 @@
     "all": {
      "trackName": "Mashreq UAE - Digital Banking",
      "sellerName": "Mashreq Bank PSC",
-     "averageUserRating": 4.79412,
-     "userRatingCount": 149749,
+     "averageUserRating": 4.7941,
+     "userRatingCount": 149847,
      "version": "9.24.0",
      "currentVersionReleaseDate": "2026-11-30T09:51:34Z",
      "releaseDate": "2010-06-30T15:18:28Z",
@@ -254,15 +254,15 @@
    "android": {
     "all": {
      "title": "Mashreq UAE - Digital Banking",
-     "score": 4.7603874,
-     "ratings": 162156,
-     "reviews": 12044,
+     "score": 4.761065,
+     "ratings": 162266,
+     "reviews": 12056,
      "histogram": [
-      4446,
-      1033,
-      3231,
-      11498,
-      141943
+      4475,
+      983,
+      3202,
+      11500,
+      142099
      ],
      "version": "9.24.0",
      "installs": "1,000,000+",
@@ -275,20 +275,20 @@
   }
  },
  "totals": {
-  "all": 17676,
+  "all": 17690,
   "ios": 2095,
-  "android": 15581,
+  "android": 15595,
   "first": "2010-08-04",
-  "last": "2026-12-06",
+  "last": "2026-12-07",
   "avg": 3.86,
   "avg_ios": 3.37,
   "avg_android": 3.93,
   "hist": [
-   4010,
+   4014,
    545,
-   598,
-   1200,
-   11323
+   599,
+   1201,
+   11331
   ],
   "hist_ios": [
    740,
@@ -298,25 +298,25 @@
    1126
   ],
   "hist_android": [
-   3270,
+   3274,
    464,
-   527,
-   1123,
-   10197
+   528,
+   1124,
+   10205
   ],
   "sentiment": {
-   "positive": 12743,
-   "negative": 4666,
-   "neutral": 267
+   "positive": 12752,
+   "negative": 4670,
+   "neutral": 268
   },
   "langs": [
    [
     "en",
-    15764
+    15774
    ],
    [
     "ar",
-    1605
+    1609
    ],
    [
     "fr",
@@ -393,8 +393,8 @@
     7
    ]
   ],
-  "with_text": 17676,
-  "untagged": 2228
+  "with_text": 17690,
+  "untagged": 2229
  },
  "monthly": {
   "all": [
@@ -2976,16 +2976,16 @@
    },
    {
     "month": "2026-12",
-    "count": 72,
-    "avg": 4.28,
-    "neg": 11,
-    "pos": 59,
+    "count": 86,
+    "avg": 4.17,
+    "neg": 15,
+    "pos": 68,
     "hist": [
-     9,
+     13,
      2,
-     2,
-     6,
-     53
+     3,
+     7,
+     61
     ]
    }
   ],
@@ -8160,16 +8160,16 @@
    },
    {
     "month": "2026-12",
-    "count": 63,
-    "avg": 4.24,
-    "neg": 10,
-    "pos": 51,
+    "count": 77,
+    "avg": 4.13,
+    "neg": 14,
+    "pos": 60,
     "hist": [
-     8,
+     12,
      2,
-     2,
-     6,
-     45
+     3,
+     7,
+     53
     ]
    }
   ]
@@ -8178,13 +8178,13 @@
   {
    "key": "usability",
    "label": "Design & usability",
-   "count": 1613,
+   "count": 1615,
    "negative": 241,
-   "positive": 1353,
+   "positive": 1355,
    "neutral": 19,
    "avg": 4.29,
    "ios": 350,
-   "android": 1263,
+   "android": 1265,
    "share_of_negative": 0.052,
    "monthly": {
     "ios": [
@@ -10036,9 +10036,9 @@
       14
      ],
      [
-      6,
+      8,
       1,
-      5
+      7
      ]
     ]
    }
@@ -13782,13 +13782,13 @@
   {
    "key": "support",
    "label": "Call centre & chat",
-   "count": 1055,
-   "negative": 863,
+   "count": 1056,
+   "negative": 864,
    "positive": 177,
    "neutral": 15,
    "avg": 1.73,
    "ios": 308,
-   "android": 747,
+   "android": 748,
    "share_of_negative": 0.185,
    "monthly": {
     "ios": [
@@ -15640,8 +15640,8 @@
       2
      ],
      [
+      4,
       3,
-      2,
       1
      ]
     ]
@@ -15650,13 +15650,13 @@
   {
    "key": "features",
    "label": "Missing features",
-   "count": 904,
-   "negative": 581,
+   "count": 905,
+   "negative": 582,
    "positive": 277,
    "neutral": 46,
    "avg": 2.34,
    "ios": 249,
-   "android": 655,
+   "android": 656,
    "share_of_negative": 0.125,
    "monthly": {
     "ios": [
@@ -17508,8 +17508,8 @@
       3
      ],
      [
-      3,
-      0,
+      4,
+      1,
       3
      ]
     ]
@@ -19386,13 +19386,13 @@
   {
    "key": "transfers",
    "label": "Transfers & payments",
-   "count": 835,
-   "negative": 493,
+   "count": 837,
+   "negative": 495,
    "positive": 309,
    "neutral": 33,
-   "avg": 2.6,
+   "avg": 2.59,
    "ios": 253,
-   "android": 582,
+   "android": 584,
    "share_of_negative": 0.106,
    "monthly": {
     "ios": [
@@ -21244,8 +21244,8 @@
       1
      ],
      [
-      1,
-      0,
+      3,
+      2,
       1
      ]
     ]
@@ -24990,13 +24990,13 @@
   {
    "key": "fees",
    "label": "Fees & charges",
-   "count": 521,
-   "negative": 382,
+   "count": 523,
+   "negative": 384,
    "positive": 128,
    "neutral": 11,
-   "avg": 2.03,
+   "avg": 2.02,
    "ios": 162,
-   "android": 359,
+   "android": 361,
    "share_of_negative": 0.082,
    "monthly": {
     "ios": [
@@ -26848,8 +26848,8 @@
       1
      ],
      [
-      0,
-      0,
+      2,
+      2,
       0
      ]
     ]
@@ -26858,13 +26858,13 @@
   {
    "key": "account",
    "label": "Account & onboarding",
-   "count": 519,
-   "negative": 373,
+   "count": 520,
+   "negative": 374,
    "positive": 138,
    "neutral": 8,
    "avg": 2.13,
    "ios": 104,
-   "android": 415,
+   "android": 416,
    "share_of_negative": 0.08,
    "monthly": {
     "ios": [
@@ -28716,8 +28716,8 @@
       3
      ],
      [
-      0,
-      0,
+      1,
+      1,
       0
      ]
     ]
@@ -28726,13 +28726,13 @@
   {
    "key": "products",
    "label": "Bank products",
-   "count": 414,
-   "negative": 271,
+   "count": 416,
+   "negative": 272,
    "positive": 131,
-   "neutral": 12,
+   "neutral": 13,
    "avg": 2.37,
    "ios": 124,
-   "android": 290,
+   "android": 292,
    "share_of_negative": 0.058,
    "monthly": {
     "ios": [
@@ -30584,8 +30584,8 @@
       1
      ],
      [
-      0,
-      0,
+      2,
+      1,
       0
      ]
     ]
@@ -36198,13 +36198,13 @@
   {
    "key": "disputes",
    "label": "Disputes & complaints",
-   "count": 228,
-   "negative": 206,
+   "count": 230,
+   "negative": 207,
    "positive": 22,
-   "neutral": 0,
-   "avg": 1.48,
+   "neutral": 1,
+   "avg": 1.49,
    "ios": 84,
-   "android": 144,
+   "android": 146,
    "share_of_negative": 0.044,
    "monthly": {
     "ios": [
@@ -38056,8 +38056,8 @@
       1
      ],
      [
-      0,
-      0,
+      2,
+      1,
       0
      ]
     ]
@@ -38073,7 +38073,7 @@
    "avg": 2.41,
    "ios": 52,
    "android": 113,
-   "share_of_negative": 0.023,
+   "share_of_negative": 0.022,
    "monthly": {
     "ios": [
      [
@@ -47884,15 +47884,15 @@
   {
    "platform": "android",
    "version": "9.24.0",
-   "count": 54,
-   "avg": 4.22,
-   "neg_share": 0.167,
+   "count": 65,
+   "avg": 4.12,
+   "neg_share": 0.185,
    "first": "2026-11-30",
-   "last": "2026-12-06",
+   "last": "2026-12-07",
    "top_themes": [
     "login",
-    "stability",
-    "usability"
+    "support",
+    "stability"
    ]
   },
   {
@@ -47925,14 +47925,14 @@
   }
  ],
  "replies": {
-  "count": 16747,
-  "android": 14931,
+  "count": 16761,
+  "android": 14945,
   "ios": 1816,
   "rate_android": 0.958,
   "rate_ios": 0.867,
   "median_lag_days": 0.0,
   "by_year": {
-   "2026": 5053,
+   "2026": 5067,
    "2025": 5485,
    "2024": 1728,
    "2023": 1035,
@@ -47951,8 +47951,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 5135,
-   "bytes": 2826123
+   "count": 5149,
+   "bytes": 2834765
   },
   {
    "year": "2025",
@@ -48053,6 +48053,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 263149
+  "bytes": 263364
  }
 }

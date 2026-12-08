@@ -366008,7 +366008,10 @@
   "date": "2026-12-01",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "We apologize for the inconvenience. Please try clearing the app data by following the steps below: Settings → Apps → ADCB App → Storage → Clear Data Once completed, please open the app and try logging in again. If the issue persists, kindly send us at appreview@adcb.com from your registered email M.J",
+   "date": "2026-12-08"
+  },
   "generation": "old"
  }
 ]
