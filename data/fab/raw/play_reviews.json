@@ -276292,5 +276292,50 @@
   "votes_helpful": 0,
   "votes_total": null,
   "reply": null
+ },
+ {
+  "id": "play-0933ef38-356f-466d-8591-01af38c92f24",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "5 star from me. It's really very user-friendly.",
+  "author": "A Q",
+  "version": "3.7.96",
+  "date": "2026-12-07",
+  "votes_helpful": 1,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-d759c298-5706-46e9-a895-d32b0c3d79a5",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "أرجوا أن يمكن البنك عملاءه المغنربين من الاحتفاظ بحساباتهم لديه بعد انتهاء الاقامة ومغادرة الدولة حرصا على مدخراتهم في ظل الامن والأمان والثقة التي ننعم بها في هذا البلد الطيب",
+  "author": "AboAvdo",
+  "version": "3.7.96",
+  "date": "2026-12-08",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-4d24d82b-4696-4e7d-b6cf-7b3ca0972edc",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "شكرا بنك ابوظبي الأول قمة الفخامه",
+  "author": "عبدالرحمن العايش",
+  "version": "",
+  "date": "2026-12-08",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
  }
 ]

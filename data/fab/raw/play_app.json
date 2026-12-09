@@ -1,19 +1,19 @@
 {
  "title": "FAB Mobile",
- "score": 4.3291526,
- "ratings": 45202,
- "reviews": 12799,
+ "score": 4.3299,
+ "ratings": 45208,
+ "reviews": 12804,
  "histogram": [
-  6096,
-  641,
+  6091,
+  640,
   906,
-  2191,
-  35362
+  2188,
+  35378
  ],
- "version": "3.7.96",
+ "version": "3.7.98",
  "installs": "1,000,000+",
  "released": "Dec 3, 2018",
- "updated": 1794895288,
+ "updated": 1796708197,
  "developer": "FIRST ABU DHABI BANK",
  "genre": "Finance"
 }

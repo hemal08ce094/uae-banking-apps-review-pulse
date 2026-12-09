@@ -277322,14 +277322,14 @@
  {
   "id": "play-804843ed-85d7-40d7-a0be-430f78e5694e",
   "platform": "android",
-  "storefront": "ae",
-  "lang": "ar",
-  "rating": 2,
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
   "title": "",
   "body": "لدي مشكلة في تحويل اموالي بسبب تحديث البيانات، تواصلت مع خدمة العملاء وبعت اكتر من ايميل ومفيش رد ولا تحديث، كل مصاريفي الشهرية مش عارف اتصرف فيها عشان هذه المشكلة",
   "author": "Mahmoud Magdy",
-  "version": "9.23.0",
-  "date": "2026-11-30",
+  "version": "9.24.0",
+  "date": "2026-12-08",
   "votes_helpful": 1,
   "votes_total": null,
   "reply": {
@@ -278266,7 +278266,7 @@
   "author": "Asma Rehman",
   "version": "9.24.0",
   "date": "2026-12-04",
-  "votes_helpful": 1,
+  "votes_helpful": 2,
   "votes_total": null,
   "reply": {
    "body": "Dear Asma Rehman,\nThank you for choosing Mashreq! We appreciate your trust in our services and remain committed to delivering a smooth and convenient banking experience.\nRegards,\nMashreq",
@@ -278756,6 +278756,240 @@
   "votes_total": null,
   "reply": {
    "body": "Dear Mohamed Ismail,\nThank you for the 5-star rating! We’re delighted to have earned your appreciation and truly value your continued trust in Mashreq.\nRegards,\nMashreq",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "play-8d890557-71ee-45b5-b77a-281e6ae0357f",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good app",
+  "author": "Barakath Ali",
+  "version": "9.24.0",
+  "date": "2026-12-08",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Barakath Ali\nThank you for your kind feedback! We’re glad to know you’re happy with our offerings. We truly appreciate your support and trust.\nRegards,\nMashreq",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "id": "play-8fda5dc0-8280-4a89-8d7c-dc7a0b626221",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good 👍",
+  "author": "Ahsan Ibrahim",
+  "version": "9.23.0",
+  "date": "2026-12-08",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Ahsan\nThank you for your kind words. We truly appreciate your positive feedback.\nRegards,\nMashreq",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "id": "play-4476241c-497a-433b-9220-99484ffb999f",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good👍",
+  "author": "Kanhaiya Kumar singh",
+  "version": "9.24.0",
+  "date": "2026-12-08",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Kanhaiya Kumar Singh,\nThank you for your kind feedback. We truly appreciate your support.\nRegards,\nMashreq",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "id": "play-290a10a2-a83f-4632-bf7c-63b35fea7da7",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "awesome app",
+  "author": "Bundu Kamara",
+  "version": "9.24.0",
+  "date": "2026-12-08",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Bundu Kamara,\nThank you for your kind feedback. We truly appreciate your support.\nRegards,\nMashreq",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "id": "play-80598605-203c-467a-bb0c-4c8e062ff9f7",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "just fantastic app",
+  "author": "Owusu Deborah",
+  "version": "9.24.0",
+  "date": "2026-12-08",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Owusu Deborah,\nThank you for your wonderful rating! We’re happy to know you took the time to share your experience with us.\nRegards,\nMashreq",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "id": "play-400fbea8-8f69-4791-98aa-ace4a340ac26",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "very bad customer service",
+  "author": "Rafa Zubair",
+  "version": "9.24.0",
+  "date": "2026-12-08",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Rafa Zubair,\nWe apologize for the experience and would like to look into this and provide you the necessary assistance. Please share your details with us via email at smfeedback@mashreq.com, mentioning the reference number #685132, and our team will get in touch with you as soon as possible.",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "id": "play-fd189695-5e3a-4bf6-b986-c5c44d12d3a6",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "nice",
+  "author": "Rafiqul Islam",
+  "version": "9.24.0",
+  "date": "2026-12-07",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Rafiqul Islam,\n\nThank you for the 5-star rating! It’s wonderful to have your appreciation.\n\nRegards,\nMashreq",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "id": "play-e1c97b1f-57c4-4c24-8966-f0d41975442e",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "great....",
+  "author": "Hanif Mughal",
+  "version": "9.24.0",
+  "date": "2026-12-07",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Hanif Mughal,\nYour appreciation brightens our day! We're always here to support you, so feel free to reach out anytime.\nRegards,\nMashreq",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "id": "play-25f7410d-6f4f-4517-b301-dd4c5bee3079",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "nice",
+  "author": "Bhaskar puvvala",
+  "version": "9.24.0",
+  "date": "2026-12-07",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Bhaskar puvvala,\nThank you for your 5-star rating. We’re delighted to have your support.\nRegards,\nMashreq",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "id": "play-cf25da3c-12e0-41c2-9c11-f3224f4e9d2b",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "very good service",
+  "author": "Shaik Mohi",
+  "version": "9.24.0",
+  "date": "2026-12-07",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Shaik Mohi,\nWe are pleased to know that you had a positive experience with our service. Your review is greatly appreciated and encourages us to continue providing excellent service.\nRegards,\nMashreq",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "id": "play-173fb901-2e3e-408f-a1a6-88ce657c0d60",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "Every time the mobile app intermittent issues why like this",
+  "author": "Shabeeb Shabi",
+  "version": "",
+  "date": "2026-12-07",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Shabeeb, We regret the inconvenience caused. As part of ongoing upgrades, the Mashreq Mobile App is currently experiencing intermittent issues. We appreciate your patience while we work to resolve this. For further assistance, kindly write to us at smfeedback@mashreq.com, mentioning the reference number #684832, and our team will help you.",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "play-6585635f-471f-4fc2-896e-d1f78ed312a2",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "شكراً",
+  "author": "Lina hamed",
+  "version": "9.24.0",
+  "date": "2026-12-08",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "عميلنا العزيز،\nإنه لمن المشجع لنا معرفة أنك أحببت خدمتنا. لا شيء يسعدنا أكثر من سماع آراء عملائنا الإيجابية.\nتحياتنا\nالمشرق",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "id": "play-da282669-d5a3-433a-8c81-00576c25f12a",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "شكرا",
+  "author": "Muhammed Khan",
+  "version": "9.24.0",
+  "date": "2026-12-07",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "مرحبًا Muhammed Khan\nملتزمون بتوفير أفضل تجربة مصرفية لكل عملائنا، ونسعى جاهدين باستمرار للتأكد من أن كل عميل يحظى منا بالاهتمام اللازم. شكرًا لك على تقييم خدماتنا 5 نجوم.\n",
    "date": "2026-12-07"
   }
  }

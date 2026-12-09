@@ -17348,14 +17348,14 @@
  {
   "id": "play-7415ea6e-16b4-493d-a3c8-c8289d82b55c",
   "platform": "android",
-  "storefront": "ae",
+  "storefront": "eg",
   "lang": "en",
-  "rating": 5,
+  "rating": 1,
   "title": "",
-  "body": "Excellent service",
+  "body": "App is not working properly after last update. Payment of utilities and telecom can't be done. App is always showing a pop up \"We detected something blocking the application screen\". Despite all trials to solve the issue, nothing has worked properly. Hopefully there will be a solution soon.",
   "author": "Sherief Nazer",
-  "version": "4.18.0",
-  "date": "2025-11-06",
+  "version": "8.11.0",
+  "date": "2026-12-08",
   "votes_helpful": 0,
   "votes_total": null,
   "reply": {
@@ -292588,7 +292588,7 @@
   "author": "Arshad Hassan",
   "version": "8.11.0",
   "date": "2026-12-02",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "\"Hi Dear Customer,\nWe are truly sorry that your experience with us has been less than satisfactory. We would like to help change that.\nPlease write to us with your contact details on adibAppSupport@adib.com for us to address your concerns. Please mention (TH-#258345) in the subject line of your email.\n\nS.A\"\n",
@@ -292845,6 +292845,78 @@
   "reply": {
    "body": "عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-258986)\nك.ي",
    "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "play-aab76613-56af-49d4-963f-a420ae5c704f",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "it's good 👍😊",
+  "author": "Tanveer Haider",
+  "version": "8.11.0",
+  "date": "2026-12-08",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your feedback! We're happy to hear that you like the app. Your support is greatly appreciated!\n\nA.A",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "id": "play-a7efd0ed-ea05-4d9f-9dc8-55aecf4a8cc9",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 2,
+  "title": "",
+  "body": "Very disappointing experience. The app keeps displaying “ePIN temporarily unavailable for Android users,” preventing me from accessing essential banking services. ADIB needs to fix this technical issue urgently.",
+  "author": "Martha Ritah",
+  "version": "8.11.0",
+  "date": "2026-12-07",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer, We are sorry for the inconvenient caused for while using ADIB App. We would like to know more about your experience.\nPlease write to us with your contact details on adibAppSupport@adib.com and our team will make this right for you. Please mention (TH-259218) in the subject line of your email.\nK.Y",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "id": "play-ce00f618-0e61-4879-9897-97cbd2f8e8db",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Excellent app",
+  "author": "Mohammed Gheyath",
+  "version": "8.11.0",
+  "date": "2026-12-07",
+  "votes_helpful": 2,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer,\nThank you for your wonderful feedback. We are continuously working on adding more features to our app to make your experience better.\nWe appreciate your feedback and star rating. Please feel free to reach out to us anytime if you have any questions!\nK.Y",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "id": "play-1f62b320-440d-4fde-80af-8a38a8d46d58",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 2,
+  "title": "",
+  "body": "application is causing problems while I try to add new beneficiary. when I click relationship with the beneficiary, popup is misaligned to the bottom. I don't know what's it. software issue.",
+  "author": "Indulal Premrajan",
+  "version": "8.11.0",
+  "date": "2026-12-07",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer, We are sorry for the inconvenient caused for while using ADIB App. We would like to know more about your experience.\nPlease write to us with your contact details on adibAppSupport@adib.com and our team will make this right for you. Please mention (TH-259198) in the subject line of your email.\nK.Y",
+   "date": "2026-12-08"
   }
  }
 ]

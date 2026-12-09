@@ -2158,5 +2158,35 @@
   "votes_total": 0,
   "reply": null,
   "generation": "new"
+ },
+ {
+  "id": "ios-14886280220",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "One of the Best Banking Experiences",
+  "body": "I am extremely happy with ADCB and its banking services. One of the best banking experiences I have had in the UAE. The mobile banking application is convenient, user-friendly, and makes managing finances so easy. I truly appreciate the quality of service, professionalism, and overall customer experience.\n\nThank you, ADCB, for providing such excellent banking services. Keep up the great work! Highly recommended",
+  "author": "khan, 33",
+  "version": "1.63",
+  "date": "2026-12-07",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "ios-14882942870",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "good",
+  "body": "good",
+  "author": "halanew1",
+  "version": "1.63",
+  "date": "2026-12-07",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null,
+  "generation": "new"
  }
 ]
