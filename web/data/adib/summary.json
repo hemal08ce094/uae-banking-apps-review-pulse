@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "months": [
   "2016-10",
   "2016-11",
@@ -125,7 +125,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-09",
+ "collected": "2026-12-10",
  "coverage": {
   "phase": 1,
   "text": "deep crawl phase 1 of 2 complete, phase 2 running",
@@ -150,21 +150,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.adib.mobile",
   "store_rating": {
    "ios": {
-    "avg": 4.69003,
-    "count": 261244,
-    "version": "8.11.10"
+    "avg": 4.68994,
+    "count": 261362,
+    "version": "8.12.0"
    },
    "android": {
-    "avg": 4.5865936,
-    "count": 46601,
-    "reviews": 15486,
-    "version": "8.11.0",
+    "avg": 4.587055,
+    "count": 46616,
+    "reviews": 15489,
+    "version": "8.12.0",
     "histogram": [
-     3379,
-     565,
-     877,
-     2289,
-     39485
+     3383,
+     555,
+     879,
+     2281,
+     39512
     ],
     "installs": "1,000,000+"
    }
@@ -174,37 +174,37 @@
     "all": {
      "trackName": "ADIB Mobile Banking",
      "sellerName": "ABU DHABI ISLAMIC BANK",
-     "averageUserRating": 4.69003,
-     "userRatingCount": 261244,
-     "version": "8.11.10",
-     "currentVersionReleaseDate": "2026-11-16T07:25:46Z",
+     "averageUserRating": 4.68994,
+     "userRatingCount": 261362,
+     "version": "8.12.0",
+     "currentVersionReleaseDate": "2026-12-09T15:30:01Z",
      "releaseDate": "2016-09-29T11:47:00Z",
      "minimumOsVersion": "13.0",
      "contentAdvisoryRating": "4+",
-     "fileSizeBytes": "491063296",
+     "fileSizeBytes": "486607872",
      "genres": [
       "Finance"
      ],
-     "releaseNotes": "We’re continuously enhancing the ADIB Mobile App to make your banking experience simpler, more accessible, and more convenient. Thank you for your feedback, which helps us deliver meaningful improvements with every release.\n\n •   Enjoy the new experience in ADIB Mobile using Hindi and Urdu languages, making banking more accessible in your preferred language.\n •   Explore the newly Universal Account, with an enhanced onboarding experience and updated eligibility.\n •   General enhancements, performance improvements, and bug fixes. \n\nWe continue to improve the ADIB Mobile App, thanks to your feedback."
+     "releaseNotes": "We’re continuously enhancing the ADIB Mobile App to make your banking experience simpler, more accessible, and more convenient. Thank you for your valuable feedback, which helps us deliver meaningful improvements with every release.\n\n •   New Products & Services: Golden Visa Term Deposits, monthly profit for eligible Wakala Investments, and Digital Liability Letters\n •   Enhanced Experience: Introduced VoiceOver accessibility, easier access to frequently used services, Relationship Manager details, simplified KYC journeys, Enhanced Transfers features\n •   Performance: Additional enhancements to improve app stability, reliability, and overall performance."
     }
    },
    "android": {
     "all": {
      "title": "ADIB Mobile Banking",
-     "score": 4.5865936,
-     "ratings": 46601,
-     "reviews": 15486,
+     "score": 4.587055,
+     "ratings": 46616,
+     "reviews": 15489,
      "histogram": [
-      3379,
-      565,
-      877,
-      2289,
-      39485
+      3383,
+      555,
+      879,
+      2281,
+      39512
      ],
-     "version": "8.11.0",
+     "version": "8.12.0",
      "installs": "1,000,000+",
      "released": "Oct 16, 2016",
-     "updated": 1794814273,
+     "updated": 1796830384,
      "developer": "Abu Dhabi Islamic Bank",
      "genre": "Finance"
     }
@@ -212,48 +212,48 @@
   }
  },
  "totals": {
-  "all": 19627,
-  "ios": 2303,
-  "android": 17324,
+  "all": 19635,
+  "ios": 2304,
+  "android": 17331,
   "first": "2016-10-19",
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "avg": 4.14,
   "avg_ios": 3.59,
   "avg_android": 4.21,
   "hist": [
-   3280,
+   3281,
    500,
    579,
-   1090,
-   14178
+   1092,
+   14183
   ],
   "hist_ios": [
    658,
    101,
    110,
    102,
-   1332
+   1333
   ],
   "hist_android": [
-   2622,
+   2623,
    399,
    469,
-   988,
-   12846
+   990,
+   12850
   ],
   "sentiment": {
-   "negative": 3873,
-   "positive": 15411,
+   "positive": 15418,
+   "negative": 3874,
    "neutral": 343
   },
   "langs": [
    [
     "en",
-    9918
+    9925
    ],
    [
     "ar",
-    9586
+    9587
    ],
    [
     "fr",
@@ -283,7 +283,7 @@
   "storefronts_ios": [
    [
     "ae",
-    1985
+    1986
    ],
    [
     "us",
@@ -330,8 +330,8 @@
     3
    ]
   ],
-  "with_text": 19627,
-  "untagged": 2855
+  "with_text": 19635,
+  "untagged": 2860
  },
  "monthly": {
   "all": [
@@ -2031,30 +2031,30 @@
    },
    {
     "month": "2026-11",
-    "count": 246,
+    "count": 245,
     "avg": 3.64,
     "neg": 81,
-    "pos": 161,
+    "pos": 160,
     "hist": [
      73,
      8,
      7,
      4,
-     154
+     153
     ]
    },
    {
     "month": "2026-12",
-    "count": 38,
-    "avg": 3.55,
-    "neg": 13,
-    "pos": 23,
+    "count": 47,
+    "avg": 3.7,
+    "neg": 14,
+    "pos": 31,
     "hist": [
-     9,
+     10,
      4,
      2,
-     3,
-     20
+     5,
+     26
     ]
    }
   ],
@@ -3769,16 +3769,16 @@
    },
    {
     "month": "2026-12",
-    "count": 15,
-    "avg": 3.73,
+    "count": 16,
+    "avg": 3.81,
     "neg": 5,
-    "pos": 10,
+    "pos": 11,
     "hist": [
      3,
      2,
      0,
      1,
-     9
+     10
     ]
    }
   ],
@@ -5479,30 +5479,30 @@
    },
    {
     "month": "2026-11",
-    "count": 207,
+    "count": 206,
     "avg": 3.59,
     "neg": 71,
-    "pos": 134,
+    "pos": 133,
     "hist": [
      66,
      5,
      4,
      4,
-     128
+     127
     ]
    },
    {
     "month": "2026-12",
-    "count": 23,
-    "avg": 3.43,
-    "neg": 8,
-    "pos": 13,
+    "count": 31,
+    "avg": 3.65,
+    "neg": 9,
+    "pos": 20,
     "hist": [
-     6,
+     7,
      2,
      2,
-     2,
-     11
+     4,
+     16
     ]
    }
   ]
@@ -6759,14 +6759,14 @@
   {
    "key": "stability",
    "label": "Crashes & errors",
-   "count": 1519,
+   "count": 1520,
    "negative": 1164,
-   "positive": 299,
+   "positive": 300,
    "neutral": 56,
-   "avg": 1.95,
+   "avg": 1.96,
    "ios": 392,
-   "android": 1127,
-   "share_of_negative": 0.301,
+   "android": 1128,
+   "share_of_negative": 0.3,
    "monthly": {
     "ios": [
      [
@@ -7997,9 +7997,9 @@
       4
      ],
      [
-      4,
+      5,
       2,
-      2
+      3
      ]
     ]
    }
@@ -17976,14 +17976,14 @@
       1
      ],
      [
-      5,
       4,
-      1
+      4,
+      0
      ],
      [
+      1,
       0,
-      0,
-      0
+      1
      ]
     ]
    }
@@ -17998,7 +17998,7 @@
    "avg": 2.39,
    "ios": 93,
    "android": 197,
-   "share_of_negative": 0.048,
+   "share_of_negative": 0.047,
    "monthly": {
     "ios": [
      [
@@ -22968,14 +22968,14 @@
       2
      ],
      [
-      3,
       2,
-      1
+      2,
+      0
      ],
      [
+      1,
       0,
-      0,
-      0
+      1
      ]
     ]
    }
@@ -32019,11 +32019,11 @@
   {
    "platform": "android",
    "version": "8.3.4",
-   "count": 71,
-   "avg": 4.58,
-   "neg_share": 0.099,
+   "count": 72,
+   "avg": 4.57,
+   "neg_share": 0.097,
    "first": "2026-04-07",
-   "last": "2026-05-10",
+   "last": "2026-12-08",
    "top_themes": [
     "stability",
     "login",
@@ -32198,9 +32198,9 @@
   {
    "platform": "android",
    "version": "8.10.0",
-   "count": 102,
+   "count": 101,
    "avg": 4.38,
-   "neg_share": 0.147,
+   "neg_share": 0.149,
    "first": "2026-10-19",
    "last": "2026-11-23",
    "top_themes": [
@@ -32212,11 +32212,11 @@
   {
    "platform": "android",
    "version": "8.10.6",
-   "count": 43,
-   "avg": 4.12,
-   "neg_share": 0.209,
+   "count": 44,
+   "avg": 4.14,
+   "neg_share": 0.205,
    "first": "2026-11-08",
-   "last": "2026-11-30",
+   "last": "2026-12-09",
    "top_themes": [
     "stability",
     "transfers",
@@ -32226,11 +32226,11 @@
   {
    "platform": "android",
    "version": "8.11.0",
-   "count": 103,
-   "avg": 2.98,
-   "neg_share": 0.495,
+   "count": 107,
+   "avg": 3.01,
+   "neg_share": 0.486,
    "first": "2026-11-17",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "top_themes": [
     "stability",
     "update",
@@ -32240,11 +32240,11 @@
   {
    "platform": "ios",
    "version": "8.11.10",
-   "count": 37,
-   "avg": 3.97,
-   "neg_share": 0.243,
+   "count": 38,
+   "avg": 4,
+   "neg_share": 0.237,
    "first": "2026-11-16",
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "top_themes": [
     "update",
     "transfers",
@@ -32253,14 +32253,14 @@
   }
  ],
  "replies": {
-  "count": 12511,
-  "android": 11020,
+  "count": 12518,
+  "android": 11027,
   "ios": 1491,
   "rate_android": 0.636,
   "rate_ios": 0.647,
   "median_lag_days": 0.0,
   "by_year": {
-   "2026": 2081,
+   "2026": 2088,
    "2025": 2322,
    "2024": 1976,
    "2023": 2128,
@@ -32272,8 +32272,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 2218,
-   "bytes": 1448160
+   "count": 2226,
+   "bytes": 1452852
   },
   {
    "year": "2025",
@@ -32338,6 +32338,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 277431
+  "bytes": 277543
  }
 }

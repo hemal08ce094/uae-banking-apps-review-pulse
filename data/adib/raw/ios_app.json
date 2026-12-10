@@ -1,16 +1,16 @@
 {
  "trackName": "ADIB Mobile Banking",
  "sellerName": "ABU DHABI ISLAMIC BANK",
- "averageUserRating": 4.69003,
- "userRatingCount": 261244,
- "version": "8.11.10",
- "currentVersionReleaseDate": "2026-11-16T07:25:46Z",
+ "averageUserRating": 4.68994,
+ "userRatingCount": 261362,
+ "version": "8.12.0",
+ "currentVersionReleaseDate": "2026-12-09T15:30:01Z",
  "releaseDate": "2016-09-29T11:47:00Z",
  "minimumOsVersion": "13.0",
  "contentAdvisoryRating": "4+",
- "fileSizeBytes": "491063296",
+ "fileSizeBytes": "486607872",
  "genres": [
   "Finance"
  ],
- "releaseNotes": "We\u2019re continuously enhancing the ADIB Mobile App to make your banking experience simpler, more accessible, and more convenient. Thank you for your feedback, which helps us deliver meaningful improvements with every release.\n\n \u2022   Enjoy the new experience in ADIB Mobile using Hindi and Urdu languages, making banking more accessible in your preferred language.\n \u2022   Explore the newly Universal Account, with an enhanced onboarding experience and updated eligibility.\n \u2022   General enhancements, performance improvements, and bug fixes.\u2028\n\nWe continue to improve the ADIB Mobile App, thanks to your feedback."
+ "releaseNotes": "We\u2019re continuously enhancing the ADIB Mobile App to make your banking experience simpler, more accessible, and more convenient. Thank you for your valuable feedback, which helps us deliver meaningful improvements with every release.\n\n \u2022   New Products & Services: Golden Visa Term Deposits, monthly profit for eligible Wakala Investments, and Digital Liability Letters\n \u2022   Enhanced Experience: Introduced VoiceOver accessibility, easier access to frequently used services, Relationship Manager details, simplified KYC journeys, Enhanced Transfers features\n \u2022   Performance: Additional enhancements to improve app stability, reliability, and overall performance."
 }

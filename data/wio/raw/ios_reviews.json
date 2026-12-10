@@ -558,5 +558,19 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14887707607",
+  "platform": "ios",
+  "storefront": "us",
+  "rating": 1,
+  "title": "Account opening time",
+  "body": "I don’t understand why is taking that much time to open account in this bank. If you see this comment , contact me",
+  "author": "12244afsn111!&",
+  "version": "1.78.0",
+  "date": "2026-12-08",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

@@ -274870,7 +274870,7 @@
   "author": "Andrew Beaton",
   "version": "3.7.96",
   "date": "2026-11-30",
-  "votes_helpful": 3,
+  "votes_helpful": 4,
   "votes_total": null,
   "reply": {
    "body": "Dear Andrew, thank you for reaching out. We're sorry to hear you're having trouble logging in. Kindly share your details in a private message on Facebook @FAB or X (formerly Twitter) @FABConnects so that our team can assist you.",
@@ -275691,11 +275691,11 @@
   "lang": "en",
   "rating": 1,
   "title": "",
-  "body": "login to app becomes more and more problematic. first you enter 6 digit pin, then you need to scan EID, then face recognition, then blinking eye. after all these steps you get into the app...",
+  "body": "we are living in 2026 and we can still not download a statement with specific dates. also login to app becomes more and more problematic. first you enter 6 digit pin, then you need to scan EID, then face recognition, then blinking eye. after all these steps you get into the app...",
   "author": "Tamer Koksalan",
-  "version": "3.7.96",
-  "date": "2026-11-27",
-  "votes_helpful": 4,
+  "version": "3.7.98",
+  "date": "2026-12-09",
+  "votes_helpful": 5,
   "votes_total": null,
   "reply": {
    "body": "Dear Tamer, thank you for your feedback. We understand your frustration. We recommend enabling biometric login to ensure quicker, more secure access to your account in the future.",
@@ -276081,7 +276081,10 @@
   "date": "2026-12-05",
   "votes_helpful": 1,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Muhammad, thank you for your kind words. We're glad you're enjoying the app.",
+   "date": "2026-12-10"
+  }
  },
  {
   "id": "play-dcb311ac-cc63-4b89-9621-8f234fe8727e",
@@ -276126,7 +276129,10 @@
   "date": "2026-12-05",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": ".عميلنا العزيز، شكراً لك على ملاحظاتك القيّمة. يسعدنا أن نعلم أنك تستمتع بتجربتك معنا",
+   "date": "2026-12-10"
+  }
  },
  {
   "id": "play-0af07d64-eb79-463d-a521-d837cfb286c8",
@@ -276171,7 +276177,10 @@
   "date": "2026-12-05",
   "votes_helpful": 1,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Syed, thank you for your positive feedback. We appreciate your support.",
+   "date": "2026-12-10"
+  }
  },
  {
   "id": "play-4a365076-b941-4dd4-9ba0-31bb09f43259",
@@ -276216,7 +276225,10 @@
   "date": "2026-12-06",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "عميلنا العزيز، شكراً لملاحظاتك. يسعدنا أن نعلم أن تجربتك كانت إيجابية",
+   "date": "2026-12-10"
+  }
  },
  {
   "id": "play-1d284749-343a-4863-a6da-4f36e49796af",
@@ -276291,7 +276303,10 @@
   "date": "2026-12-06",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": ".عميلنا العزيز، نشكرك على مشاركة ملاحظاتك معنا ونقدّر اهتمامك. شكراً لك",
+   "date": "2026-12-10"
+  }
  },
  {
   "id": "play-0933ef38-356f-466d-8591-01af38c92f24",
@@ -276306,7 +276321,10 @@
   "date": "2026-12-07",
   "votes_helpful": 1,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Customer, thank you for your positive feedback about the app's user-friendliness.",
+   "date": "2026-12-10"
+  }
  },
  {
   "id": "play-d759c298-5706-46e9-a895-d32b0c3d79a5",
@@ -276336,6 +276354,93 @@
   "date": "2026-12-08",
   "votes_helpful": 0,
   "votes_total": null,
+  "reply": {
+   "body": "!عميلنا العزيز، نقدّر ملاحظاتك الإيجابية. شكراً لك",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": "play-c7d7b70d-ba68-4d8f-9684-6014a472c8b9",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Excellent Service",
+  "author": "Noushad Noushad",
+  "version": "",
+  "date": "2026-12-09",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Noushad, we're glad you're enjoying our services. Thank you for sharing your thoughts.",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": "play-cafe62c4-94db-4411-b114-0c64d41cb0b6",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "Very bad experience as a new user who transferred his salary to FAB. I'll consider others banks",
+  "author": "Christodoulos Lemperos",
+  "version": "3.7.96",
+  "date": "2026-12-08",
+  "votes_helpful": 0,
+  "votes_total": null,
   "reply": null
+ },
+ {
+  "id": "play-a2f95a3e-f707-42b2-87d3-c438bc06409b",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "very slow ridiculous service I'm doing trading and I got my pay out in fab my account . they blocked my account since 23 November 2026 to until now. either I was provided all related documents and details. they always said we are sending email we can't do anything. I'm recommending to people please check properly about bank before opening your account. even I'm visiting bank and calling costumer service same story",
+  "author": "Awais muzaffar Muzaffar",
+  "version": "3.7.96",
+  "date": "2026-12-08",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-5d72f60a-98dc-4550-b85f-6c98cdf8d970",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "best bank",
+  "author": "Luqman Khan",
+  "version": "3.7.96",
+  "date": "2026-12-08",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Luqman, thank you for your kind words. We appreciate your support.",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": "play-684d098d-fecf-450d-ae0b-6ecea412ebe2",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "ممتاز جدا",
+  "author": "Adel Soltan",
+  "version": "3.7.96",
+  "date": "2026-12-09",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": ".عميلنا العزيز، شكراً لك على ملاحظاتك القيّمة. يسعدنا أن نعلم أنك تستمتع بتجربتك معنا",
+   "date": "2026-12-10"
+  }
  }
 ]

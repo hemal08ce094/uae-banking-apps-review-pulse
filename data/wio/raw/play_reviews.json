@@ -15175,11 +15175,29 @@
   "author": "Max TyT",
   "version": "1.78.0",
   "date": "2026-12-08",
-  "votes_helpful": 1,
+  "votes_helpful": 2,
   "votes_total": null,
   "reply": {
    "body": "Hello. We're sorry for the inconvenience caused. Once you log in to your Wio Personal app, you can tap on the Inbox icon in the top-right corner to view your notifications. If you're still experiencing issues with approving your online transactions, please reach out to us so via DM through any social channels so we can assist you further.",
    "date": "2026-12-08"
+  }
+ },
+ {
+  "id": "play-4ed799b2-e7d8-4c5c-986d-9a8334c230b9",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "OTP for mobile number is not received.",
+  "author": "Danish Husain",
+  "version": "1.78.0",
+  "date": "2026-12-09",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello. We apologize for the inconvenience caused. We're unable to identify you. We'd like to kindly ask you to share your contact details via DM through Facebook, Instagram, or X so that we can get this checked.",
+   "date": "2026-12-09"
   }
  }
 ]

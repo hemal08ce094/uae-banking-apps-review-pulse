@@ -1,19 +1,19 @@
 {
  "title": "ADIB Mobile Banking",
- "score": 4.5865936,
- "ratings": 46601,
- "reviews": 15486,
+ "score": 4.587055,
+ "ratings": 46616,
+ "reviews": 15489,
  "histogram": [
-  3379,
-  565,
-  877,
-  2289,
-  39485
+  3383,
+  555,
+  879,
+  2281,
+  39512
  ],
- "version": "8.11.0",
+ "version": "8.12.0",
  "installs": "1,000,000+",
  "released": "Oct 16, 2016",
- "updated": 1794814273,
+ "updated": 1796830384,
  "developer": "Abu Dhabi Islamic Bank",
  "genre": "Finance"
 }

@@ -1,19 +1,19 @@
 {
  "title": "Mashreq UAE - Digital Banking",
- "score": 4.7612,
- "ratings": 162528,
- "reviews": 12066,
+ "score": 4.761054,
+ "ratings": 162756,
+ "reviews": 12075,
  "histogram": [
-  4481,
-  971,
-  3245,
-  11473,
-  142352
+  4498,
+  986,
+  3222,
+  11485,
+  142560
  ],
- "version": "9.24.0",
+ "version": "9.25.0",
  "installs": "1,000,000+",
  "released": "Mar 21, 2012",
- "updated": 1795175587,
+ "updated": 1796381144,
  "developer": "Mashreq",
  "genre": "Finance"
 }

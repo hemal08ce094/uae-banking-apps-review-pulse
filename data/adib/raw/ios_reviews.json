@@ -1300,5 +1300,19 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14886502030",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "Amazing",
+  "body": "The best bank and best application ever. Amazing!",
+  "author": "BasemMAA",
+  "version": "8.11.10",
+  "date": "2026-12-08",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]
