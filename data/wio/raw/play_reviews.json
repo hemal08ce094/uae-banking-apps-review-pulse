@@ -15199,5 +15199,41 @@
    "body": "Hello. We apologize for the inconvenience caused. We're unable to identify you. We'd like to kindly ask you to share your contact details via DM through Facebook, Instagram, or X so that we can get this checked.",
    "date": "2026-12-09"
   }
+ },
+ {
+  "id": "play-1df5c6e4-a589-4b12-93da-728701e64b41",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "Dishonest Bank",
+  "author": "Hammad",
+  "version": "1.78.0",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello. We're sorry to know about how you feel. We're unable to identify you. We'd like to kindly ask you to share your contact details via DM through Facebook, Instagram, or X so that we can address your concerns.",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "id": "play-95f55623-09d4-43aa-b1e0-d7c7609ac597",
+  "platform": "android",
+  "storefront": "ru",
+  "lang": "ru",
+  "rating": 1,
+  "title": "",
+  "body": "👎It's very inconvenient to register :( there are a lot of questions, The chat with support is a bot that sends the same thing over and over again. 👎 It's a pity I didn't look at the reviews first.",
+  "author": "RMR",
+  "version": "1.78.0",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello. We apologize for the inconvenience caused. We're unable to identify you. We'd like to kindly ask you to share your contact details via DM through Facebook, Instagram, or X so that we can help you.",
+   "date": "2026-12-10"
+  }
  }
 ]

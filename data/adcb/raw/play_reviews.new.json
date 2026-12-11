@@ -149869,7 +149869,7 @@
   "author": "Alby James",
   "version": "1.63",
   "date": "2026-12-06",
-  "votes_helpful": 2,
+  "votes_helpful": 3,
   "votes_total": null,
   "reply": {
    "body": "We're sorry for the inconvenience, Alby. Please try clearing the app's cache and ensuring you're using the latest version. You may also try uninstalling and reinstalling the app. If the issue persists, please email us at appreview@adcb.com from your registered email address so we can assist further. M.I",
@@ -150442,6 +150442,203 @@
   "votes_helpful": 0,
   "votes_total": null,
   "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-e16a8235-27ea-4785-9875-9294f4696ec7",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Superb service",
+  "author": "Imran Moon",
+  "version": "1.64",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Appreciate the love! We're glad the app is working well for you. R.B",
+   "date": "2026-12-11"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-11ae6818-aaad-49e0-a6cc-741aaf8afcd5",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "excellent service 👏",
+  "author": "Bhim Bosito",
+  "version": "1.63",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you so much for your kind review. We will continue to walk the extra mile and exceed your expectations. R.B",
+   "date": "2026-12-11"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-377766c8-8857-46f7-9302-3b6c70b10767",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "这几天突然被拦截，打不开，太麻烦了",
+  "author": "CQ Liu",
+  "version": "1.45",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-941828f2-e751-428d-9175-d417713d3b36",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good",
+  "author": "Rakesh Gollapelli",
+  "version": "1.64",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-e6fa258b-dda4-4388-a922-c5de9f6e5a59",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "great",
+  "author": "Yaseen Jutt",
+  "version": "1.63",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. R.B",
+   "date": "2026-12-11"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-9cc88ebf-c1c5-476f-91d7-443d199bbd59",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 4,
+  "title": "",
+  "body": "good service",
+  "author": "Shadrach Quansah",
+  "version": "1.63",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-d9b1f4d4-c0cb-4484-b78e-7c27a506d42f",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "the app has always been good with stability and flexibility to use however today is inactive.",
+  "author": "GUTSGRIT",
+  "version": "1.64",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-822990aa-d073-4bda-8d6c-25ab88abd093",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "very very good app",
+  "author": "Raman Singh sikri",
+  "version": "1.63",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "So glad to hear you're having a good experience! We're always here to make it even better R.B",
+   "date": "2026-12-11"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-bf1a25aa-d678-472b-b5dc-21caa17177f0",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 2,
+  "title": "",
+  "body": "The old app was much smoother than the new one.",
+  "author": "Faheem SHADID",
+  "version": "",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "we're sorry your experience with our app has been disappointing. Your comments are valuable to us, and we'll make sure they're shared with the relevant team M.J",
+   "date": "2026-12-10"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-ddec2bdd-e267-467c-b46c-ddb9b1d1c8a7",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "easy to make transactions",
+  "author": "Harsha Sidhnani",
+  "version": "1.63",
+  "date": "2026-12-09",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. R.B",
+   "date": "2026-12-11"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-d7e715bd-a3b2-4fa7-915a-a108ceb7d0db",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "ممتازه",
+  "author": "Mamdouh Barakat",
+  "version": "1.64",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "نقدّر كلماتك الجميلة! يسعدنا أن التطبيق يعمل بشكل جيد معك. R.B",
+   "date": "2026-12-11"
+  },
   "generation": "new"
  }
 ]

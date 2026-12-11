@@ -429871,7 +429871,7 @@
   "author": "Владимир Музюкин",
   "version": "26.11.10",
   "date": "2026-12-03",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "Hi, thank you for taking the time to share your experience with the issue you encountered in our Mobile Banking App after the update. Your feedback is important for our improvement. If you need further assistance, please contact us via email at mobilebankingdev@emiratesnbd.com and include reference number EBG-03077 in the subject line.",
@@ -430917,7 +430917,10 @@
   "date": "2026-12-09",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Calum, we appreciate you highlighting these issues. We recognize the significance of clear communication, and your feedback is valuable for enhancing our service. Please contact us via email at mobilebankingdev@emiratesnbd.com from your registered email ID and include your reference number EBG-03101 in the subject line.",
+   "date": "2026-12-11"
+  }
  },
  {
   "id": "play-3e391459-4dea-4aac-a034-a0b14aae13a9",
@@ -431025,6 +431028,312 @@
   "reply": {
    "body": "Hi Deepak, thank you so much for your kind words about our Mobile Banking App. We’re thrilled to hear that you’re happy with our service. Your support inspires us to keep delivering outstanding banking experiences for all our valued customers.",
    "date": "2026-12-09"
+  }
+ },
+ {
+  "id": "play-fa7a545c-c845-44b3-aac1-fc218860acd8",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "ENBD X is safe and secure",
+  "author": "Kaila Mik",
+  "version": "26.11.10",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Kaila, we appreciate you taking the time to share your thoughts on our Mobile Banking App. It's wonderful to hear that you prioritize safety and security in your banking experience. Your feedback motivates us to continue providing outstanding services for all our users.",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "id": "play-4e6126a1-fbcf-468e-b06a-84541c86d5a2",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good",
+  "author": "Amit Maurya",
+  "version": "26.11.11",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Amit, we are grateful for your kind words regarding our Mobile Banking App. It's wonderful to know that you find our service praiseworthy. Your encouragement inspires us to continue delivering outstanding experiences for all our valued customers.",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "id": "play-1ef319f2-9a57-4579-aa12-b36020d1881e",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good Bank",
+  "author": "Hiteshkumar Chauhan",
+  "version": "26.11.11",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Hiteshkumar, we are thrilled to hear your positive feedback regarding our Mobile Banking App. It's wonderful to know that you appreciate our services. Your kind words inspire us to continue providing outstanding banking experiences for all our valued customers.",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "id": "play-148a90eb-930b-499b-94b6-e1c0848ca5d7",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "UNUSABLE. Asks to disable TalkBack but it's already disabled in my Android device!",
+  "author": "Max Burmistrov",
+  "version": "26.11.11",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Max, please go to Settings > Accessibility, turn off Talkback, and disable everything under Installed Apps. If you still need assistance, email us at mobilebankingdev@emiratesnbd.com using the subject line EBG-03105. Once fixed, we would appreciate it if you could update your app rating.",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "id": "play-f6ab7171-7607-4ca1-af3c-e6a131ea6214",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "the worst banking app ever",
+  "author": "Asmaa Samir",
+  "version": "26.11.10",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Asmaa, we appreciate your feedback on our Mobile Banking App. We're dedicated to improving your experience and would love to hear any additional details you wish to share. Feel free to reach out to us at mobilebankingdev@emiratesnbd.com, making sure to include your reference number EBG-03104 in the subject line. You can also contact us",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "id": "play-c8b7dfcb-ee87-4e11-acd0-65a7fcbd05ea",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "great",
+  "author": "Michael akakpo",
+  "version": "26.11.10",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Michael, we truly appreciate your wonderful review of our Mobile Banking App. It's fantastic to know that you enjoy our service. Your feedback motivates us to continue providing outstanding banking experiences for all our valued customers.",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "id": "play-3536d021-6385-43e7-987e-a60c56dd2073",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "I rate the bank because its smooth in process 🤗",
+  "author": "Frank Ramathan",
+  "version": "26.11.11",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Frank, we are thrilled to hear your positive feedback regarding our Mobile Banking App. It’s wonderful to know that you find our services smooth and efficient. Your encouraging words inspire us to keep delivering outstanding banking experiences for all our valued customers.",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "id": "play-a4564af8-fbdf-448f-aed1-d1685802c210",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good service 👍",
+  "author": "Muhammad Tahir Tahir",
+  "version": "",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Muhammad Tahir, thank you so much for your thoughtful feedback about our Mobile Banking App. We are thrilled to hear that you are happy with our service. Your encouraging words motivate us to continue delivering outstanding banking experiences for all our valued customers.",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "id": "play-8e26b461-28b3-4343-a1a0-c0f3eb5481a5",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "they will close your account suddenly once day",
+  "author": "Mohamed Mazen",
+  "version": "",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Mohamed, thank you for highlighting this issue. Your feedback is important for us to improve our services. Please contact us at mobilebankingdev@emiratesnbd.com, ensuring you include your reference number in the subject line for better assistance. Kindly mention reference details EBG-03103 in the subject line.",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "id": "play-d9e4113d-a7ae-4391-a02f-36b6f81c496a",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "very good",
+  "author": "Imtiaz",
+  "version": "26.11.10",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Imtiaz, we appreciate your kind feedback regarding our Mobile Banking App. It’s wonderful to hear that you are satisfied with our service. Your positive experience motivates us to continue providing the best banking solutions available.",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "id": "play-626bf629-c350-4d21-8789-d3772a840232",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "easy to use app 👍",
+  "author": "Ansar",
+  "version": "",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Ansar, we appreciate your fantastic review of our Mobile Banking App. It’s great to hear that you find it easy to use. Your support inspires us to continue delivering outstanding service to all our valued customers.",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "id": "play-030dfc74-f94d-4e5f-ad5c-15ab1d2796aa",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Always Helpful",
+  "author": "esteyak ahmad",
+  "version": "26.11.10",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Esteyak, we truly appreciate your fantastic feedback about our Mobile Banking App. It's wonderful to know that you find our services beneficial. Your encouragement motivates us to continue providing outstanding service to all our valued customers.",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": "play-01cc27a0-171d-4d90-8b0c-55384f722e53",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good",
+  "author": "Mehboob Ullah",
+  "version": "26.11.10",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Mehboob, we appreciate your wonderful feedback regarding our Mobile Banking App. It's great to know that you are satisfied with our service. Your encouragement motivates us to keep delivering the finest banking experience for all our valued customers.",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": "play-c7d3a981-ea1f-46b8-ae67-aa0283c08cf9",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "fantastic",
+  "author": "DARWISH KHAN",
+  "version": "26.11.10",
+  "date": "2026-12-09",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Darwish, your wonderful feedback about our Mobile Banking App truly brightened our day. We are grateful for your kind words and delighted to hear that our service has fulfilled your expectations. Thank you for being a valued customer and for your continued support.",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": "play-15d0f585-5907-4130-a138-287a35683307",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Very Good 👍",
+  "author": "BilalAhmed Khan",
+  "version": "26.11.10",
+  "date": "2026-12-09",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Bilalahmed, we appreciate your thoughtful feedback about our Mobile Banking App. It's wonderful to know that you are happy with our service. Your positive experience motivates us to keep delivering the best banking solutions we can.",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": "play-f012ae2d-7f9a-4811-8b37-5e89cad06b28",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "very nice",
+  "author": "Fahad Iqbal",
+  "version": "26.11.11",
+  "date": "2026-12-09",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Fahad, we appreciate your fantastic feedback about our Mobile Banking App. It brings us joy to know that you are happy with our service. Your encouragement motivates us to continue delivering the best banking experience for all our users.",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": "play-2e5603a4-01b7-408a-85f4-4f98356c350b",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "Biometrics - disgusting feature.",
+  "author": "Albert K",
+  "version": "26.11.11",
+  "date": "2026-12-09",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Albert, our goal is to ensure a satisfying experience for our customers, and your insights will help us improve our services. If you need any further assistance, please reach out to us via email at mobilebankingdev@emiratesnbd.com including reference number EBG-03102 in the subject line.",
+   "date": "2026-12-10"
   }
  }
 ]

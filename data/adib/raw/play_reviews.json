@@ -6964,7 +6964,7 @@
   "author": "K&K",
   "version": "8.12.0",
   "date": "2026-12-09",
-  "votes_helpful": 2,
+  "votes_helpful": 3,
   "votes_total": null,
   "reply": {
    "body": "\"Hello K&K,\nYour fantastic feedback is much appreciated! Our commitment to improving the app experience includes the addition of new features. Thank you for your star rating and valuable input. Feel free to reach out for any inquiries!\n\nS.A\"\n",
@@ -17356,7 +17356,7 @@
   "author": "Sherief Nazer",
   "version": "8.11.0",
   "date": "2026-12-08",
-  "votes_helpful": 2,
+  "votes_helpful": 4,
   "votes_total": null,
   "reply": {
    "body": "\"Dear Sherief ,\nWe appreciate your wonderful feedback! Continuous improvement is our goal, and we're actively adding features to make our app even better. Your star rating and feedback are highly valued. Reach out to us anytime with your questions!\n\nS.A\"\n",
@@ -292588,7 +292588,7 @@
   "author": "Arshad Hassan",
   "version": "8.11.0",
   "date": "2026-12-02",
-  "votes_helpful": 1,
+  "votes_helpful": 2,
   "votes_total": null,
   "reply": {
    "body": "\"Hi Dear Customer,\nWe are truly sorry that your experience with us has been less than satisfactory. We would like to help change that.\nPlease write to us with your contact details on adibAppSupport@adib.com for us to address your concerns. Please mention (TH-#258345) in the subject line of your email.\n\nS.A\"\n",
@@ -292912,7 +292912,7 @@
   "author": "Indulal Premrajan",
   "version": "8.11.0",
   "date": "2026-12-07",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "Dear Customer, We are sorry for the inconvenient caused for while using ADIB App. We would like to know more about your experience.\nPlease write to us with your contact details on adibAppSupport@adib.com and our team will make this right for you. Please mention (TH-259198) in the subject line of your email.\nK.Y",
@@ -293043,6 +293043,60 @@
   "reply": {
    "body": "عزيزي المتعامل,\nنفتخر برضاك عن خدماتنا. نواصل العمل بجدية لإضافة مزايا وخدمات جديدة لتحسين تجربتك. في حال وجود أي استفسارات، يُرجى التواصل معنا في أي وقت!\nك.ي",
    "date": "2026-12-09"
+  }
+ },
+ {
+  "id": "play-f46efa5f-2bc6-49c9-aa1a-8b46a9ae84e4",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "The Egyptian version of this application is extremely disappointing compared to the UAE version. The difference in quality, user experience, and accessibility is unacceptable The procedures are unnecessarily complicated, and even accessing and using the application is a frustrating experience. Honestly, I am seriously considering closing my account because of how difficult everything has become Just take a look at the Egyptian app's reviews. Many customers have rated it only one star",
+  "author": "Amr Farid",
+  "version": "8.12.0",
+  "date": "2026-12-09",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Dear Customer,\nWith reference to your inquiry you may please contact ADIB Egypt for assistance. You may visit their website https://www.adib.eg to know the suitible way to reach them.\n\nSA\"\n",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": "play-2e0cd94d-ed5e-419a-968c-285bde6232e1",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "التطبيق لا يعمل ويستمر بالتوقف وهذا الشي مزعج للغاية لم استطيع الدخول الى حسابي نريد حل للمشكلة",
+  "author": "مؤيد التركي",
+  "version": "8.12.0",
+  "date": "2026-12-10",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-259480)\nع.ح",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": "play-4c630acb-c803-46bb-a0a9-e1f412b41c64",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 4,
+  "title": "",
+  "body": "اتمنى دعم الدفع تكون مفعلة لهواتف الاندرويد غير السامسونج",
+  "author": "Wagdi",
+  "version": "8.12.0",
+  "date": "2026-12-09",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"السلام عليكم متعاملنا العزيز،\nنشكرك على تواصلك معنا.\nتم رفع ملاحظتك الى القسم المختص بالمصرف. شكرا على مشاركتك و نتمنى لك يومًا سعيدًا!\n\nس.ع\"\n",
+   "date": "2026-12-10"
   }
  }
 ]
