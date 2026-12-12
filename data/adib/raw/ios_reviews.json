@@ -1370,5 +1370,47 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14899117321",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "Professional banking services",
+  "body": "Thanks",
+  "author": "Lina ze",
+  "version": "8.12.0",
+  "date": "2026-12-11",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14899059949",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "Transfer",
+  "body": "Perfect , thank u ADIB",
+  "author": "Hanaa.Q",
+  "version": "8.12.0",
+  "date": "2026-12-11",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14898955338",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "Bank",
+  "body": "Very good",
+  "author": "Oyahsan",
+  "version": "8.12.0",
+  "date": "2026-12-11",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

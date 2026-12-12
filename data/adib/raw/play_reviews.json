@@ -293056,7 +293056,7 @@
   "author": "Amr Farid",
   "version": "8.12.0",
   "date": "2026-12-09",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "Hi Dear Customer,\nWith reference to your inquiry you may please contact ADIB Egypt for assistance. You may visit their website https://www.adib.eg to know the suitible way to reach them.\n\nSA\"\n",
@@ -293097,6 +293097,78 @@
   "reply": {
    "body": "\"السلام عليكم متعاملنا العزيز،\nنشكرك على تواصلك معنا.\nتم رفع ملاحظتك الى القسم المختص بالمصرف. شكرا على مشاركتك و نتمنى لك يومًا سعيدًا!\n\nس.ع\"\n",
    "date": "2026-12-10"
+  }
+ },
+ {
+  "id": "play-470ffe6a-5186-4ff5-803a-0529a7784e69",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good",
+  "author": "Mulyanah Bt Dais Rukayah",
+  "version": "8.12.0",
+  "date": "2026-12-11",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"Dear Customer, Your feedback has brightened our day! We're committed to enriching our app experience through the addition of new features. Thank you for the star rating and valuable feedback. Don't hesitate to contact us for any assistance!\nA.H\"\n",
+   "date": "2026-12-12"
+  }
+ },
+ {
+  "id": "play-aca2c951-d450-4197-96d6-4b05b9c40489",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good bank app",
+  "author": "Shakil Khan",
+  "version": "8.12.0",
+  "date": "2026-12-11",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer,\nThank you for your wonderful feedback. We are continuously working on adding more features to our app to make your experience better.\nWe appreciate your feedback and star rating. Please feel free to reach out to us anytime if you have any questions!\nK.Y",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "id": "play-59d82642-a17d-4d84-8e0e-e8539773556b",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "جيد",
+  "author": "Mahmoud Sdeek",
+  "version": "8.12.0",
+  "date": "2026-12-11",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"عزيزي المتعامل,نفتخر برضاك عن خدماتنا. نواصل العمل بجدية لإضافة مزايا وخدمات جديدة لتحسين تجربتك. في حال وجود أي استفسارات، يُرجى التواصل معنا في أي وقت!\nع.ح\"\n",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "id": "play-6b012f4f-8db6-4750-a155-9e4ed4d7f267",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "مصرف اكثر من رائع وبرنامج مريح",
+  "author": "Abdo Mustafa",
+  "version": "8.12.0",
+  "date": "2026-12-11",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"مرحبًا متعاملنا العزيز،\nنشكرك على تقييمك الإيجابي لتطبيق المصرف على الهاتف المحمول، ونفخر بسعادتك بخدماتنا. نواصل العمل على إضافة ميزات وخدمات جديدة لتعزيز تجربتك. في حال وجود أي استفسارات، يُرجى التواصل معنا في أي وقت!\nس.ع\"\n",
+   "date": "2026-12-11"
   }
  }
 ]
