@@ -293074,7 +293074,7 @@
   "author": "مؤيد التركي",
   "version": "8.12.0",
   "date": "2026-12-10",
-  "votes_helpful": 0,
+  "votes_helpful": 2,
   "votes_total": null,
   "reply": {
    "body": "عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-259480)\nع.ح",
@@ -293169,6 +293169,60 @@
   "reply": {
    "body": "\"مرحبًا متعاملنا العزيز،\nنشكرك على تقييمك الإيجابي لتطبيق المصرف على الهاتف المحمول، ونفخر بسعادتك بخدماتنا. نواصل العمل على إضافة ميزات وخدمات جديدة لتعزيز تجربتك. في حال وجود أي استفسارات، يُرجى التواصل معنا في أي وقت!\nس.ع\"\n",
    "date": "2026-12-11"
+  }
+ },
+ {
+  "id": "play-b98b60c5-2287-4591-8910-35a4298d781b",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "The app keeps crashing every time I try to open it. Will this issue be fixed soon?",
+  "author": "Khaled Alkashef",
+  "version": "8.12.0",
+  "date": "2026-12-12",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer, We are sorry for the inconvenient caused for while using ADIB App. We would like to know more about your experience.\nPlease write to us with your contact details on adibAppSupport@adib.com and our team will make this right for you. Please mention (TH-260117) in the subject line of your email.\nK.Y",
+   "date": "2026-12-12"
+  }
+ },
+ {
+  "id": "play-9fc5a401-b600-4a5d-b0db-1383696cb2c7",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "جميل جدن وسهل تعامل",
+  "author": "أبراهيم أبو الفقراء",
+  "version": "8.12.0",
+  "date": "2026-12-12",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"السلام عليكم متعاملنا العزيز،\nنشكرك على تقييمك الإيجابي لتطبيق المصرف على الهاتف المحمول، ونفتخر برضاك عن خدماتنا.\nنواصل العمل بجد لإضافة ميزات وخدمات جديدة لتحسين تجربتك.\nفي حال كان لديك أي استفسارات، لا تتردد في التواصل معنا في أي وقت!\n\nس.ع\"\n",
+   "date": "2026-12-12"
+  }
+ },
+ {
+  "id": "play-1e903527-9527-4001-8703-304a88fe0a20",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 1,
+  "title": "",
+  "body": "بعد التحديثات الأخيرة صارت تظهر لي رسالة خلل تمنعني من إنجاز أي معاملة سواء تحويل لمستفيد سابق أو إضافة مستفيد أو دفع فواتير!! \"We detected something blocking the application screen.\" وقمت بكل الطرق المقترحة للحل ولم تنجح.",
+  "author": "A A",
+  "version": "8.12.0",
+  "date": "2026-12-12",
+  "votes_helpful": 1,
+  "votes_total": null,
+  "reply": {
+   "body": "\"عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-260080)\nع.ح\"\n",
+   "date": "2026-12-12"
   }
  }
 ]

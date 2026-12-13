@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "months": [
   "2018-12",
   "2019-01",
@@ -99,7 +99,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-12",
+ "collected": "2026-12-13",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -124,21 +124,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.fab.personalbanking",
   "store_rating": {
    "ios": {
-    "avg": 4.634220000000001,
-    "count": 119049,
+    "avg": 4.63405,
+    "count": 119169,
     "version": "3.0.03"
    },
    "android": {
-    "avg": 4.3274384,
-    "count": 45238,
-    "reviews": 12813,
+    "avg": 4.329285,
+    "count": 45245,
+    "reviews": 12816,
     "version": "3.7.98",
     "histogram": [
-     6100,
-     662,
-     912,
-     2211,
-     35349
+     6081,
+     660,
+     911,
+     2210,
+     35378
     ],
     "installs": "1,000,000+"
    }
@@ -148,8 +148,8 @@
     "all": {
      "trackName": "FAB Mobile",
      "sellerName": "FIRST ABU DHABI BANK PJSC",
-     "averageUserRating": 4.63422,
-     "userRatingCount": 119049,
+     "averageUserRating": 4.63405,
+     "userRatingCount": 119169,
      "version": "3.0.03",
      "currentVersionReleaseDate": "2026-12-09T13:42:32Z",
      "releaseDate": "2018-12-04T03:28:01Z",
@@ -165,15 +165,15 @@
    "android": {
     "all": {
      "title": "FAB Mobile",
-     "score": 4.3274384,
-     "ratings": 45238,
-     "reviews": 12813,
+     "score": 4.329285,
+     "ratings": 45245,
+     "reviews": 12816,
      "histogram": [
-      6100,
-      662,
-      912,
-      2211,
-      35349
+      6081,
+      660,
+      911,
+      2210,
+      35378
      ],
      "version": "3.7.98",
      "installs": "1,000,000+",
@@ -186,44 +186,44 @@
   }
  },
  "totals": {
-  "all": 18999,
-  "ios": 2864,
-  "android": 16135,
+  "all": 19004,
+  "ios": 2866,
+  "android": 16138,
   "first": "2018-12-04",
-  "last": "2026-12-11",
+  "last": "2026-12-12",
   "avg": 3.81,
   "avg_ios": 3.0,
   "avg_android": 3.96,
   "hist": [
-   4734,
+   4735,
    540,
    497,
-   987,
-   12241
+   988,
+   12244
   ],
   "hist_ios": [
-   1227,
+   1228,
    151,
    129,
    103,
-   1254
+   1255
   ],
   "hist_android": [
    3507,
    389,
    368,
-   884,
-   10987
+   885,
+   10989
   ],
   "sentiment": {
-   "positive": 13364,
-   "negative": 5376,
+   "positive": 13368,
+   "negative": 5377,
    "neutral": 259
   },
   "langs": [
    [
     "en",
-    15677
+    15682
    ],
    [
     "ar",
@@ -257,7 +257,7 @@
   "storefronts_ios": [
    [
     "ae",
-    2198
+    2200
    ],
    [
     "in",
@@ -304,8 +304,8 @@
     10
    ]
   ],
-  "with_text": 18999,
-  "untagged": 2928
+  "with_text": 19004,
+  "untagged": 2930
  },
  "monthly": {
   "all": [
@@ -1655,16 +1655,16 @@
    },
    {
     "month": "2026-12",
-    "count": 76,
-    "avg": 3.41,
-    "neg": 29,
-    "pos": 46,
+    "count": 81,
+    "avg": 3.44,
+    "neg": 30,
+    "pos": 50,
     "hist": [
-     27,
+     28,
      2,
      2,
-     3,
-     42
+     4,
+     45
     ]
    }
   ],
@@ -3015,16 +3015,16 @@
    },
    {
     "month": "2026-12",
-    "count": 26,
-    "avg": 3.85,
-    "neg": 7,
-    "pos": 19,
+    "count": 28,
+    "avg": 3.79,
+    "neg": 8,
+    "pos": 20,
     "hist": [
-     7,
+     8,
      0,
      0,
      2,
-     17
+     18
     ]
    }
   ],
@@ -4375,16 +4375,16 @@
    },
    {
     "month": "2026-12",
-    "count": 50,
-    "avg": 3.18,
+    "count": 53,
+    "avg": 3.26,
     "neg": 22,
-    "pos": 27,
+    "pos": 30,
     "hist": [
      20,
      2,
      2,
-     1,
-     25
+     2,
+     27
     ]
    }
   ]
@@ -4393,13 +4393,13 @@
   {
    "key": "usability",
    "label": "Design & usability",
-   "count": 2818,
+   "count": 2819,
    "negative": 255,
-   "positive": 2545,
+   "positive": 2546,
    "neutral": 18,
    "avg": 4.57,
    "ios": 464,
-   "android": 2354,
+   "android": 2355,
    "share_of_negative": 0.047,
    "monthly": {
     "ios": [
@@ -5371,9 +5371,9 @@
       15
      ],
      [
-      2,
+      3,
       0,
-      2
+      3
      ]
     ]
    }
@@ -8345,12 +8345,12 @@
   {
    "key": "login",
    "label": "Login & access",
-   "count": 1224,
-   "negative": 1017,
+   "count": 1225,
+   "negative": 1018,
    "positive": 176,
    "neutral": 31,
    "avg": 1.7,
-   "ios": 324,
+   "ios": 325,
    "android": 900,
    "share_of_negative": 0.189,
    "monthly": {
@@ -8836,8 +8836,8 @@
       1
      ],
      [
+      5,
       4,
-      3,
       1
      ]
     ],
@@ -24827,11 +24827,11 @@
   {
    "platform": "android",
    "version": "3.7.79",
-   "count": 61,
-   "avg": 4.13,
-   "neg_share": 0.197,
+   "count": 62,
+   "avg": 4.15,
+   "neg_share": 0.194,
    "first": "2026-09-26",
-   "last": "2026-11-28",
+   "last": "2026-12-12",
    "top_themes": [
     "stability",
     "fees",
@@ -24970,7 +24970,7 @@
   "android": 11523,
   "ios": 2133,
   "rate_android": 0.714,
-  "rate_ios": 0.745,
+  "rate_ios": 0.744,
   "median_lag_days": 9,
   "by_year": {
    "2026": 3349,
@@ -24988,8 +24988,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 3569,
-   "bytes": 1872334
+   "count": 3574,
+   "bytes": 1873796
   },
   {
    "year": "2025",
@@ -25042,6 +25042,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 266800
+  "bytes": 266868
  }
 }

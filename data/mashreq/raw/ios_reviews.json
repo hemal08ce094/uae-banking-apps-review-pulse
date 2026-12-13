@@ -1342,5 +1342,19 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14899468532",
+  "platform": "ios",
+  "storefront": "eg",
+  "rating": 5,
+  "title": "دبى",
+  "body": "الابلكيشن لا يفتح على موبايلى ايفون 7 بلس",
+  "author": "ehapko",
+  "version": "9.25.0",
+  "date": "2026-12-11",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

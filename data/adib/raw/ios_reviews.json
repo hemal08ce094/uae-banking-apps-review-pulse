@@ -1412,5 +1412,47 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14902037417",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "Very good",
+  "body": "Very fast",
+  "author": "Nazar hassan",
+  "version": "8.12.0",
+  "date": "2026-12-11",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14900193342",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 1,
+  "title": "خورفكان",
+  "body": "‏تم سحب مبلغ من حسابي وقمت بمراجعة فرع خورفكان وقالوا لي أن النظام لا يعمل وسنقوم بالاتصال بك حتى الآن لم يتصل بي أحد ولم يرجع المبلغ إلى حسابي يوجد خطأ",
+  "author": "‏malalla90",
+  "version": "8.12.0",
+  "date": "2026-12-11",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14899851671",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "Good service",
+  "body": "Good bank",
+  "author": "Shahid 007",
+  "version": "8.12.0",
+  "date": "2026-12-11",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

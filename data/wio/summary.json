@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "months": [
   "2023-07",
   "2023-08",
@@ -44,7 +44,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-12",
+ "collected": "2026-12-13",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -69,21 +69,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=io.wio.retail",
   "store_rating": {
    "ios": {
-    "avg": 4.79703,
-    "count": 7267,
+    "avg": 4.79689,
+    "count": 7272,
     "version": "1.78.0"
    },
    "android": {
-    "avg": 4.624703,
-    "count": 6400,
+    "avg": 4.6264777,
+    "count": 6403,
     "reviews": 564,
     "version": "1.78.0",
     "histogram": [
-     394,
+     392,
      13,
      135,
-     500,
-     5349
+     499,
+     5357
     ],
     "installs": "500,000+"
    }
@@ -93,8 +93,8 @@
     "all": {
      "trackName": "Wio Personal",
      "sellerName": "WIO BANK P.J.S.C",
-     "averageUserRating": 4.79703,
-     "userRatingCount": 7267,
+     "averageUserRating": 4.79689,
+     "userRatingCount": 7272,
      "version": "1.78.0",
      "currentVersionReleaseDate": "2026-12-03T08:23:03Z",
      "releaseDate": "2023-07-25T07:00:00Z",
@@ -111,15 +111,15 @@
    "android": {
     "all": {
      "title": "Wio Personal",
-     "score": 4.624703,
-     "ratings": 6400,
+     "score": 4.6264777,
+     "ratings": 6403,
      "reviews": 564,
      "histogram": [
-      394,
+      392,
       13,
       135,
-      500,
-      5349
+      499,
+      5357
      ],
      "version": "1.78.0",
      "installs": "500,000+",
