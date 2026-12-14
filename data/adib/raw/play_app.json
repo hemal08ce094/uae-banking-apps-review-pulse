@@ -1,14 +1,14 @@
 {
  "title": "ADIB Mobile Banking",
- "score": 4.58582,
- "ratings": 46639,
- "reviews": 15497,
+ "score": 4.585005,
+ "ratings": 46646,
+ "reviews": 15503,
  "histogram": [
-  3395,
+  3407,
   556,
   879,
-  2304,
-  39502
+  2294,
+  39505
  ],
  "version": "8.12.0",
  "installs": "1,000,000+",

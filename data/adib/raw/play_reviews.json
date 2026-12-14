@@ -293218,11 +293218,83 @@
   "author": "A A",
   "version": "8.12.0",
   "date": "2026-12-12",
-  "votes_helpful": 1,
+  "votes_helpful": 2,
   "votes_total": null,
   "reply": {
    "body": "\"عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-260080)\nع.ح\"\n",
    "date": "2026-12-12"
+  }
+ },
+ {
+  "id": "play-d7dc7d07-18d5-4375-9528-deab196dfc5d",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Best bank of the uae",
+  "author": "Gowhar Ali",
+  "version": "8.12.0",
+  "date": "2026-12-13",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"Hello Dear Customer,\nYour fantastic feedback is much appreciated! Our commitment to improving the app experience includes the addition of new features. Thank you for your star rating and valuable input. Feel free to reach out for any inquiries!\n\nS.A\"\n",
+   "date": "2026-12-14"
+  }
+ },
+ {
+  "id": "play-94666e52-c579-40e7-a068-e104af6a2dc1",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "best bank",
+  "author": "Abdulla Ahmed Al Mansoori",
+  "version": "8.12.0",
+  "date": "2026-12-13",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"Hi Dear Customer,\nWe're grateful for your positive feedback! Enhancing our app features is an ongoing process to elevate your experience. Your star rating and feedback are truly valued. Don't hesitate to contact us with any queries!\n\nS.A\"\n",
+   "date": "2026-12-14"
+  }
+ },
+ {
+  "id": "play-a4565d2e-5300-4a87-a148-fa6092438d41",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 1,
+  "title": "",
+  "body": "التطبيق يتجسس بدون اذن وبدون موافقة صاحب الحساب بمجرد ان تفتح حساب ببنك ثاني او لديك حساب ببنك ثاني سيظهر حسابك في هذا التطبيق بدون اذن منك ، وتوجد اشياء بالتطبيق مضللة مثل ارباح عالية وبمجرد ان تصدق انه هناك ارباح عالية وتوافق سيقوم البنك بحجز اموالك ولن تربح إلا دراهم قليلة . لا انصح بتنزيل التطبيق لم يرغب بالاستثمار والارباح لانه لاتوجد ارباح تذكر بحسابات التوفير والودائع ويمكن استخدام التطبيق لأستلام الرواتب فقط",
+  "author": "كاكو",
+  "version": "8.12.0",
+  "date": "2026-12-13",
+  "votes_helpful": 1,
+  "votes_total": null,
+  "reply": {
+   "body": "\"مرحباً متعاملنا العزيز،\nنشكرك على تواصلك معنا. نعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف والوقت المناسب لك للاتصال عن طريق إرسال بريد الكتروني إلى CustomerService@adib.ae للاتصال بك و التحقق من الأمر. يرجى ذكر الرقم (TH-#260212) في البريد الالكتروني المرسل.\n\nس.ع\"\n",
+   "date": "2026-12-14"
+  }
+ },
+ {
+  "id": "play-fd9a2dea-b175-4660-9618-1fac321671f5",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 1,
+  "title": "",
+  "body": "سئ جدا التطبيق لايعمل من شهر وتم التواصل أكثر مرة و لا احد يستجيب",
+  "author": "hassan rashed",
+  "version": "",
+  "date": "2026-12-12",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"السلام عليكم،\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-#260174)\nس.ع\"\n",
+   "date": "2026-12-14"
   }
  }
 ]
