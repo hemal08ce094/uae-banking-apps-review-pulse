@@ -149690,7 +149690,7 @@
   "author": "Bijoy Issac",
   "version": "1.63",
   "date": "2026-12-07",
-  "votes_helpful": 1,
+  "votes_helpful": 2,
   "votes_total": null,
   "reply": null,
   "generation": "new"
@@ -149869,7 +149869,7 @@
   "author": "Alby James",
   "version": "1.63",
   "date": "2026-12-06",
-  "votes_helpful": 3,
+  "votes_helpful": 7,
   "votes_total": null,
   "reply": {
    "body": "We're sorry for the inconvenience, Alby. Please try clearing the app's cache and ensuring you're using the latest version. You may also try uninstalling and reinstalling the app. If the issue persists, please email us at appreview@adcb.com from your registered email address so we can assist further. M.I",
@@ -150874,7 +150874,10 @@
   "date": "2026-12-12",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "So glad to hear you're having a good experience! We're always here to make it even better R.B",
+   "date": "2026-12-15"
+  },
   "generation": "new"
  },
  {
@@ -150938,7 +150941,10 @@
   "date": "2026-12-13",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "We're sorry you feel this way. If your concern relates to the app, we'd love to understand more and help resolve it. For other matters, please write to us at contactus@adcb.com R.B",
+   "date": "2026-12-15"
+  },
   "generation": "new"
  },
  {
@@ -150973,7 +150979,10 @@
   "date": "2026-12-13",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "Thank you for your review! We're happy the app is meeting your expectations. R.B",
+   "date": "2026-12-15"
+  },
   "generation": "new"
  },
  {
@@ -151034,6 +151043,194 @@
   "body": "ممتاز",
   "author": "رفعت أيوب",
   "version": "",
+  "date": "2026-12-13",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-0ee10b4b-5e4a-4397-817b-8de47a1bd915",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 4,
+  "title": "",
+  "body": "good",
+  "author": "Sukhwinder Singh",
+  "version": "1.63",
+  "date": "2026-12-14",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-89f5c764-753f-4aa5-91b0-05428086ff1d",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good app.thanks.",
+  "author": "Hemantha Dharmarathna",
+  "version": "1.64",
+  "date": "2026-12-14",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-8e28f3e2-8058-40e8-a2bb-b41697c7dc95",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Very great service I am fully satisfied",
+  "author": "shukoor1975",
+  "version": "1.64",
+  "date": "2026-12-14",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-85ce2462-2a56-42f1-9f28-39b54be81bba",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 2,
+  "title": "",
+  "body": "every time app updating. and every time some time zone and other some settings issues in app.also monthly cutting service charge is too high. thanks😊",
+  "author": "Sharma Sidharthan",
+  "version": "1.64",
+  "date": "2026-12-14",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-f75ff6b7-38bd-4ffc-a1af-a0e0003e39ab",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "very good",
+  "author": "Raju mendi",
+  "version": "1.64",
+  "date": "2026-12-14",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-49acb212-a997-4dab-85ea-3e39fd054a1f",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Good",
+  "author": "Vinesh K",
+  "version": "1.64",
+  "date": "2026-12-14",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "So glad to hear you're having a good experience! We're always here to make it even better R.B",
+   "date": "2026-12-15"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-1e1f2c22-3eb3-496e-a95a-079bb77cf2d7",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "not compatable for samsung fold 8 approval will not appear with full screen",
+  "author": "Ambresh C",
+  "version": "1.64",
+  "date": "2026-12-14",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi, I’m sorry for this experience and thank you for your review. We will share your feedback with the dedicated team. R.B",
+   "date": "2026-12-14"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-e5217e9c-812a-4fa0-b60d-4f6dc9b58d0c",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "awesome service no 1",
+  "author": "SHERAB TAMANG",
+  "version": "1.64",
+  "date": "2026-12-14",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Appreciate the love! We're glad the app is working well for you. R.B",
+   "date": "2026-12-14"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-6bd525c0-8f38-4047-9da6-4a0be4c6131b",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "when setting up secure pin its stuck there and unable to process further and due to which unable to use the app to send the money",
+  "author": "Raashid Ahmad",
+  "version": "1.64",
+  "date": "2026-12-14",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "We’re sorry to hear about your experience. Please try updating the app, then uninstall and reinstall the app and try again. This should help resolve the issue. If the issue persists, kindly email us at appreview@adcb.com from your registered email address and mention N000002575 in the subject line so we can provide immediate support. R.B",
+   "date": "2026-12-14"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-8b5892bb-a25c-4b56-8bf9-2de26a5edb0a",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "very excellent",
+  "author": "Franklyn Gonzales",
+  "version": "1.64",
+  "date": "2026-12-14",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-23a6a858-3eba-495f-aeca-20f1444e2e22",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good",
+  "author": "Princess Abelido",
+  "version": "1.64",
   "date": "2026-12-13",
   "votes_helpful": 0,
   "votes_total": null,
