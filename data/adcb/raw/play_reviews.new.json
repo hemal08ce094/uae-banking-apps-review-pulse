@@ -149690,7 +149690,7 @@
   "author": "Bijoy Issac",
   "version": "1.63",
   "date": "2026-12-07",
-  "votes_helpful": 2,
+  "votes_helpful": 3,
   "votes_total": null,
   "reply": null,
   "generation": "new"
@@ -149869,7 +149869,7 @@
   "author": "Alby James",
   "version": "1.63",
   "date": "2026-12-06",
-  "votes_helpful": 7,
+  "votes_helpful": 8,
   "votes_total": null,
   "reply": {
    "body": "We're sorry for the inconvenience, Alby. Please try clearing the app's cache and ensuring you're using the latest version. You may also try uninstalling and reinstalling the app. If the issue persists, please email us at appreview@adcb.com from your registered email address so we can assist further. M.I",
@@ -151110,7 +151110,10 @@
   "date": "2026-12-14",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "Hi, I’m sorry for this experience and thank you for your review. We will share your feedback with the dedicated team. H.A",
+   "date": "2026-12-16"
+  },
   "generation": "new"
  },
  {
@@ -151232,6 +151235,57 @@
   "author": "Princess Abelido",
   "version": "1.64",
   "date": "2026-12-13",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-c3d7f643-d605-445d-b9d0-f94e45964b28",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "Too many bad experiences. Terrible customer service.",
+  "author": "Ibrahim Al-Alawi",
+  "version": "1.64",
+  "date": "2026-12-15",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you for sharing your experience, and we apologize for any inconvenience. We're here to help - please reach out to us at appreview@adcb.com from your registered email address. H.A",
+   "date": "2026-12-16"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-195465e3-3030-4226-96ab-12c91a1b83e9",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "gerts",
+  "author": "adi K",
+  "version": "1.63",
+  "date": "2026-12-15",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-c9448d60-4b9a-4d4e-be58-62dde43fa8bb",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "Very good",
+  "author": "محمد بدوي",
+  "version": "1.64",
+  "date": "2026-12-15",
   "votes_helpful": 0,
   "votes_total": null,
   "reply": null,

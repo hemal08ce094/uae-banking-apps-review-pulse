@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "months": [
   "2023-07",
   "2023-08",
@@ -44,7 +44,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-15",
+ "collected": "2026-12-16",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -69,20 +69,20 @@
   "play_url": "https://play.google.com/store/apps/details?id=io.wio.retail",
   "store_rating": {
    "ios": {
-    "avg": 4.79714,
-    "count": 7281,
+    "avg": 4.797339999999999,
+    "count": 7288,
     "version": "1.78.0"
    },
    "android": {
-    "avg": 4.627962,
-    "count": 6409,
-    "reviews": 564,
+    "avg": 4.6270785,
+    "count": 6412,
+    "reviews": 565,
     "version": "1.78.0",
     "histogram": [
-     394,
-     13,
-     120,
-     515,
+     395,
+     15,
+     121,
+     517,
      5360
     ],
     "installs": "500,000+"
@@ -93,8 +93,8 @@
     "all": {
      "trackName": "Wio Personal",
      "sellerName": "WIO BANK P.J.S.C",
-     "averageUserRating": 4.79714,
-     "userRatingCount": 7281,
+     "averageUserRating": 4.79734,
+     "userRatingCount": 7288,
      "version": "1.78.0",
      "currentVersionReleaseDate": "2026-12-03T08:23:03Z",
      "releaseDate": "2023-07-25T07:00:00Z",
@@ -111,14 +111,14 @@
    "android": {
     "all": {
      "title": "Wio Personal",
-     "score": 4.627962,
-     "ratings": 6409,
-     "reviews": 564,
+     "score": 4.6270785,
+     "ratings": 6412,
+     "reviews": 565,
      "histogram": [
-      394,
-      13,
-      120,
-      515,
+      395,
+      15,
+      121,
+      517,
       5360
      ],
      "version": "1.78.0",
@@ -132,24 +132,24 @@
   }
  },
  "totals": {
-  "all": 1361,
-  "ios": 511,
+  "all": 1362,
+  "ios": 512,
   "android": 850,
   "first": "2023-07-25",
-  "last": "2026-12-10",
+  "last": "2026-12-14",
   "avg": 3.43,
   "avg_ios": 3.23,
   "avg_android": 3.56,
   "hist": [
    435,
-   64,
+   65,
    58,
    83,
    721
   ],
   "hist_ios": [
    185,
-   28,
+   29,
    28,
    25,
    245
@@ -162,14 +162,14 @@
    476
   ],
   "sentiment": {
-   "negative": 502,
+   "negative": 503,
    "positive": 828,
    "neutral": 31
   },
   "langs": [
    [
     "en",
-    1248
+    1249
    ],
    [
     "ar",
@@ -223,7 +223,7 @@
    ],
    [
     "tr",
-    11
+    12
    ],
    [
     "ca",
@@ -250,7 +250,7 @@
     5
    ]
   ],
-  "with_text": 1361,
+  "with_text": 1362,
   "untagged": 234
  },
  "monthly": {
@@ -831,13 +831,13 @@
    },
    {
     "month": "2026-12",
-    "count": 17,
-    "avg": 3.71,
-    "neg": 5,
+    "count": 18,
+    "avg": 3.61,
+    "neg": 6,
     "pos": 12,
     "hist": [
      5,
-     0,
+     1,
      0,
      2,
      10
@@ -1421,13 +1421,13 @@
    },
    {
     "month": "2026-12",
-    "count": 11,
-    "avg": 4.55,
-    "neg": 1,
+    "count": 12,
+    "avg": 4.33,
+    "neg": 2,
     "pos": 10,
     "hist": [
      1,
-     0,
+     1,
      0,
      1,
      9
@@ -2029,14 +2029,14 @@
   {
    "key": "usability",
    "label": "Design & usability",
-   "count": 291,
-   "negative": 32,
+   "count": 292,
+   "negative": 33,
    "positive": 257,
    "neutral": 2,
-   "avg": 4.48,
-   "ios": 138,
+   "avg": 4.47,
+   "ios": 139,
    "android": 153,
-   "share_of_negative": 0.064,
+   "share_of_negative": 0.066,
    "monthly": {
     "ios": [
      [
@@ -2245,8 +2245,8 @@
       2
      ],
      [
-      5,
-      0,
+      6,
+      1,
       5
      ]
     ],
@@ -2467,14 +2467,14 @@
   {
    "key": "support",
    "label": "Call centre & chat",
-   "count": 202,
-   "negative": 160,
+   "count": 203,
+   "negative": 161,
    "positive": 40,
    "neutral": 2,
    "avg": 1.81,
-   "ios": 102,
+   "ios": 103,
    "android": 100,
-   "share_of_negative": 0.319,
+   "share_of_negative": 0.32,
    "monthly": {
     "ios": [
      [
@@ -2683,8 +2683,8 @@
       1
      ],
      [
-      3,
-      0,
+      4,
+      1,
       3
      ]
     ],
@@ -3350,7 +3350,7 @@
    "avg": 1.96,
    "ios": 91,
    "android": 81,
-   "share_of_negative": 0.255,
+   "share_of_negative": 0.254,
    "monthly": {
     "ios": [
      [
@@ -5095,14 +5095,14 @@
   {
    "key": "fees",
    "label": "Fees & charges",
-   "count": 103,
-   "negative": 58,
+   "count": 104,
+   "negative": 59,
    "positive": 43,
    "neutral": 2,
    "avg": 2.6,
-   "ios": 59,
+   "ios": 60,
    "android": 44,
-   "share_of_negative": 0.116,
+   "share_of_negative": 0.117,
    "monthly": {
     "ios": [
      [
@@ -5311,8 +5311,8 @@
       0
      ],
      [
-      0,
-      0,
+      1,
+      1,
       0
      ]
     ],
@@ -5540,7 +5540,7 @@
    "avg": 2.47,
    "ios": 44,
    "android": 57,
-   "share_of_negative": 0.124,
+   "share_of_negative": 0.123,
    "monthly": {
     "ios": [
      [
@@ -5978,7 +5978,7 @@
    "avg": 2.82,
    "ios": 46,
    "android": 38,
-   "share_of_negative": 0.088,
+   "share_of_negative": 0.087,
    "monthly": {
     "ios": [
      [
@@ -6416,7 +6416,7 @@
    "avg": 2.24,
    "ios": 40,
    "android": 32,
-   "share_of_negative": 0.092,
+   "share_of_negative": 0.091,
    "monthly": {
     "ios": [
      [
@@ -6847,14 +6847,14 @@
   {
    "key": "speed",
    "label": "Speed & loading",
-   "count": 54,
-   "negative": 40,
+   "count": 55,
+   "negative": 41,
    "positive": 11,
    "neutral": 3,
    "avg": 2,
-   "ios": 34,
+   "ios": 35,
    "android": 20,
-   "share_of_negative": 0.08,
+   "share_of_negative": 0.082,
    "monthly": {
     "ios": [
      [
@@ -7063,8 +7063,8 @@
       0
      ],
      [
-      0,
-      0,
+      1,
+      1,
       0
      ]
     ],
@@ -8599,14 +8599,14 @@
   {
    "key": "device",
    "label": "Device compatibility",
-   "count": 36,
-   "negative": 19,
+   "count": 37,
+   "negative": 20,
    "positive": 15,
    "neutral": 2,
-   "avg": 2.61,
-   "ios": 11,
+   "avg": 2.59,
+   "ios": 12,
    "android": 25,
-   "share_of_negative": 0.038,
+   "share_of_negative": 0.04,
    "monthly": {
     "ios": [
      [
@@ -8815,8 +8815,8 @@
       0
      ],
      [
-      2,
-      0,
+      3,
+      1,
       2
      ]
     ],
@@ -10904,7 +10904,7 @@
   "android": 829,
   "ios": 456,
   "rate_android": 0.975,
-  "rate_ios": 0.892,
+  "rate_ios": 0.891,
   "median_lag_days": 2,
   "by_year": {
    "2026": 417,
@@ -10917,8 +10917,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 453,
-   "bytes": 265396
+   "count": 454,
+   "bytes": 265874
   },
   {
    "year": "2025",
@@ -10941,6 +10941,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 20527
+  "bytes": 20544
  }
 }

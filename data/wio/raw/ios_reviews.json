@@ -572,5 +572,19 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14912159053",
+  "platform": "ios",
+  "storefront": "tr",
+  "rating": 2,
+  "title": "Iphone duo support",
+  "body": "I understand it takes time to support iPhone duo but how it is currently is like a web application and doesnt feel like mobile app. Hard to click back button and navigate through pages",
+  "author": "ahmetkgunay",
+  "version": "1.78.0",
+  "date": "2026-12-14",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "months": [
   "2016-10",
   "2016-11",
@@ -125,7 +125,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-15",
+ "collected": "2026-12-16",
  "coverage": {
   "phase": 1,
   "text": "deep crawl phase 1 of 2 complete, phase 2 running",
@@ -150,21 +150,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.adib.mobile",
   "store_rating": {
    "ios": {
-    "avg": 4.68938,
-    "count": 261779,
+    "avg": 4.68933,
+    "count": 261892,
     "version": "8.12.0"
    },
    "android": {
-    "avg": 4.5840287,
-    "count": 46652,
-    "reviews": 15505,
+    "avg": 4.5841465,
+    "count": 46658,
+    "reviews": 15507,
     "version": "8.12.0",
     "histogram": [
-     3425,
-     556,
-     878,
-     2279,
-     39511
+     3420,
+     554,
+     876,
+     2298,
+     39504
     ],
     "installs": "1,000,000+"
    }
@@ -174,8 +174,8 @@
     "all": {
      "trackName": "ADIB Mobile Banking",
      "sellerName": "ABU DHABI ISLAMIC BANK",
-     "averageUserRating": 4.68938,
-     "userRatingCount": 261779,
+     "averageUserRating": 4.68933,
+     "userRatingCount": 261892,
      "version": "8.12.0",
      "currentVersionReleaseDate": "2026-12-09T15:30:01Z",
      "releaseDate": "2016-09-29T11:47:00Z",
@@ -191,15 +191,15 @@
    "android": {
     "all": {
      "title": "ADIB Mobile Banking",
-     "score": 4.5840287,
-     "ratings": 46652,
-     "reviews": 15505,
+     "score": 4.5841465,
+     "ratings": 46658,
+     "reviews": 15507,
      "histogram": [
-      3425,
-      556,
-      878,
-      2279,
-      39511
+      3420,
+      554,
+      876,
+      2298,
+      39504
      ],
      "version": "8.12.0",
      "installs": "1,000,000+",
@@ -212,8 +212,8 @@
   }
  },
  "totals": {
-  "all": 19668,
-  "ios": 2318,
+  "all": 19673,
+  "ios": 2323,
   "android": 17350,
   "first": "2016-10-19",
   "last": "2026-12-14",
@@ -221,18 +221,18 @@
   "avg_ios": 3.59,
   "avg_android": 4.21,
   "hist": [
-   3290,
+   3291,
    500,
    580,
    1093,
-   14205
+   14209
   ],
   "hist_ios": [
-   660,
+   661,
    101,
    111,
    102,
-   1344
+   1348
   ],
   "hist_android": [
    2630,
@@ -242,18 +242,18 @@
    12861
   ],
   "sentiment": {
-   "positive": 15441,
-   "negative": 3883,
+   "positive": 15445,
+   "negative": 3884,
    "neutral": 344
   },
   "langs": [
    [
     "en",
-    9945
+    9948
    ],
    [
     "ar",
-    9600
+    9602
    ],
    [
     "fr",
@@ -283,7 +283,7 @@
   "storefronts_ios": [
    [
     "ae",
-    1998
+    2002
    ],
    [
     "us",
@@ -291,7 +291,7 @@
    ],
    [
     "in",
-    40
+    41
    ],
    [
     "gb",
@@ -330,7 +330,7 @@
     3
    ]
   ],
-  "with_text": 19668,
+  "with_text": 19673,
   "untagged": 2863
  },
  "monthly": {
@@ -2045,16 +2045,16 @@
    },
    {
     "month": "2026-12",
-    "count": 80,
-    "avg": 3.75,
-    "neg": 23,
-    "pos": 54,
+    "count": 85,
+    "avg": 3.78,
+    "neg": 24,
+    "pos": 58,
     "hist": [
-     19,
+     20,
      4,
      3,
      6,
-     48
+     52
     ]
    }
   ],
@@ -3769,16 +3769,16 @@
    },
    {
     "month": "2026-12",
-    "count": 30,
-    "avg": 4.03,
-    "neg": 7,
-    "pos": 22,
+    "count": 35,
+    "avg": 4.06,
+    "neg": 8,
+    "pos": 26,
     "hist": [
-     5,
+     6,
      2,
      1,
      1,
-     21
+     25
     ]
    }
   ],
@@ -5511,12 +5511,12 @@
   {
    "key": "usability",
    "label": "Design & usability",
-   "count": 2450,
+   "count": 2451,
    "negative": 165,
-   "positive": 2273,
+   "positive": 2274,
    "neutral": 12,
    "avg": 4.65,
-   "ios": 406,
+   "ios": 407,
    "android": 2044,
    "share_of_negative": 0.042,
    "monthly": {
@@ -6132,9 +6132,9 @@
       6
      ],
      [
-      4,
+      5,
       0,
-      4
+      5
      ]
     ],
     "android": [
@@ -6766,7 +6766,7 @@
    "avg": 1.96,
    "ios": 393,
    "android": 1131,
-   "share_of_negative": 0.301,
+   "share_of_negative": 0.3,
    "monthly": {
     "ios": [
      [
@@ -9255,12 +9255,12 @@
   {
    "key": "transfers",
    "label": "Transfers & payments",
-   "count": 914,
+   "count": 915,
    "negative": 345,
-   "positive": 527,
+   "positive": 528,
    "neutral": 42,
-   "avg": 3.37,
-   "ios": 308,
+   "avg": 3.38,
+   "ios": 309,
    "android": 606,
    "share_of_negative": 0.089,
    "monthly": {
@@ -9876,9 +9876,9 @@
       0
      ],
      [
-      7,
+      8,
       3,
-      3
+      4
      ]
     ],
     "android": [
@@ -12999,12 +12999,12 @@
   {
    "key": "account",
    "label": "Account & onboarding",
-   "count": 681,
-   "negative": 469,
+   "count": 682,
+   "negative": 470,
    "positive": 180,
    "neutral": 32,
-   "avg": 2.21,
-   "ios": 135,
+   "avg": 2.2,
+   "ios": 136,
    "android": 546,
    "share_of_negative": 0.121,
    "monthly": {
@@ -13620,8 +13620,8 @@
       1
      ],
      [
-      2,
-      2,
+      3,
+      3,
       0
      ]
     ],
@@ -21735,12 +21735,12 @@
   {
    "key": "fees",
    "label": "Fees & charges",
-   "count": 207,
-   "negative": 98,
+   "count": 208,
+   "negative": 99,
    "positive": 95,
    "neutral": 14,
-   "avg": 2.94,
-   "ios": 62,
+   "avg": 2.93,
+   "ios": 63,
    "android": 145,
    "share_of_negative": 0.025,
    "monthly": {
@@ -22356,8 +22356,8 @@
       1
      ],
      [
-      0,
-      0,
+      1,
+      1,
       0
      ]
     ],
@@ -32264,6 +32264,20 @@
     "transfers",
     "device"
    ]
+  },
+  {
+   "platform": "ios",
+   "version": "8.12.0",
+   "count": 18,
+   "avg": 4.22,
+   "neg_share": 0.167,
+   "first": "2026-12-09",
+   "last": "2026-12-14",
+   "top_themes": [
+    "account",
+    "fees",
+    "stability"
+   ]
   }
  ],
  "replies": {
@@ -32271,7 +32285,7 @@
   "android": 11046,
   "ios": 1491,
   "rate_android": 0.637,
-  "rate_ios": 0.643,
+  "rate_ios": 0.642,
   "median_lag_days": 0,
   "by_year": {
    "2026": 2107,
@@ -32286,8 +32300,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 2259,
-   "bytes": 1472441
+   "count": 2264,
+   "bytes": 1473915
   },
   {
    "year": "2025",
@@ -32352,6 +32366,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 278045
+  "bytes": 278123
  }
 }
