@@ -293074,7 +293074,7 @@
   "author": "مؤيد التركي",
   "version": "8.12.0",
   "date": "2026-12-10",
-  "votes_helpful": 4,
+  "votes_helpful": 5,
   "votes_total": null,
   "reply": {
    "body": "عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-259480)\nع.ح",
@@ -293385,6 +293385,114 @@
   "reply": {
    "body": "عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-#260301)\n",
    "date": "2026-12-14"
+  }
+ },
+ {
+  "id": "play-08abd5e0-6043-41ca-8379-92d698e485e2",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "Started crashing just few days ago.",
+  "author": "Zayus Ra",
+  "version": "",
+  "date": "2026-12-15",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer, We are sorry for the inconvenient caused for while using ADIB App. We would like to know more about your experience.\nPlease write to us with your contact details on adibAppSupport@adib.com and our team will make this right for you. Please mention (TH-260501) in the subject line of your email.\nA.H",
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "play-0726432e-0c40-47f0-8774-2fa3ca49d002",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 1,
+  "title": "",
+  "body": "التطبيق لا يعمل ورغم اتصالنا بخدمة العملاء الا انهم لم يوضحو السبب",
+  "author": "Abdullah Alhallaki",
+  "version": "4.13.0",
+  "date": "2026-12-16",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "عزيزي المتعامل,,\nنعتذر منك عن أي إزعاج قد واجهته خلال استخدام تطبيق المصرف. نود الحصول على المزيد من المعلومات منك, لذا نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-260542)\nك.ي",
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "play-470b0ebb-e094-46b4-8ecf-8bd799a0f42f",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "افضل واجمل واحسن تطبيق جيد جذأ جدجدا وممتاز ورايع بل قي قمه الروعه وانصح الجميع باستخدامه وتحميله وتنزيله",
+  "author": "حمود الصياد",
+  "version": "",
+  "date": "2026-12-15",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"عزيزي المتعامل, نفتخر برضاك عن خدماتنا. نواصل العمل بجد لإضافة ميزات وخدمات جديدة لتحسين تجربتك. في حال كان لديك أي استفسارات، لا تتردد في التواصل معنا في أي وقت!\nع.ح\"\n",
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "play-41d3ff30-191a-430c-b08e-5c893a22dbbd",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "رايعه وسلسه",
+  "author": "Saleem Shager",
+  "version": "8.12.0",
+  "date": "2026-12-15",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"عزيزي المتعامل,نفتخر برضاك عن خدماتنا. نعمل دائمًا على إضافة ميزات وخدمات جديدة لتحسين تجربتك. في حال وجود أي استفسارات، فلا تتردد في التواصل معنا في أي وقت!\nع.ح\"\n",
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "play-541ad679-501b-400c-8925-9f579888d57f",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "التطبيق فيه مشكلة اضغط على الايقونة يحاول فتح التطبيق ولا يعمل الرجاء النظر في حالة التطبيق",
+  "author": "ahmad Shekh",
+  "version": "",
+  "date": "2026-12-15",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-260504)\nع.ح",
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "play-ae08c86e-f6f4-45f2-a1e9-2c8be0155be8",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "التطبيق لا يعمل على هاتفي هواوي مع انه كان يعمل بشكل جيد قبل ايام",
+  "author": "Mohammad alobid",
+  "version": "",
+  "date": "2026-12-15",
+  "votes_helpful": 3,
+  "votes_total": null,
+  "reply": {
+   "body": "\"السلام عليكم،\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-#260493)\nس.ع\"\n",
+   "date": "2026-12-15"
   }
  }
 ]

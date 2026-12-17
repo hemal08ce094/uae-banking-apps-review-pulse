@@ -15235,5 +15235,23 @@
    "body": "Hello. We apologize for the inconvenience caused. We're unable to identify you. We'd like to kindly ask you to share your contact details via DM through Facebook, Instagram, or X so that we can help you.",
    "date": "2026-12-10"
   }
+ },
+ {
+  "id": "play-8b5d5698-4552-45bf-8a16-a470bfda4f7e",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "Monthly required how much mony",
+  "author": "MD RAIHAN",
+  "version": "",
+  "date": "2026-12-16",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello. The monthly fee depends on the plan you choose. Simply visit wio.io and select ‘Pricing’ in the top right corner to explore our available plans, monthly fees and balance requirements.\n",
+   "date": "2026-12-16"
+  }
  }
 ]

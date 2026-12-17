@@ -276802,5 +276802,50 @@
   "votes_helpful": 0,
   "votes_total": null,
   "reply": null
+ },
+ {
+  "id": "play-bf998f53-6455-4f63-a2b8-2b5c11213411",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "perfect",
+  "author": "Mr mazhar",
+  "version": "",
+  "date": "2026-12-16",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-bae2b3a9-2d79-4ccc-839b-53a28179c6b2",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "تعامل سيء وبطء شديد دون المستوى",
+  "author": "real Madrid",
+  "version": "3.7.98",
+  "date": "2026-12-15",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-3b1b4022-39f7-4bc9-8f92-d89a54366858",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "تطبيق واجهة جميلة آمن ساهل مريح",
+  "author": "abdalgabar abdallah",
+  "version": "3.7.98",
+  "date": "2026-12-16",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
  }
 ]
