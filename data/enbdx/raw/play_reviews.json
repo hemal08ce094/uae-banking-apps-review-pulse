@@ -6371,19 +6371,19 @@
  {
   "id": "play-ecfd3e1c-9b91-4cfb-9f15-5b145e3aa784",
   "platform": "android",
-  "storefront": "ae",
+  "storefront": "eg",
   "lang": "en",
-  "rating": 1,
+  "rating": 2,
   "title": "",
-  "body": "Can't open the app due to device integrity check yet the phone is brand new and up to date. app still works on my 6 year old phone, services in app don't work, not happy at all. Update: Problem solved by the dev, glad to know there is at least one thing that works and one person doing a good job at enbd.",
+  "body": "Can't open the app due to device integrity check yet the phone is brand new and up to date. app still works on my 6 year old phone, services in app don't work, not happy at all. Update: Problem solved by the dev, glad to know there is at least one thing that works and one person doing a good job at enbd. I increased the rating by 1 star, nothing more until the app becomes useful again, I have never heard of a bank that grants services that are unavailable for clients!!!",
   "author": "Gareth B",
-  "version": "26.9.10",
-  "date": "2026-10-06",
-  "votes_helpful": 1,
+  "version": "26.11.11",
+  "date": "2026-12-17",
+  "votes_helpful": 2,
   "votes_total": null,
   "reply": {
-   "body": "Hello Gareth, thank you for your feedback. We're happy to know that your issue has been resolved. Your satisfaction means a lot to us, and we truly appreciate your patience. Request you to re-consider the app rating.",
-   "date": "2026-10-07"
+   "body": "Hello Gareth, thank you for sharing your experience with us. We're glad to know that the issue has been resolved, but we completely understand your frustration regarding the app's performance. Your feedback is valuable for our ongoing improvements.",
+   "date": "2026-12-17"
   }
  },
  {
@@ -432142,7 +432142,7 @@
   "votes_helpful": 0,
   "votes_total": null,
   "reply": {
-   "body": "Hello Muhammad, we are thrilled to hear your positive feedback regarding our Mobile Banking App. It’s great to know that you find our services outstanding. Your encouragement inspires us to continue delivering the best banking experiences. Thank you for selecting us as your banking partner.",
+   "body": "Hello Muhammad Yaseen, we are thrilled to receive your positive feedback regarding our Mobile Banking App. It's wonderful to know that you appreciate our banking services. Your satisfaction motivates us to continue providing outstanding service to all our valued customers.",
    "date": "2026-12-17"
   }
  },
@@ -432180,6 +432180,96 @@
   "reply": {
    "body": "Hi Sher, we truly appreciate your fantastic feedback regarding our Mobile Banking App. It's great to hear that you are happy with our service. Your encouraging words inspire us to continue providing outstanding experiences for all our cherished users.",
    "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "play-98409b9e-6161-439b-94cc-d91b22366281",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "online complaint not responding using Mobile banking app still waiting from 1 week not anybody response",
+  "author": "Muhammad Abrar",
+  "version": "26.11.11",
+  "date": "2026-12-17",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Muhammad, thank you for informing us about this issue. Your experience is valuable to us, and we are dedicated to improving our communication. Please reach out to us at mobilebankingdev@emiratesnbd.com and remember to include your reference number EBG-03118 in the subject line for more efficient assistance.",
+   "date": "2026-12-17"
+  }
+ },
+ {
+  "id": "play-1151e4fa-ae2d-47a2-addb-4a1f4cf6c0d6",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Excellent",
+  "author": "barathi k barathi",
+  "version": "26.11.11",
+  "date": "2026-12-17",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Barathi, we truly appreciate your fantastic feedback about our Mobile Banking App. It's great to hear that you find our app excellent. Your positive experience inspires us to continue delivering outstanding service to all our valued customers.",
+   "date": "2026-12-17"
+  }
+ },
+ {
+  "id": "play-ad862845-2a97-4276-a303-ca15167ca45e",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Very nice",
+  "author": "Abdullah Aalam",
+  "version": "26.11.11",
+  "date": "2026-12-16",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Abdullah, we appreciate your kind feedback about our Mobile Banking App. It's great to hear that you find our service pleasant. Your positive experience motivates us to continue delivering outstanding service.",
+   "date": "2026-12-17"
+  }
+ },
+ {
+  "id": "play-b6dbc42d-6669-4ead-8976-dca7efc0559b",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Good ❤️",
+  "author": "Prajeesh Kumar",
+  "version": "26.11.11",
+  "date": "2026-12-16",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Prajeesh, your wonderful feedback on our Mobile Banking App truly brightened our day. We are grateful for your support and thrilled to hear that you are pleased with our services. We are excited to keep fulfilling your banking needs in the future.",
+   "date": "2026-12-17"
+  }
+ },
+ {
+  "id": "play-e5797e53-fec0-4c7d-ad42-5da90805a593",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "very bad experience suddenly closed my account for no reason",
+  "author": "Nihan Ali",
+  "version": "16.13.2",
+  "date": "2026-12-16",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Nihan, we appreciate you highlighting this issue. Your feedback is vital for us as we work to improve our services. We suggest you contact us via email at mobilebankingdev@emiratesnbd.com, including your reference details in the subject line for optimal support. Please also mention reference EBG-03117.",
+   "date": "2026-12-17"
   }
  }
 ]

@@ -15253,5 +15253,23 @@
    "body": "Hello. The monthly fee depends on the plan you choose. Simply visit wio.io and select ‘Pricing’ in the top right corner to explore our available plans, monthly fees and balance requirements.\n",
    "date": "2026-12-16"
   }
+ },
+ {
+  "id": "play-1c3c187e-1f00-4cb9-a13f-860c1e43bca3",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "good service",
+  "author": "iman bader",
+  "version": "1.78.0",
+  "date": "2026-12-16",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you.",
+   "date": "2026-12-17"
+  }
  }
 ]

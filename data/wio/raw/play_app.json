@@ -1,19 +1,19 @@
 {
  "title": "Wio Personal",
- "score": 4.6211762,
- "ratings": 6417,
- "reviews": 566,
+ "score": 4.6241136,
+ "ratings": 6422,
+ "reviews": 569,
  "histogram": [
-  406,
+  409,
   13,
-  120,
-  512,
-  5359
+  105,
+  515,
+  5373
  ],
  "version": "1.78.0",
  "installs": "500,000+",
  "released": "Apr 16, 2023",
- "updated": 1796210271,
+ "updated": 1797505864,
  "developer": "Wio Bank PJSC",
  "genre": "Finance"
 }

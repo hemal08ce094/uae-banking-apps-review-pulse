@@ -276847,5 +276847,50 @@
   "votes_helpful": 0,
   "votes_total": null,
   "reply": null
+ },
+ {
+  "id": "play-6d659c88-2167-4ce7-8378-6c8edb51570b",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "one of the best bank in the UAE",
+  "author": "Chamara Jayasinghe",
+  "version": "3.7.98",
+  "date": "2026-12-17",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-adcfa2ae-8e6e-4280-8c24-bd8f92ff2e36",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "shoaib",
+  "author": "Sadida S",
+  "version": "3.7.96",
+  "date": "2026-12-16",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-4b83523f-67e3-4a28-8e80-a26581982967",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 1,
+  "title": "",
+  "body": "من أسوأ تواصل. حمدالله تجربة وجاري حدف. لا داخل تطبيق ولا اتصال من أسوأ خدمات لو صار شي فلوسك محد بدري عنك.🤔😡👎",
+  "author": "Mona Nasser",
+  "version": "3.7.98",
+  "date": "2026-12-16",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
  }
 ]
