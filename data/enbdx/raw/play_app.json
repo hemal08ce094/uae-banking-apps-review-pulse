@@ -1,19 +1,19 @@
 {
  "title": "ENBD X",
- "score": 4.752985,
- "ratings": 244632,
- "reviews": 18272,
+ "score": 4.753843,
+ "ratings": 244748,
+ "reviews": 18276,
  "histogram": [
-  7625,
-  1452,
-  4374,
-  16811,
-  214364
+  7629,
+  1430,
+  4330,
+  16770,
+  214584
  ],
- "version": "26.11.11",
+ "version": "26.12.0",
  "installs": "1,000,000+",
  "released": "Dec 12, 2021",
- "updated": 1796675370,
+ "updated": 1797183111,
  "developer": "Emirates NBD",
  "genre": "Finance"
 }

@@ -1,14 +1,14 @@
 {
  "trackName": "ENBD X",
  "sellerName": "EMIRATES NBD Bank (P.J.S.C)",
- "averageUserRating": 4.73389,
- "userRatingCount": 344772,
- "version": "26.11.11",
- "currentVersionReleaseDate": "2026-12-09T16:27:56Z",
+ "averageUserRating": 4.73383,
+ "userRatingCount": 344917,
+ "version": "26.12.0",
+ "currentVersionReleaseDate": "2026-12-18T16:39:42Z",
  "releaseDate": "2021-12-19T08:00:00Z",
  "minimumOsVersion": "16.0",
  "contentAdvisoryRating": "4+",
- "fileSizeBytes": "757163008",
+ "fileSizeBytes": "781346816",
  "genres": [
   "Finance"
  ],

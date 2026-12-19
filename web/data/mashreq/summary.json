@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "months": [
   "2010-08",
   "2010-09",
@@ -187,7 +187,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-18",
+ "collected": "2026-12-19",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -212,21 +212,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.vipera.ts.starter.MashreqAE",
   "store_rating": {
    "ios": {
-    "avg": 4.7934,
-    "count": 150941,
+    "avg": 4.79335,
+    "count": 151011,
     "version": "9.25.0"
    },
    "android": {
-    "avg": 4.764626,
-    "count": 163948,
-    "reviews": 12127,
+    "avg": 4.76536,
+    "count": 164108,
+    "reviews": 12138,
     "version": "9.25.0",
     "histogram": [
-     4455,
-     940,
-     3174,
-     11590,
-     143783
+     4450,
+     918,
+     3215,
+     11512,
+     144007
     ],
     "installs": "1,000,000+"
    }
@@ -236,8 +236,8 @@
     "all": {
      "trackName": "Mashreq UAE - Digital Banking",
      "sellerName": "Mashreq Bank PSC",
-     "averageUserRating": 4.7934,
-     "userRatingCount": 150941,
+     "averageUserRating": 4.79335,
+     "userRatingCount": 151011,
      "version": "9.25.0",
      "currentVersionReleaseDate": "2026-12-10T10:59:54Z",
      "releaseDate": "2010-06-30T15:18:28Z",
@@ -254,15 +254,15 @@
    "android": {
     "all": {
      "title": "Mashreq UAE - Digital Banking",
-     "score": 4.764626,
-     "ratings": 163948,
-     "reviews": 12127,
+     "score": 4.76536,
+     "ratings": 164108,
+     "reviews": 12138,
      "histogram": [
-      4455,
-      940,
-      3174,
-      11590,
-      143783
+      4450,
+      918,
+      3215,
+      11512,
+      144007
      ],
      "version": "9.25.0",
      "installs": "1,000,000+",
@@ -275,11 +275,11 @@
   }
  },
  "totals": {
-  "all": 17819,
+  "all": 17828,
   "ios": 2119,
-  "android": 15700,
+  "android": 15709,
   "first": "2010-08-04",
-  "last": "2026-12-17",
+  "last": "2026-12-18",
   "avg": 3.87,
   "avg_ios": 3.36,
   "avg_android": 3.93,
@@ -287,8 +287,8 @@
    4043,
    545,
    599,
-   1203,
-   11429
+   1204,
+   11437
   ],
   "hist_ios": [
    752,
@@ -301,18 +301,18 @@
    3291,
    463,
    528,
-   1126,
-   10292
+   1127,
+   10300
   ],
   "sentiment": {
-   "positive": 12852,
+   "positive": 12861,
    "negative": 4699,
    "neutral": 268
   },
   "langs": [
    [
     "en",
-    15888
+    15897
    ],
    [
     "ar",
@@ -393,7 +393,7 @@
     7
    ]
   ],
-  "with_text": 17819,
+  "with_text": 17828,
   "untagged": 2243
  },
  "monthly": {
@@ -2976,16 +2976,16 @@
    },
    {
     "month": "2026-12",
-    "count": 218,
-    "avg": 4.08,
+    "count": 227,
+    "avg": 4.11,
     "neg": 47,
-    "pos": 168,
+    "pos": 177,
     "hist": [
      44,
      3,
      3,
-     9,
-     159
+     10,
+     167
     ]
    }
   ],
@@ -8160,16 +8160,16 @@
    },
    {
     "month": "2026-12",
-    "count": 185,
-    "avg": 4.22,
+    "count": 194,
+    "avg": 4.25,
     "neg": 33,
-    "pos": 149,
+    "pos": 158,
     "hist": [
      31,
      2,
      3,
-     9,
-     140
+     10,
+     148
     ]
    }
   ]
@@ -47898,11 +47898,11 @@
   {
    "platform": "android",
    "version": "9.25.0",
-   "count": 59,
-   "avg": 4.24,
-   "neg_share": 0.186,
+   "count": 68,
+   "avg": 4.32,
+   "neg_share": 0.162,
    "first": "2026-12-10",
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "top_themes": [
     "support",
     "login",
@@ -47953,14 +47953,14 @@
   }
  ],
  "replies": {
-  "count": 16865,
-  "android": 15049,
+  "count": 16874,
+  "android": 15058,
   "ios": 1816,
   "rate_android": 0.959,
   "rate_ios": 0.857,
-  "median_lag_days": 0,
+  "median_lag_days": 0.0,
   "by_year": {
-   "2026": 5171,
+   "2026": 5180,
    "2025": 5485,
    "2024": 1728,
    "2023": 1035,
@@ -47979,8 +47979,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 5278,
-   "bytes": 2898337
+   "count": 5287,
+   "bytes": 2902315
   },
   {
    "year": "2025",
@@ -48081,6 +48081,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 265239
+  "bytes": 265365
  }
 }

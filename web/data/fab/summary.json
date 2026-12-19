@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "months": [
   "2018-12",
   "2019-01",
@@ -99,7 +99,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-18",
+ "collected": "2026-12-19",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -124,21 +124,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.fab.personalbanking",
   "store_rating": {
    "ios": {
-    "avg": 4.63343,
-    "count": 119532,
+    "avg": 4.63347,
+    "count": 119571,
     "version": "3.0.03"
    },
    "android": {
-    "avg": 4.3428254,
-    "count": 45285,
-    "reviews": 12825,
+    "avg": 4.343654,
+    "count": 45288,
+    "reviews": 12827,
     "version": "3.7.98",
     "histogram": [
-     5941,
-     657,
-     910,
-     2199,
-     35575
+     5923,
+     668,
+     908,
+     2197,
+     35585
     ],
     "installs": "1,000,000+"
    }
@@ -148,8 +148,8 @@
     "all": {
      "trackName": "FAB Mobile",
      "sellerName": "FIRST ABU DHABI BANK PJSC",
-     "averageUserRating": 4.63343,
-     "userRatingCount": 119532,
+     "averageUserRating": 4.63347,
+     "userRatingCount": 119571,
      "version": "3.0.03",
      "currentVersionReleaseDate": "2026-12-09T13:42:32Z",
      "releaseDate": "2018-12-04T03:28:01Z",
@@ -165,15 +165,15 @@
    "android": {
     "all": {
      "title": "FAB Mobile",
-     "score": 4.3428254,
-     "ratings": 45285,
-     "reviews": 12825,
+     "score": 4.343654,
+     "ratings": 45288,
+     "reviews": 12827,
      "histogram": [
-      5941,
-      657,
-      910,
-      2199,
-      35575
+      5923,
+      668,
+      908,
+      2197,
+      35585
      ],
      "version": "3.7.98",
      "installs": "1,000,000+",

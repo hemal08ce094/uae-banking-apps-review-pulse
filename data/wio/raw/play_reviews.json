@@ -15271,5 +15271,59 @@
    "body": "Thank you.",
    "date": "2026-12-17"
   }
+ },
+ {
+  "id": "play-6185d298-15e7-4308-8afa-bc323137aec8",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Very good 😊 Everything is great.",
+  "author": "Atta Ullah Awan",
+  "version": "1.78.0",
+  "date": "2026-12-18",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you.",
+   "date": "2026-12-18"
+  }
+ },
+ {
+  "id": "play-4e4034d4-3b79-4033-8a8f-1b26d0bd038d",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "so good",
+  "author": "Muhammad Akku",
+  "version": "",
+  "date": "2026-12-17",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you.",
+   "date": "2026-12-18"
+  }
+ },
+ {
+  "id": "play-6659cdb0-30b1-4930-9e3c-3cd85aba37ad",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "closest thing to Revolut",
+  "author": "룰루공주",
+  "version": "1.78.0",
+  "date": "2026-12-17",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thanks for the rating.",
+   "date": "2026-12-18"
+  }
  }
 ]
