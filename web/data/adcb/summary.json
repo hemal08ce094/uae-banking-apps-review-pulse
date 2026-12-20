@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "months": [
   "2012-12",
   "2013-01",
@@ -171,7 +171,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-19",
+ "collected": "2026-12-20",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -201,21 +201,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.adcb.nexgen",
   "store_rating": {
    "ios": {
-    "avg": 4.601232958240804,
-    "count": 207140,
+    "avg": 4.601189131217049,
+    "count": 207313,
     "version": "1.65"
    },
    "android": {
-    "avg": 4.475586126616717,
-    "count": 159227,
-    "reviews": 21257,
+    "avg": 4.476407435835509,
+    "count": 159328,
+    "reviews": 21258,
     "version": "1.65",
     "histogram": [
-     13834,
-     2283,
-     3613,
-     14064,
-     125419
+     13807,
+     2289,
+     3621,
+     14063,
+     125535
     ],
     "installs": "1,000,000+"
    }
@@ -225,8 +225,8 @@
     "new": {
      "trackName": "ADCB.",
      "sellerName": "Abu Dhabi Commercial Bank",
-     "averageUserRating": 4.50511,
-     "userRatingCount": 94119,
+     "averageUserRating": 4.50519,
+     "userRatingCount": 94292,
      "version": "1.65",
      "currentVersionReleaseDate": "2026-12-15T10:00:45Z",
      "releaseDate": "2026-04-15T07:00:00Z",
@@ -258,15 +258,15 @@
    "android": {
     "new": {
      "title": "ADCB.",
-     "score": 4.656326,
-     "ratings": 95059,
-     "reviews": 6037,
+     "score": 4.6575093,
+     "ratings": 95160,
+     "reviews": 6038,
      "histogram": [
-      4584,
-      932,
-      2002,
-      7520,
-      80014
+      4557,
+      938,
+      2010,
+      7519,
+      80130
      ],
      "version": "1.65",
      "installs": "1,000,000+",
@@ -298,20 +298,20 @@
   }
  },
  "totals": {
-  "all": 34003,
+  "all": 34010,
   "ios": 5718,
-  "android": 28285,
+  "android": 28292,
   "first": "2012-12-10",
-  "last": "2026-12-18",
+  "last": "2026-12-19",
   "avg": 3.62,
   "avg_ios": 2.55,
   "avg_android": 3.83,
   "hist": [
-   9588,
-   1196,
+   9589,
+   1197,
    1220,
-   2697,
-   19302
+   2699,
+   19305
   ],
   "hist_ios": [
    3099,
@@ -321,21 +321,21 @@
    1879
   ],
   "hist_android": [
-   6489,
-   875,
+   6490,
+   876,
    986,
-   2512,
-   17423
+   2514,
+   17426
   ],
   "sentiment": {
-   "positive": 22395,
-   "negative": 10999,
+   "positive": 22400,
+   "negative": 11001,
    "neutral": 609
   },
   "langs": [
    [
     "en",
-    30522
+    30529
    ],
    [
     "ar",
@@ -416,7 +416,7 @@
     17
    ]
   ],
-  "with_text": 33997,
+  "with_text": 34004,
   "untagged": 4814
  },
  "monthly": {
@@ -2775,16 +2775,16 @@
    },
    {
     "month": "2026-12",
-    "count": 288,
-    "avg": 3.53,
-    "neg": 100,
-    "pos": 182,
+    "count": 295,
+    "avg": 3.54,
+    "neg": 102,
+    "pos": 187,
     "hist": [
-     90,
-     9,
+     91,
      10,
-     15,
-     164
+     10,
+     17,
+     167
     ]
    }
   ],
@@ -7511,16 +7511,16 @@
    },
    {
     "month": "2026-12",
-    "count": 250,
+    "count": 257,
     "avg": 3.58,
-    "neg": 84,
-    "pos": 160,
+    "neg": 86,
+    "pos": 165,
     "hist": [
-     76,
-     7,
+     77,
+     8,
      10,
-     11,
-     146
+     13,
+     149
     ]
    }
   ]
@@ -7529,13 +7529,13 @@
   {
    "key": "usability",
    "label": "Design & usability",
-   "count": 6288,
+   "count": 6289,
    "negative": 1671,
-   "positive": 4546,
+   "positive": 4547,
    "neutral": 71,
    "avg": 3.84,
    "ios": 1478,
-   "android": 4810,
+   "android": 4811,
    "share_of_negative": 0.152,
    "monthly": {
     "ios": [
@@ -9227,9 +9227,9 @@
       24
      ],
      [
-      20,
+      21,
       12,
-      7
+      8
      ]
     ]
    }
@@ -12653,13 +12653,13 @@
   {
    "key": "update",
    "label": "App updates",
-   "count": 2592,
-   "negative": 2028,
+   "count": 2593,
+   "negative": 2029,
    "positive": 478,
    "neutral": 86,
    "avg": 1.83,
    "ios": 956,
-   "android": 1636,
+   "android": 1637,
    "share_of_negative": 0.184,
    "monthly": {
     "ios": [
@@ -14351,8 +14351,8 @@
       5
      ],
      [
+      10,
       9,
-      8,
       1
      ]
     ]
@@ -16069,13 +16069,13 @@
   {
    "key": "login",
    "label": "Login & access",
-   "count": 1852,
-   "negative": 1518,
+   "count": 1853,
+   "negative": 1519,
    "positive": 260,
    "neutral": 74,
    "avg": 1.75,
    "ios": 480,
-   "android": 1372,
+   "android": 1373,
    "share_of_negative": 0.138,
    "monthly": {
     "ios": [
@@ -17767,8 +17767,8 @@
       4
      ],
      [
-      17,
-      17,
+      18,
+      18,
       0
      ]
     ]
@@ -42078,15 +42078,15 @@
   {
    "platform": "android",
    "version": "1.65",
-   "count": 17,
-   "avg": 3.35,
-   "neg_share": 0.412,
+   "count": 22,
+   "avg": 3.36,
+   "neg_share": 0.409,
    "first": "2026-12-15",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "top_themes": [
-    "usability",
-    "stability",
-    "login"
+    "login",
+    "update",
+    "usability"
    ]
   },
   {
@@ -43700,8 +43700,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 13278,
-   "bytes": 6843877
+   "count": 13285,
+   "bytes": 6845920
   },
   {
    "year": "2025",
@@ -43790,6 +43790,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 511318
+  "bytes": 511419
  }
 }

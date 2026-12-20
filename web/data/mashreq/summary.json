@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "months": [
   "2010-08",
   "2010-09",
@@ -187,7 +187,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-19",
+ "collected": "2026-12-20",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -212,21 +212,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.vipera.ts.starter.MashreqAE",
   "store_rating": {
    "ios": {
-    "avg": 4.79335,
-    "count": 151011,
+    "avg": 4.7931,
+    "count": 151187,
     "version": "9.25.0"
    },
    "android": {
-    "avg": 4.76536,
-    "count": 164108,
-    "reviews": 12138,
+    "avg": 4.7658534,
+    "count": 164264,
+    "reviews": 12153,
     "version": "9.25.0",
     "histogram": [
-     4450,
-     918,
-     3215,
-     11512,
-     144007
+     4415,
+     922,
+     3203,
+     11616,
+     144102
     ],
     "installs": "1,000,000+"
    }
@@ -236,8 +236,8 @@
     "all": {
      "trackName": "Mashreq UAE - Digital Banking",
      "sellerName": "Mashreq Bank PSC",
-     "averageUserRating": 4.79335,
-     "userRatingCount": 151011,
+     "averageUserRating": 4.7931,
+     "userRatingCount": 151187,
      "version": "9.25.0",
      "currentVersionReleaseDate": "2026-12-10T10:59:54Z",
      "releaseDate": "2010-06-30T15:18:28Z",
@@ -254,15 +254,15 @@
    "android": {
     "all": {
      "title": "Mashreq UAE - Digital Banking",
-     "score": 4.76536,
-     "ratings": 164108,
-     "reviews": 12138,
+     "score": 4.7658534,
+     "ratings": 164264,
+     "reviews": 12153,
      "histogram": [
-      4450,
-      918,
-      3215,
-      11512,
-      144007
+      4415,
+      922,
+      3203,
+      11616,
+      144102
      ],
      "version": "9.25.0",
      "installs": "1,000,000+",
@@ -275,20 +275,20 @@
   }
  },
  "totals": {
-  "all": 17828,
+  "all": 17841,
   "ios": 2119,
-  "android": 15709,
+  "android": 15722,
   "first": "2010-08-04",
-  "last": "2026-12-18",
+  "last": "2026-12-19",
   "avg": 3.87,
   "avg_ios": 3.36,
-  "avg_android": 3.93,
+  "avg_android": 3.94,
   "hist": [
-   4043,
+   4044,
    545,
    599,
-   1204,
-   11437
+   1205,
+   11448
   ],
   "hist_ios": [
    752,
@@ -298,21 +298,21 @@
    1137
   ],
   "hist_android": [
-   3291,
+   3292,
    463,
    528,
-   1127,
-   10300
+   1128,
+   10311
   ],
   "sentiment": {
-   "positive": 12861,
-   "negative": 4699,
+   "positive": 12873,
+   "negative": 4700,
    "neutral": 268
   },
   "langs": [
    [
     "en",
-    15897
+    15910
    ],
    [
     "ar",
@@ -393,7 +393,7 @@
     7
    ]
   ],
-  "with_text": 17828,
+  "with_text": 17841,
   "untagged": 2243
  },
  "monthly": {
@@ -2976,16 +2976,16 @@
    },
    {
     "month": "2026-12",
-    "count": 227,
-    "avg": 4.11,
-    "neg": 47,
-    "pos": 177,
+    "count": 240,
+    "avg": 4.14,
+    "neg": 48,
+    "pos": 189,
     "hist": [
-     44,
+     45,
      3,
      3,
-     10,
-     167
+     11,
+     178
     ]
    }
   ],
@@ -8160,16 +8160,16 @@
    },
    {
     "month": "2026-12",
-    "count": 194,
-    "avg": 4.25,
-    "neg": 33,
-    "pos": 158,
+    "count": 207,
+    "avg": 4.27,
+    "neg": 34,
+    "pos": 170,
     "hist": [
-     31,
+     32,
      2,
      3,
-     10,
-     148
+     11,
+     159
     ]
    }
   ]
@@ -32462,13 +32462,13 @@
   {
    "key": "branch",
    "label": "Branch & staff",
-   "count": 345,
+   "count": 346,
    "negative": 228,
-   "positive": 114,
+   "positive": 115,
    "neutral": 3,
-   "avg": 2.37,
+   "avg": 2.38,
    "ios": 94,
-   "android": 251,
+   "android": 252,
    "share_of_negative": 0.049,
    "monthly": {
     "ios": [
@@ -34320,9 +34320,9 @@
       2
      ],
      [
-      3,
+      4,
       2,
-      1
+      2
      ]
     ]
    }
@@ -47716,11 +47716,11 @@
   {
    "platform": "android",
    "version": "9.13.0",
-   "count": 224,
-   "avg": 4.38,
+   "count": 225,
+   "avg": 4.39,
    "neg_share": 0.129,
    "first": "2026-06-23",
-   "last": "2026-08-06",
+   "last": "2026-12-19",
    "top_themes": [
     "support",
     "cards",
@@ -47884,11 +47884,11 @@
   {
    "platform": "android",
    "version": "9.24.0",
-   "count": 105,
-   "avg": 4.23,
-   "neg_share": 0.171,
+   "count": 106,
+   "avg": 4.24,
+   "neg_share": 0.17,
    "first": "2026-11-30",
-   "last": "2026-12-17",
+   "last": "2026-12-19",
    "top_themes": [
     "login",
     "stability",
@@ -47898,11 +47898,11 @@
   {
    "platform": "android",
    "version": "9.25.0",
-   "count": 68,
-   "avg": 4.32,
-   "neg_share": 0.162,
+   "count": 77,
+   "avg": 4.39,
+   "neg_share": 0.143,
    "first": "2026-12-10",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "top_themes": [
     "support",
     "login",
@@ -47953,14 +47953,14 @@
   }
  ],
  "replies": {
-  "count": 16874,
-  "android": 15058,
+  "count": 16887,
+  "android": 15071,
   "ios": 1816,
   "rate_android": 0.959,
   "rate_ios": 0.857,
-  "median_lag_days": 0.0,
+  "median_lag_days": 0,
   "by_year": {
-   "2026": 5180,
+   "2026": 5193,
    "2025": 5485,
    "2024": 1728,
    "2023": 1035,
@@ -47979,8 +47979,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 5287,
-   "bytes": 2902315
+   "count": 5300,
+   "bytes": 2908506
   },
   {
    "year": "2025",
@@ -48081,6 +48081,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 265365
+  "bytes": 265549
  }
 }

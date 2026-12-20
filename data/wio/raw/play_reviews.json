@@ -15325,5 +15325,35 @@
    "body": "Thanks for the rating.",
    "date": "2026-12-18"
   }
+ },
+ {
+  "id": "play-b81c32e9-4468-43c5-9fd7-10f6837b5a91",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "wasted time for 3 weeks asking for the same document before sending an automated email saying they can't open the business account with no reason.",
+  "author": "Eisa Al Ali",
+  "version": "",
+  "date": "2026-12-19",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-4fd3f5d4-ce61-4004-bfeb-3b614abc5d54",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "سهل الفهم وسريع الانجاز",
+  "author": "عبد العزيز السلامات",
+  "version": "1.79.0",
+  "date": "2026-12-18",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
  }
 ]

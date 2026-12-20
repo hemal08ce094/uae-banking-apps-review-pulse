@@ -293218,7 +293218,7 @@
   "author": "A A",
   "version": "8.12.0",
   "date": "2026-12-12",
-  "votes_helpful": 3,
+  "votes_helpful": 4,
   "votes_total": null,
   "reply": {
    "body": "\"عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-260080)\nع.ح\"\n",
@@ -293380,7 +293380,7 @@
   "author": "Malek sakka",
   "version": "8.12.0",
   "date": "2026-12-14",
-  "votes_helpful": 1,
+  "votes_helpful": 2,
   "votes_total": null,
   "reply": {
    "body": "عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-#260301)\n",
@@ -293601,6 +293601,60 @@
   "reply": {
    "body": "عزيزي المتعامل,,\nنعتذر منك عن أي إزعاج قد واجهته خلال استخدام تطبيق المصرف. نود الحصول على المزيد من المعلومات منك, لذا نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-260607)\nك.ي",
    "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "play-f829e1e9-3fee-4e53-8deb-ba94db8e86ed",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "After the recent update, my ADIB app is not opening. It crashes as soon as I try to sign in and brings me to my phone's home screen, I have tried re-installing and deleting the app cache but nothing seems to be working. I've even tried signing in with the UAEPASS but unfortunately that didn't solve my issue either! Can someone please look into this matter and resolve it for me since it is causing me a lot of inconvenience. Thanks!",
+  "author": "Ms Moh'd",
+  "version": "8.12.0",
+  "date": "2026-12-18",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"Hi Dear Customer,\nWe are truly sorry that your experience with us has been less than satisfactory. We would like to help change that.\nPlease write to us with your contact details on adibAppSupport@adib.com for us to address your concerns. Please mention (TH-#260891) in the subject line of your email.\n\nS.A\"\n",
+   "date": "2026-12-19"
+  }
+ },
+ {
+  "id": "play-72ad6429-3bb1-44fb-beac-c3e7a2eb6735",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "best online easy n fast",
+  "author": "Mujeeb Karim",
+  "version": "8.12.0",
+  "date": "2026-12-18",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer,\nThank you for your wonderful feedback. We are continuously working on adding more features to our app to make your experience better.\nWe appreciate your feedback and star rating. Please feel free to reach out to us anytime if you have any questions!\nK.Y",
+   "date": "2026-12-18"
+  }
+ },
+ {
+  "id": "play-8b448bbd-194e-48d8-a3b1-6c4ab494ef44",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 4,
+  "title": "",
+  "body": "لماذا لم يعد التطبيق يفتح عندي؟",
+  "author": "abdelhamid azmir",
+  "version": "8.12.0",
+  "date": "2026-12-18",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"السلام عليكم عميلنا العزيز،\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-#260879)\nس.ع\"\n",
+   "date": "2026-12-18"
   }
  }
 ]
