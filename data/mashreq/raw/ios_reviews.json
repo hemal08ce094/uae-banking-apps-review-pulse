@@ -1510,5 +1510,19 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14932553627",
+  "platform": "ios",
+  "storefront": "in",
+  "rating": 5,
+  "title": "Most trusted",
+  "body": "Best banking services",
+  "author": "Satguru212",
+  "version": "9.25.0",
+  "date": "2026-12-19",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

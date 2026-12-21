@@ -15339,7 +15339,10 @@
   "date": "2026-12-19",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Hello. We apologize for the inconvenience and frustration you've experienced. We're unable to identify you. We'd like to kindly ask you to share your contact details via DM through Facebook, Instagram, or X so that we can get this checked.",
+   "date": "2026-12-21"
+  }
  },
  {
   "id": "play-4fd3f5d4-ce61-4004-bfeb-3b614abc5d54",
@@ -15354,6 +15357,27 @@
   "date": "2026-12-18",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "شكرًا لك.\n",
+   "date": "2026-12-21"
+  }
+ },
+ {
+  "id": "play-b727d245-448f-4d9f-b4f4-ccbce24c4ecd",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "excellent service and experience",
+  "author": "khalid alhameemi",
+  "version": "1.78.0",
+  "date": "2026-12-20",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you.",
+   "date": "2026-12-21"
+  }
  }
 ]

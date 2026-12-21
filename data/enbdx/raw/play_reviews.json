@@ -420526,8 +420526,8 @@
   "votes_helpful": 1,
   "votes_total": null,
   "reply": {
-   "body": "Hello Athar, your feedback is essential as we work to improve our customer service. We are committed to addressing any issues you may have faced to enhance your experience. For additional assistance, please contact us at mobilebankingdev@emiratesnbd.com and include reference number EBG-02864 in the subject line.",
-   "date": "2026-10-28"
+   "body": "Hello Athar, thank you for highlighting this issue. Your feedback is invaluable in helping us improve our services. For urgent matters, feel free to reach out to us at mobilebankingdev@emiratesnbd.com, and kindly include your reference number in the subject line for quicker assistance. Please refer to EBG-02864 in the subject line.",
+   "date": "2026-12-20"
   }
  },
  {
@@ -432393,7 +432393,10 @@
   "date": "2026-12-19",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Hello Richard, thank you for sharing your thoughts about the credential issue with the Mobile Banking App. We sincerely apologize for the inconvenience. For additional assistance, please reach out to us at mobilebankingdev@emiratesnbd.com from your registered email address and be sure to include reference number EBG-03125 in the subject line.",
+   "date": "2026-12-20"
+  }
  },
  {
   "id": "play-58265a13-fa5e-49a4-a88b-9292f07d5e4a",
@@ -432408,7 +432411,10 @@
   "date": "2026-12-19",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Hi Solomon, we appreciate your feedback about the required updates and login challenges. Please be informed that we have implemented improved security features on our Mobile Banking App. For Android users, please enable Face ID and/or Fingerprint biometrics or remove and re-add your fingerprint to fix the login issue.",
+   "date": "2026-12-20"
+  }
  },
  {
   "id": "play-1bf35341-cfa7-4c8a-813c-26d6528a7065",
@@ -432423,7 +432429,10 @@
   "date": "2026-12-18",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Hello Jaber, we appreciate your kind feedback about our Mobile Banking App. It's wonderful to hear that you had a great experience. Your satisfaction means a lot to us, and we are excited to keep delivering excellent service to you.",
+   "date": "2026-12-20"
+  }
  },
  {
   "id": "play-67a27d34-f2ee-4849-9b04-d7ae28a465dd",
@@ -432438,7 +432447,10 @@
   "date": "2026-12-18",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Hello Amir, thank you for your kind words about our Mobile Banking App. We're thrilled to hear that you find it effective. Your encouragement motivates us to continue delivering outstanding service to all our valued customers.",
+   "date": "2026-12-20"
+  }
  },
  {
   "id": "play-dc02c7b9-e4f5-4a93-8c1d-a3430954df3d",
@@ -432453,7 +432465,10 @@
   "date": "2026-12-18",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Hello Arun, we are thrilled to receive your positive feedback regarding our Mobile Banking App. It’s fantastic to hear that you find our services to be excellent. Your satisfaction inspires us to keep providing outstanding experiences for all our valued customers.",
+   "date": "2026-12-20"
+  }
  },
  {
   "id": "play-030fcd40-e458-4242-8c67-32c46154b0bf",
@@ -432504,6 +432519,135 @@
   "date": "2026-12-19",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Hello Ahmed, we appreciate your kind feedback about our Mobile Banking App. It’s wonderful to hear that you value it. Your encouragement motivates us to continue delivering outstanding service to all our cherished customers.",
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "id": "play-25c11ac2-c31c-4ee4-bd93-76af3c050251",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Very good experience with NBD",
+  "author": "rana mehmood",
+  "version": "26.11.10",
+  "date": "2026-12-20",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Rana, we truly appreciate your wonderful review of our Mobile Banking App. We're delighted to hear that you had an excellent experience with us. Your satisfaction means a lot to us, and we look forward to continuing to serve your banking needs.",
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "id": "play-3752195d-433d-410c-838c-203fa24c7cf1",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "very good",
+  "author": "Sun Moon",
+  "version": "26.11.10",
+  "date": "2026-12-20",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello, we truly appreciate your kind feedback about our Mobile Banking App. It’s wonderful to hear that you find our services exceptional. Your positive experience inspires us to keep providing excellent service for all our users.",
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "id": "play-b1967b5e-c6fe-4c79-9fd9-4e82c9956110",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "in one minute so fast ⏩",
+  "author": "Afzalsaeed Afzal",
+  "version": "26.11.11",
+  "date": "2026-12-20",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Afzalsaeed, thank you for your wonderful feedback on our Mobile Banking App. We're thrilled to hear that you find our services fast and efficient. Your encouragement inspires us to keep delivering exceptional banking experiences for all.",
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "id": "play-44023e37-7cd8-4151-aa2c-f8b81741c3d2",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "very good",
+  "author": "Khuram Shahzad",
+  "version": "26.11.11",
+  "date": "2026-12-19",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Khuram, thank you so much for your kind words about our Mobile Banking App. We're delighted to know that you're happy with our services. Your positive feedback inspires us to keep providing outstanding service.",
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "id": "play-17532b09-a94e-4269-bc8f-715329da347d",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good",
+  "author": "Aurangzaib Faisal",
+  "version": "26.12.0",
+  "date": "2026-12-19",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Aurangzaib, we’re happy to receive your wonderful feedback on our Mobile Banking App. It’s fantastic to hear that you are satisfied with our services. Your encouraging words motivate us to continue providing outstanding experiences for all our valued customers.",
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "id": "play-41e45a96-7616-4c3f-84e6-406d22c72a1a",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "slow service not contact and not resolve complains",
+  "author": "Qalib Abbas Khan",
+  "version": "26.12.0",
+  "date": "2026-12-19",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Qalib, we appreciate your feedback about our service. Your concerns matter to us, and we're committed to improving our support. For further assistance, please contact us at mobilebankingdev@emiratesnbd.com and include your reference number EBG-03126 in the subject line.",
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "id": "play-bc1f980a-45ac-4553-826a-2eccd6f0fa47",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Good",
+  "author": "Daulat Khan",
+  "version": "26.11.11",
+  "date": "2026-12-19",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Daulat, we're thrilled to hear your positive thoughts on our Mobile Banking App. It's wonderful to know you appreciate our services. Your encouragement motivates us to continue providing outstanding service to all our valued customers.",
+   "date": "2026-12-20"
+  }
  }
 ]

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "months": [
   "2016-10",
   "2016-11",
@@ -125,7 +125,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-20",
+ "collected": "2026-12-21",
  "coverage": {
   "phase": 1,
   "text": "deep crawl phase 1 of 2 complete, phase 2 running",
@@ -150,21 +150,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.adib.mobile",
   "store_rating": {
    "ios": {
-    "avg": 4.68905,
-    "count": 262178,
+    "avg": 4.68879,
+    "count": 262253,
     "version": "8.12.0"
    },
    "android": {
-    "avg": 4.5775657,
-    "count": 46695,
-    "reviews": 15516,
+    "avg": 4.576914,
+    "count": 46701,
+    "reviews": 15521,
     "version": "8.12.0",
     "histogram": [
-     3498,
-     557,
-     880,
-     2295,
-     39462
+     3507,
+     556,
+     879,
+     2294,
+     39460
     ],
     "installs": "1,000,000+"
    }
@@ -174,8 +174,8 @@
     "all": {
      "trackName": "ADIB Mobile Banking",
      "sellerName": "ABU DHABI ISLAMIC BANK",
-     "averageUserRating": 4.68905,
-     "userRatingCount": 262178,
+     "averageUserRating": 4.68879,
+     "userRatingCount": 262253,
      "version": "8.12.0",
      "currentVersionReleaseDate": "2026-12-09T15:30:01Z",
      "releaseDate": "2016-09-29T11:47:00Z",
@@ -191,15 +191,15 @@
    "android": {
     "all": {
      "title": "ADIB Mobile Banking",
-     "score": 4.5775657,
-     "ratings": 46695,
-     "reviews": 15516,
+     "score": 4.576914,
+     "ratings": 46701,
+     "reviews": 15521,
      "histogram": [
-      3498,
-      557,
-      880,
-      2295,
-      39462
+      3507,
+      556,
+      879,
+      2294,
+      39460
      ],
      "version": "8.12.0",
      "installs": "1,000,000+",
@@ -212,48 +212,48 @@
   }
  },
  "totals": {
-  "all": 19688,
-  "ios": 2323,
-  "android": 17365,
+  "all": 19692,
+  "ios": 2324,
+  "android": 17368,
   "first": "2016-10-19",
-  "last": "2026-12-18",
+  "last": "2026-12-19",
   "avg": 4.14,
   "avg_ios": 3.59,
   "avg_android": 4.21,
   "hist": [
-   3296,
+   3298,
    500,
    580,
    1094,
-   14218
+   14220
   ],
   "hist_ios": [
-   661,
+   662,
    101,
    111,
    102,
    1348
   ],
   "hist_android": [
-   2635,
+   2636,
    399,
    469,
    992,
-   12870
+   12872
   ],
   "sentiment": {
-   "negative": 3889,
-   "positive": 15455,
+   "positive": 15457,
+   "negative": 3891,
    "neutral": 344
   },
   "langs": [
    [
     "en",
-    9953
+    9955
    ],
    [
     "ar",
-    9612
+    9614
    ],
    [
     "fr",
@@ -291,7 +291,7 @@
    ],
    [
     "in",
-    41
+    42
    ],
    [
     "gb",
@@ -330,8 +330,8 @@
     3
    ]
   ],
-  "with_text": 19688,
-  "untagged": 2867
+  "with_text": 19692,
+  "untagged": 2868
  },
  "monthly": {
   "all": [
@@ -2045,16 +2045,16 @@
    },
    {
     "month": "2026-12",
-    "count": 100,
-    "avg": 3.75,
-    "neg": 29,
-    "pos": 68,
+    "count": 104,
+    "avg": 3.72,
+    "neg": 31,
+    "pos": 70,
     "hist": [
-     25,
+     27,
      4,
      3,
      7,
-     61
+     63
     ]
    }
   ],
@@ -3769,12 +3769,12 @@
    },
    {
     "month": "2026-12",
-    "count": 35,
-    "avg": 4.06,
-    "neg": 8,
+    "count": 36,
+    "avg": 3.97,
+    "neg": 9,
     "pos": 26,
     "hist": [
-     6,
+     7,
      2,
      1,
      1,
@@ -5493,16 +5493,16 @@
    },
    {
     "month": "2026-12",
-    "count": 65,
-    "avg": 3.58,
-    "neg": 21,
-    "pos": 42,
+    "count": 68,
+    "avg": 3.59,
+    "neg": 22,
+    "pos": 44,
     "hist": [
-     19,
+     20,
      2,
      2,
      6,
-     36
+     38
     ]
    }
   ]
@@ -11751,12 +11751,12 @@
   {
    "key": "login",
    "label": "Login & access",
-   "count": 718,
-   "negative": 531,
+   "count": 719,
+   "negative": 532,
    "positive": 154,
    "neutral": 33,
    "avg": 2.03,
-   "ios": 178,
+   "ios": 179,
    "android": 540,
    "share_of_negative": 0.137,
    "monthly": {
@@ -12372,8 +12372,8 @@
       1
      ],
      [
-      1,
-      1,
+      2,
+      2,
       0
      ]
     ],
@@ -15495,14 +15495,14 @@
   {
    "key": "support",
    "label": "Call centre & chat",
-   "count": 429,
-   "negative": 297,
+   "count": 430,
+   "negative": 298,
    "positive": 121,
    "neutral": 11,
    "avg": 2.2,
-   "ios": 130,
+   "ios": 131,
    "android": 299,
-   "share_of_negative": 0.076,
+   "share_of_negative": 0.077,
    "monthly": {
     "ios": [
      [
@@ -16116,8 +16116,8 @@
       3
      ],
      [
+      3,
       2,
-      1,
       1
      ]
     ],
@@ -16743,12 +16743,12 @@
   {
    "key": "cards",
    "label": "Cards",
-   "count": 360,
-   "negative": 222,
+   "count": 361,
+   "negative": 223,
    "positive": 122,
    "neutral": 16,
    "avg": 2.45,
-   "ios": 101,
+   "ios": 102,
    "android": 259,
    "share_of_negative": 0.057,
    "monthly": {
@@ -17364,8 +17364,8 @@
       0
      ],
      [
-      0,
-      0,
+      1,
+      1,
       0
      ]
     ],
@@ -32240,11 +32240,11 @@
   {
    "platform": "android",
    "version": "8.12.0",
-   "count": 27,
-   "avg": 3.74,
-   "neg_share": 0.296,
+   "count": 28,
+   "avg": 3.79,
+   "neg_share": 0.286,
    "first": "2026-12-09",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "top_themes": [
     "stability",
     "login",
@@ -32268,27 +32268,27 @@
   {
    "platform": "ios",
    "version": "8.12.0",
-   "count": 18,
-   "avg": 4.22,
-   "neg_share": 0.167,
+   "count": 19,
+   "avg": 4.05,
+   "neg_share": 0.211,
    "first": "2026-12-09",
-   "last": "2026-12-14",
+   "last": "2026-12-18",
    "top_themes": [
+    "support",
     "account",
-    "fees",
-    "stability"
+    "login"
    ]
   }
  ],
  "replies": {
-  "count": 12552,
-  "android": 11061,
+  "count": 12555,
+  "android": 11064,
   "ios": 1491,
   "rate_android": 0.637,
   "rate_ios": 0.642,
-  "median_lag_days": 0,
+  "median_lag_days": 0.0,
   "by_year": {
-   "2026": 2122,
+   "2026": 2125,
    "2025": 2322,
    "2024": 1976,
    "2023": 2128,
@@ -32300,8 +32300,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 2279,
-   "bytes": 1486012
+   "count": 2283,
+   "bytes": 1488585
   },
   {
    "year": "2025",
@@ -32366,6 +32366,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 278347
+  "bytes": 278404
  }
 }
