@@ -600,5 +600,61 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14939353996",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 1,
+  "title": "Please bring back landscape and portrait mode in the iPad app",
+  "body": "Please bring back landscape and portrait mode in the iPad app",
+  "author": "Natali098",
+  "version": "1.79.0",
+  "date": "2026-12-20",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14936077014",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 1,
+  "title": "Security risk",
+  "body": "Please update with 2FA and strong passwords implementation instead of 4PIN and face recognition only. This is weak security for a bank app.",
+  "author": "Sam78777",
+  "version": "1.79.0",
+  "date": "2026-12-20",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14928643128",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 1,
+  "title": "Waste of time. 5 weeks asking for the same document then declined our business without a reason",
+  "body": "This company asked us for the same documents 5 times for 5 weeks and then just declined our bank account. Unprofessional and waste of time",
+  "author": "JM3.ae",
+  "version": "1.79.0",
+  "date": "2026-12-18",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14927808811",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "Great app",
+  "body": "Great practicality",
+  "author": "Aaron Kraft",
+  "version": "1.79.0",
+  "date": "2026-12-18",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

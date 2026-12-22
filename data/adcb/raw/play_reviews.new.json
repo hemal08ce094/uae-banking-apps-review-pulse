@@ -151939,7 +151939,10 @@
   "date": "2026-12-18",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "We're sorry to hear about your experience. If there's anything related to the app we can assist with, we're here to help. For other concerns, feel free to reach out to us at contactus@adcb.com from your registered email address. H.A",
+   "date": "2026-12-21"
+  },
   "generation": "new"
  },
  {
@@ -151955,7 +151958,10 @@
   "date": "2026-12-20",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "Hi, I’m sorry for this experience and thank you for your review. We will share your feedback with the dedicated team. H.A",
+   "date": "2026-12-21"
+  },
   "generation": "new"
  },
  {
@@ -151987,7 +151993,10 @@
   "date": "2026-12-20",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "Hi, I’m sorry for this experience and thank you for your review. We will share your feedback with the dedicated team. H.A",
+   "date": "2026-12-21"
+  },
   "generation": "new"
  },
  {
@@ -152003,7 +152012,10 @@
   "date": "2026-12-19",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "Hi, I’m sorry for this experience and thank you for your review. We will share your feedback with the dedicated team. H.A",
+   "date": "2026-12-21"
+  },
   "generation": "new"
  },
  {
@@ -152017,6 +152029,146 @@
   "author": "mohammad tatttan",
   "version": "1.65",
   "date": "2026-12-19",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-730db8eb-4a1f-469d-9682-b948dad54f51",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "App down every 3 days. You will enjoy your experience.",
+  "author": "MrSeif1993",
+  "version": "1.65",
+  "date": "2026-12-21",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "We are currently undergoing a system upgrade to improve our customers' experience. We will provide an update once the upgrade is completed. Thank you for your patience and understanding. H.A",
+   "date": "2026-12-21"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-0c3c4291-5a35-4e68-97ba-0f19f55207b2",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "bad",
+  "author": "Count Down Rider",
+  "version": "1.65",
+  "date": "2026-12-21",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-8385f5b1-6fb1-42c5-b1a8-673a986a2bd8",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "very good",
+  "author": "Manoj Dwedi",
+  "version": "1.65",
+  "date": "2026-12-20",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-22"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-87f52c4f-1764-4d54-bf89-b17fc7dd70cb",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "please be more considerate to the once wanted to have savings using your platform.",
+  "author": "Keana Camille Salvador",
+  "version": "1.65",
+  "date": "2026-12-20",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-6cd35543-30db-482a-bbc5-b5b59d881ca3",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "ok thanks",
+  "author": "Yahyayahyaniyazain",
+  "version": "1.65",
+  "date": "2026-12-20",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-2befa360-c249-4c59-b345-272b97f8d04f",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "nice👍",
+  "author": "Pintoo Laxmi Parsad",
+  "version": "1.65",
+  "date": "2026-12-20",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-22"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-6843b71b-c9a4-4ca1-ad2d-d62cb0eb25d5",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Great bank services",
+  "author": "George William Kyesswa",
+  "version": "1.65",
+  "date": "2026-12-20",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you! Thank you for your review, we are glad to receive nice words from our users. We work to ensure that you get only a positive experience. M.A",
+   "date": "2026-12-22"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-02d1e277-6673-4dd5-b4b2-5da758bbeae2",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "السلام عليكم ورحمه الله وبركاته",
+  "author": "Saif Alkilify",
+  "version": "1.65",
+  "date": "2026-12-20",
   "votes_helpful": 0,
   "votes_total": null,
   "reply": null,
