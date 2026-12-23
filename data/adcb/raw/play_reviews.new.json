@@ -14598,7 +14598,7 @@
   "author": "namrata nair",
   "version": "1.65",
   "date": "2026-12-17",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "We're sorry to hear this. We'd like to better understand what went wrong so we can make it right. Please email us at appreview@adcb.com from your registered email address and include this reference number N000002135 in the subject line. R.B",
@@ -151455,7 +151455,7 @@
   "author": "Muhammed AnFas",
   "version": "1.65",
   "date": "2026-12-17",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "Hi, I’m sorry for this experience and thank you for your review. We will share your feedback with the dedicated team. H.A",
@@ -151474,7 +151474,7 @@
   "author": "Shiv",
   "version": "1.65",
   "date": "2026-12-17",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "Thank you for sharing your experience, and we apologize for any inconvenience. We're here to help - please reach out to us at appreview@adcb.com from your registered email address. M.J",
@@ -152010,7 +152010,7 @@
   "author": "Chirag Ashok",
   "version": "1.65",
   "date": "2026-12-19",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "Hi, I’m sorry for this experience and thank you for your review. We will share your feedback with the dedicated team. H.A",
@@ -152045,7 +152045,7 @@
   "author": "MrSeif1993",
   "version": "1.65",
   "date": "2026-12-21",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "We are currently undergoing a system upgrade to improve our customers' experience. We will provide an update once the upgrade is completed. Thank you for your patience and understanding. H.A",
@@ -152099,7 +152099,7 @@
   "author": "Keana Camille Salvador",
   "version": "1.65",
   "date": "2026-12-20",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": null,
   "generation": "new"
@@ -152172,6 +152172,187 @@
   "votes_helpful": 0,
   "votes_total": null,
   "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-003b44d3-c987-4900-9556-a840db51eb10",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "better using this",
+  "author": "king vaii",
+  "version": "1.65",
+  "date": "2026-12-22",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-9f106241-432e-48dd-9a1a-66c9ad8234ed",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good 👍",
+  "author": "Cheruku Venkatesh",
+  "version": "1.65",
+  "date": "2026-12-22",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-7c2a9693-9ba2-4942-9ea5-538c8e693a77",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "can't transfer money from account to emoney",
+  "author": "DCS Sam",
+  "version": "1.65",
+  "date": "2026-12-22",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-fce42a94-6a9a-49a2-94a5-21c0b54cc782",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "There is no possibilities to cancell and renew my atm card, which is already lost. Customer care executive mentioned that 26AED to be charged for both actions (cancellation and renewal). It is unacceptable.",
+  "author": "Prasobh U M",
+  "version": "1.65",
+  "date": "2026-12-22",
+  "votes_helpful": 1,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi, we're sorry for the inconvenience. Please note that a fee of AED 26.25 applies to debit card replacement. For more information, please visit http://adcb.com/chargesandfees-en M.A",
+   "date": "2026-12-22"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-deffb79a-be57-4896-a680-02b199553a99",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "A perfect service 👌",
+  "author": "DOAA ELSABAGH",
+  "version": "1.65",
+  "date": "2026-12-21",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-22"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-af776a00-846d-4350-bbbc-82e42cee7c9d",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "Services are not good, most of the time maintenance activity , not able to raise any request. opening the application facing issue, not able to connect customer support.",
+  "author": "Rohit Tiwari",
+  "version": "1.65",
+  "date": "2026-12-21",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "We apologize for the inconvenience caused. We are currently experiencing a technical issue with our service request system, and our team is working to resolve it as soon as possible. We appreciate your patience and understanding. M.A",
+   "date": "2026-12-22"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-9cabcf19-62c6-43b6-8917-6a134bd13d9f",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "very good 👍",
+  "author": "Islam Fakrul",
+  "version": "1.65",
+  "date": "2026-12-21",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-22"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-e1b66a0b-6864-4307-a56f-91a786f6eaa6",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 4,
+  "title": "",
+  "body": "great service",
+  "author": "Noah Abdoul",
+  "version": "1.65",
+  "date": "2026-12-21",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-22"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-22f30090-822d-4c11-b875-a5da598c838a",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "planning to change adcb just because of this trash app",
+  "author": "rahul rajesh",
+  "version": "1.65",
+  "date": "2026-12-21",
+  "votes_helpful": 1,
+  "votes_total": null,
+  "reply": {
+   "body": "We're sorry to hear this. We'd like to better understand what went wrong so we can make it right. Please email us at appreview@adcb.com from your registered email address. M.A",
+   "date": "2026-12-22"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-4688f0ec-670f-4124-9b6e-0d4679424921",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Good",
+  "author": "ANKUL YADAV",
+  "version": "1.65",
+  "date": "2026-12-21",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-22"
+  },
   "generation": "new"
  }
 ]

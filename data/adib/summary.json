@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "months": [
   "2016-10",
   "2016-11",
@@ -125,7 +125,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-22",
+ "collected": "2026-12-23",
  "coverage": {
   "phase": 1,
   "text": "deep crawl phase 1 of 2 complete, phase 2 running",
@@ -150,21 +150,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.adib.mobile",
   "store_rating": {
    "ios": {
-    "avg": 4.68862,
-    "count": 262317,
+    "avg": 4.68848,
+    "count": 262374,
     "version": "8.12.0"
    },
    "android": {
-    "avg": 4.5733366,
-    "count": 46710,
-    "reviews": 15523,
+    "avg": 4.5734735,
+    "count": 46719,
+    "reviews": 15526,
     "version": "8.12.0",
     "histogram": [
-     3553,
-     556,
-     879,
-     2283,
-     39434
+     3554,
+     557,
+     880,
+     2273,
+     39451
     ],
     "installs": "1,000,000+"
    }
@@ -174,8 +174,8 @@
     "all": {
      "trackName": "ADIB Mobile Banking",
      "sellerName": "ABU DHABI ISLAMIC BANK",
-     "averageUserRating": 4.68862,
-     "userRatingCount": 262317,
+     "averageUserRating": 4.68848,
+     "userRatingCount": 262374,
      "version": "8.12.0",
      "currentVersionReleaseDate": "2026-12-09T15:30:01Z",
      "releaseDate": "2016-09-29T11:47:00Z",
@@ -191,15 +191,15 @@
    "android": {
     "all": {
      "title": "ADIB Mobile Banking",
-     "score": 4.5733366,
-     "ratings": 46710,
-     "reviews": 15523,
+     "score": 4.5734735,
+     "ratings": 46719,
+     "reviews": 15526,
      "histogram": [
-      3553,
-      556,
-      879,
-      2283,
-      39434
+      3554,
+      557,
+      880,
+      2273,
+      39451
      ],
      "version": "8.12.0",
      "installs": "1,000,000+",
@@ -212,9 +212,9 @@
   }
  },
  "totals": {
-  "all": 19706,
+  "all": 19708,
   "ios": 2333,
-  "android": 17373,
+  "android": 17375,
   "first": "2016-10-19",
   "last": "2026-12-21",
   "avg": 4.14,
@@ -225,7 +225,7 @@
    500,
    580,
    1094,
-   14230
+   14232
   ],
   "hist_ios": [
    663,
@@ -239,10 +239,10 @@
    399,
    469,
    992,
-   12874
+   12876
   ],
   "sentiment": {
-   "positive": 15467,
+   "positive": 15469,
    "negative": 3895,
    "neutral": 344
   },
@@ -253,7 +253,7 @@
    ],
    [
     "ar",
-    9616
+    9618
    ],
    [
     "fr",
@@ -330,7 +330,7 @@
     3
    ]
   ],
-  "with_text": 19706,
+  "with_text": 19708,
   "untagged": 2870
  },
  "monthly": {
@@ -2045,16 +2045,16 @@
    },
    {
     "month": "2026-12",
-    "count": 118,
-    "avg": 3.74,
+    "count": 120,
+    "avg": 3.76,
     "neg": 35,
-    "pos": 80,
+    "pos": 82,
     "hist": [
      31,
      4,
      3,
      7,
-     73
+     75
     ]
    }
   ],
@@ -5493,16 +5493,16 @@
    },
    {
     "month": "2026-12",
-    "count": 73,
-    "avg": 3.52,
+    "count": 75,
+    "avg": 3.56,
     "neg": 25,
-    "pos": 46,
+    "pos": 48,
     "hist": [
      23,
      2,
      2,
      6,
-     40
+     42
     ]
    }
   ]
@@ -32240,9 +32240,9 @@
   {
    "platform": "android",
    "version": "8.12.0",
-   "count": 33,
-   "avg": 3.61,
-   "neg_share": 0.333,
+   "count": 35,
+   "avg": 3.69,
+   "neg_share": 0.314,
    "first": "2026-12-09",
    "last": "2026-12-21",
    "top_themes": [
@@ -32281,14 +32281,14 @@
   }
  ],
  "replies": {
-  "count": 12560,
-  "android": 11069,
+  "count": 12562,
+  "android": 11071,
   "ios": 1491,
   "rate_android": 0.637,
   "rate_ios": 0.639,
   "median_lag_days": 0,
   "by_year": {
-   "2026": 2130,
+   "2026": 2132,
    "2025": 2322,
    "2024": 1976,
    "2023": 2128,
@@ -32300,8 +32300,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 2297,
-   "bytes": 1495116
+   "count": 2299,
+   "bytes": 1496244
   },
   {
    "year": "2025",
@@ -32366,6 +32366,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 278616
+  "bytes": 278644
  }
 }

@@ -1678,5 +1678,19 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14941756599",
+  "platform": "ios",
+  "storefront": "ae",
+  "rating": 5,
+  "title": "banking",
+  "body": "easy fast and relaible",
+  "author": "Nauman john",
+  "version": "9.25.0",
+  "date": "2026-12-21",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

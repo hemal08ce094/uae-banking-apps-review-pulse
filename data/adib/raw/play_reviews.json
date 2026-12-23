@@ -293800,5 +293800,41 @@
    "body": "\"عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-261106)\nع.ح\"\n",
    "date": "2026-12-21"
   }
+ },
+ {
+  "id": "play-e0609bd0-0b47-4e06-9a02-e69a9d46b6c1",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "good",
+  "author": "Mohamed Nabil",
+  "version": "8.12.0",
+  "date": "2026-12-21",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"Dear Customer, We're grateful for your positive feedback! Enhancing our app features is an ongoing process to elevate your experience. Your star rating and feedback are truly valued. Don't hesitate to contact us with any queries!\nA.H\"\n",
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "id": "play-d1e256ca-839b-43b8-8971-939036e5f9d5",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "ممتاز",
+  "author": "yassin salah",
+  "version": "8.12.0",
+  "date": "2026-12-21",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "عزيزي المتعامل, نفتخر برضاك عن خدماتنا. نواصل العمل بجد لإضافة ميزات وخدمات جديدة لتحسين تجربتك. في حال كان لديك أي استفسارات، لا تتردد في التواصل معنا في أي وقت!\nك.ي",
+   "date": "2026-12-21"
+  }
  }
 ]
