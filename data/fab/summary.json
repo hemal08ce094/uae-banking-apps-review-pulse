@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "months": [
   "2018-12",
   "2019-01",
@@ -99,7 +99,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-23",
+ "collected": "2026-12-24",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -124,21 +124,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.fab.personalbanking",
   "store_rating": {
    "ios": {
-    "avg": 4.63319,
-    "count": 119868,
+    "avg": 4.63314,
+    "count": 119952,
     "version": "3.0.03"
    },
    "android": {
-    "avg": 4.344512,
-    "count": 45308,
+    "avg": 4.3457813,
+    "count": 45318,
     "reviews": 12830,
     "version": "3.7.98",
     "histogram": [
-     5926,
-     664,
-     903,
-     2183,
-     35625
+     5916,
+     663,
+     902,
+     2180,
+     35651
     ],
     "installs": "1,000,000+"
    }
@@ -148,8 +148,8 @@
     "all": {
      "trackName": "FAB Mobile",
      "sellerName": "FIRST ABU DHABI BANK PJSC",
-     "averageUserRating": 4.63319,
-     "userRatingCount": 119868,
+     "averageUserRating": 4.63314,
+     "userRatingCount": 119952,
      "version": "3.0.03",
      "currentVersionReleaseDate": "2026-12-09T13:42:32Z",
      "releaseDate": "2018-12-04T03:28:01Z",
@@ -165,15 +165,15 @@
    "android": {
     "all": {
      "title": "FAB Mobile",
-     "score": 4.344512,
-     "ratings": 45308,
+     "score": 4.3457813,
+     "ratings": 45318,
      "reviews": 12830,
      "histogram": [
-      5926,
-      664,
-      903,
-      2183,
-      35625
+      5916,
+      663,
+      902,
+      2180,
+      35651
      ],
      "version": "3.7.98",
      "installs": "1,000,000+",
@@ -186,20 +186,20 @@
   }
  },
  "totals": {
-  "all": 19052,
+  "all": 19055,
   "ios": 2887,
-  "android": 16165,
+  "android": 16168,
   "first": "2018-12-04",
-  "last": "2026-12-22",
+  "last": "2026-12-23",
   "avg": 3.81,
   "avg_ios": 3.0,
   "avg_android": 3.96,
   "hist": [
-   4759,
+   4760,
    540,
    497,
    988,
-   12268
+   12270
   ],
   "hist_ios": [
    1240,
@@ -209,21 +209,21 @@
    1265
   ],
   "hist_android": [
-   3519,
+   3520,
    389,
    368,
    886,
-   11003
+   11005
   ],
   "sentiment": {
-   "negative": 5401,
-   "positive": 13392,
+   "positive": 13394,
+   "negative": 5402,
    "neutral": 259
   },
   "langs": [
    [
     "en",
-    15718
+    15721
    ],
    [
     "ar",
@@ -304,7 +304,7 @@
     10
    ]
   ],
-  "with_text": 19052,
+  "with_text": 19055,
   "untagged": 2938
  },
  "monthly": {
@@ -1655,16 +1655,16 @@
    },
    {
     "month": "2026-12",
-    "count": 132,
-    "avg": 3.26,
-    "neg": 56,
-    "pos": 75,
+    "count": 135,
+    "avg": 3.27,
+    "neg": 57,
+    "pos": 77,
     "hist": [
-     54,
+     55,
      2,
      2,
      4,
-     70
+     72
     ]
    }
   ],
@@ -4375,16 +4375,16 @@
    },
    {
     "month": "2026-12",
-    "count": 83,
-    "avg": 3.2,
-    "neg": 36,
-    "pos": 46,
+    "count": 86,
+    "avg": 3.22,
+    "neg": 37,
+    "pos": 48,
     "hist": [
-     34,
+     35,
      2,
      2,
      3,
-     42
+     44
     ]
    }
   ]
@@ -8345,13 +8345,13 @@
   {
    "key": "login",
    "label": "Login & access",
-   "count": 1227,
-   "negative": 1020,
+   "count": 1228,
+   "negative": 1021,
    "positive": 176,
    "neutral": 31,
    "avg": 1.7,
    "ios": 325,
-   "android": 902,
+   "android": 903,
    "share_of_negative": 0.189,
    "monthly": {
     "ios": [
@@ -9323,8 +9323,8 @@
       3
      ],
      [
-      9,
-      9,
+      10,
+      10,
       0
      ]
     ]
@@ -24911,11 +24911,11 @@
   {
    "platform": "android",
    "version": "3.7.98",
-   "count": 30,
-   "avg": 3,
-   "neg_share": 0.5,
+   "count": 31,
+   "avg": 3.06,
+   "neg_share": 0.484,
    "first": "2026-12-09",
-   "last": "2026-12-22",
+   "last": "2026-12-23",
    "top_themes": [
     "login",
     "features",
@@ -25016,8 +25016,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 3623,
-   "bytes": 1893579
+   "count": 3626,
+   "bytes": 1894419
   },
   {
    "year": "2025",
@@ -25070,6 +25070,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 267556
+  "bytes": 267595
  }
 }

@@ -15397,5 +15397,41 @@
    "body": "Hello. We apologize for the inconvenience and frustration you've experienced. We're unable to identify you. We'd like to kindly ask you to share your contact details via DM through Facebook, Instagram, or X so that we can get this checked.",
    "date": "2026-12-22"
   }
+ },
+ {
+  "id": "play-03901abc-7401-4845-937c-164f8a520a4b",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 2,
+  "title": "",
+  "body": "Emirates ID Update due? Can't use UAE Pass which is extremely frustrating.",
+  "author": "Troy W",
+  "version": "1.78.0",
+  "date": "2026-12-23",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Troy. We’re sorry to hear about the difficulties you’re facing while updating your Emirates ID. Please share your contact details via direct message through Facebook, Instagram or X so we can look into and assist you with the update.",
+   "date": "2026-12-23"
+  }
+ },
+ {
+  "id": "play-819a920a-c857-47c2-b0a9-17da439590df",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "رائع",
+  "author": "MUHAMMAD ANAS ALMIRI",
+  "version": "1.78.0",
+  "date": "2026-12-22",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thanks for the rating.",
+   "date": "2026-12-23"
+  }
  }
 ]

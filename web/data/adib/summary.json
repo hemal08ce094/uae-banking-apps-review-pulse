@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "months": [
   "2016-10",
   "2016-11",
@@ -125,7 +125,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-23",
+ "collected": "2026-12-24",
  "coverage": {
   "phase": 1,
   "text": "deep crawl phase 1 of 2 complete, phase 2 running",
@@ -150,21 +150,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.adib.mobile",
   "store_rating": {
    "ios": {
-    "avg": 4.68848,
-    "count": 262374,
+    "avg": 4.68835,
+    "count": 262459,
     "version": "8.12.0"
    },
    "android": {
-    "avg": 4.5734735,
-    "count": 46719,
-    "reviews": 15526,
+    "avg": 4.5732317,
+    "count": 46727,
+    "reviews": 15527,
     "version": "8.12.0",
     "histogram": [
-     3554,
-     557,
-     880,
-     2273,
-     39451
+     3560,
+     556,
+     878,
+     2269,
+     39459
     ],
     "installs": "1,000,000+"
    }
@@ -174,8 +174,8 @@
     "all": {
      "trackName": "ADIB Mobile Banking",
      "sellerName": "ABU DHABI ISLAMIC BANK",
-     "averageUserRating": 4.68848,
-     "userRatingCount": 262374,
+     "averageUserRating": 4.68835,
+     "userRatingCount": 262459,
      "version": "8.12.0",
      "currentVersionReleaseDate": "2026-12-09T15:30:01Z",
      "releaseDate": "2016-09-29T11:47:00Z",
@@ -191,15 +191,15 @@
    "android": {
     "all": {
      "title": "ADIB Mobile Banking",
-     "score": 4.5734735,
-     "ratings": 46719,
-     "reviews": 15526,
+     "score": 4.5732317,
+     "ratings": 46727,
+     "reviews": 15527,
      "histogram": [
-      3554,
-      557,
-      880,
-      2273,
-      39451
+      3560,
+      556,
+      878,
+      2269,
+      39459
      ],
      "version": "8.12.0",
      "installs": "1,000,000+",
@@ -212,20 +212,20 @@
   }
  },
  "totals": {
-  "all": 19708,
+  "all": 19711,
   "ios": 2333,
-  "android": 17375,
+  "android": 17378,
   "first": "2016-10-19",
-  "last": "2026-12-21",
+  "last": "2026-12-23",
   "avg": 4.14,
   "avg_ios": 3.59,
   "avg_android": 4.21,
   "hist": [
-   3302,
+   3303,
    500,
    580,
    1094,
-   14232
+   14234
   ],
   "hist_ios": [
    663,
@@ -235,25 +235,25 @@
    1356
   ],
   "hist_android": [
-   2639,
+   2640,
    399,
    469,
    992,
-   12876
+   12878
   ],
   "sentiment": {
-   "positive": 15469,
-   "negative": 3895,
+   "positive": 15471,
+   "negative": 3896,
    "neutral": 344
   },
   "langs": [
    [
     "en",
-    9967
+    9968
    ],
    [
     "ar",
-    9618
+    9620
    ],
    [
     "fr",
@@ -330,7 +330,7 @@
     3
    ]
   ],
-  "with_text": 19708,
+  "with_text": 19711,
   "untagged": 2870
  },
  "monthly": {
@@ -2045,16 +2045,16 @@
    },
    {
     "month": "2026-12",
-    "count": 120,
+    "count": 123,
     "avg": 3.76,
-    "neg": 35,
-    "pos": 82,
+    "neg": 36,
+    "pos": 84,
     "hist": [
-     31,
+     32,
      4,
      3,
      7,
-     75
+     77
     ]
    }
   ],
@@ -5493,16 +5493,16 @@
    },
    {
     "month": "2026-12",
-    "count": 75,
+    "count": 78,
     "avg": 3.56,
-    "neg": 25,
-    "pos": 48,
+    "neg": 26,
+    "pos": 50,
     "hist": [
-     23,
+     24,
      2,
      2,
      6,
-     42
+     44
     ]
    }
   ]
@@ -8014,7 +8014,7 @@
    "avg": 2.12,
    "ios": 319,
    "android": 974,
-   "share_of_negative": 0.239,
+   "share_of_negative": 0.238,
    "monthly": {
     "ios": [
      [
@@ -9255,13 +9255,13 @@
   {
    "key": "transfers",
    "label": "Transfers & payments",
-   "count": 915,
-   "negative": 345,
+   "count": 916,
+   "negative": 346,
    "positive": 528,
    "neutral": 42,
-   "avg": 3.38,
+   "avg": 3.37,
    "ios": 309,
-   "android": 606,
+   "android": 607,
    "share_of_negative": 0.089,
    "monthly": {
     "ios": [
@@ -10493,8 +10493,8 @@
       0
      ],
      [
-      5,
-      3,
+      6,
+      4,
       2
      ]
     ]
@@ -15502,7 +15502,7 @@
    "avg": 2.2,
    "ios": 131,
    "android": 299,
-   "share_of_negative": 0.077,
+   "share_of_negative": 0.076,
    "monthly": {
     "ios": [
      [
@@ -32240,11 +32240,11 @@
   {
    "platform": "android",
    "version": "8.12.0",
-   "count": 35,
-   "avg": 3.69,
-   "neg_share": 0.314,
+   "count": 38,
+   "avg": 3.68,
+   "neg_share": 0.316,
    "first": "2026-12-09",
-   "last": "2026-12-21",
+   "last": "2026-12-23",
    "top_themes": [
     "login",
     "stability",
@@ -32281,14 +32281,14 @@
   }
  ],
  "replies": {
-  "count": 12562,
-  "android": 11071,
+  "count": 12565,
+  "android": 11074,
   "ios": 1491,
   "rate_android": 0.637,
   "rate_ios": 0.639,
-  "median_lag_days": 0,
+  "median_lag_days": 0.0,
   "by_year": {
-   "2026": 2132,
+   "2026": 2135,
    "2025": 2322,
    "2024": 1976,
    "2023": 2128,
@@ -32300,8 +32300,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 2299,
-   "bytes": 1496244
+   "count": 2302,
+   "bytes": 1498152
   },
   {
    "year": "2025",
@@ -32366,6 +32366,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 278644
+  "bytes": 278687
  }
 }

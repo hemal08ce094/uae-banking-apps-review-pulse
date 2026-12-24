@@ -52796,14 +52796,14 @@
  {
   "id": "play-8e9550b4-cbcb-4b61-a2a1-58760cf09932",
   "platform": "android",
-  "storefront": "ae",
+  "storefront": "eg",
   "lang": "en",
-  "rating": 3,
+  "rating": 1,
   "title": "",
-  "body": "This new app suffers from several bugs. I cannot add new beneficiaries, AI chat bot doesn't work. please correct these issues at the earliest.",
+  "body": "Constant bugs, unable to access it despite reinstalling the application. i would not recommend it.",
   "author": "benjamin bart",
-  "version": "1.45",
-  "date": "2026-07-02",
+  "version": "1.65",
+  "date": "2026-12-22",
   "votes_helpful": 0,
   "votes_total": null,
   "reply": {
@@ -152187,7 +152187,10 @@
   "date": "2026-12-22",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-23"
+  },
   "generation": "new"
  },
  {
@@ -152203,7 +152206,10 @@
   "date": "2026-12-22",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-23"
+  },
   "generation": "new"
  },
  {
@@ -152219,7 +152225,10 @@
   "date": "2026-12-22",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null,
+  "reply": {
+   "body": "We're sorry to hear this. We'd like to better understand what went wrong so we can make it right. Please email us at appreview@adcb.com from your registered email address. H.A",
+   "date": "2026-12-24"
+  },
   "generation": "new"
  },
  {
@@ -152271,7 +152280,7 @@
   "author": "Rohit Tiwari",
   "version": "1.65",
   "date": "2026-12-21",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "We apologize for the inconvenience caused. We are currently experiencing a technical issue with our service request system, and our team is working to resolve it as soon as possible. We appreciate your patience and understanding. M.A",
@@ -152353,6 +152362,266 @@
    "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
    "date": "2026-12-22"
   },
+  "generation": "new"
+ },
+ {
+  "id": "play-c031fe34-b525-4bf5-976f-a4000619cfee",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "unable to login, it keeps saying SOMETHING WENT WRONG, dont knw what went wrong, can you help in mak8ng it workable",
+  "author": "Zairii",
+  "version": "1.65",
+  "date": "2026-12-23",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi, the app appears to be working fine. Kindly restart the app and try again. We apologize for the inconvenience caused. M.A",
+   "date": "2026-12-24"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-49b42af2-c8dc-4786-a4d5-3039cc3f329e",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "adcb is a one of the best banking services.fast and easy to access",
+  "author": "Muhammed Khan",
+  "version": "1.65",
+  "date": "2026-12-23",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-23"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-7d38b2ba-3d16-478c-a414-c614ad754759",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "best",
+  "author": "abdul kabir ahammad",
+  "version": "1.65",
+  "date": "2026-12-23",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-23"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-1e9f3bfd-f9cc-4cfe-843b-ac980213e331",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 2,
+  "title": "",
+  "body": "Facinf issue after opening application",
+  "author": "Nab Sh",
+  "version": "1.65",
+  "date": "2026-12-23",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello, please try clearing the app data by following the steps below: Settings → Apps → ADCB App → Storage → Clear Data Once completed, please open the app and try logging in again. M.A",
+   "date": "2026-12-23"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-3ece53f9-5380-42a4-b2ec-4ba7756f60ce",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Easy to control",
+  "author": "Fekry El Saidy",
+  "version": "1.65",
+  "date": "2026-12-23",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-23"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-3c6a4c20-4fbd-4527-a7ea-b62c2ffa8659",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Smooth transaction",
+  "author": "Johnpedsie Oliverio",
+  "version": "1.65",
+  "date": "2026-12-23",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-23"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-687e4502-887f-41e0-b308-8c5659429cd0",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Good",
+  "author": "Joy Carreon",
+  "version": "1.65",
+  "date": "2026-12-22",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-23"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-0e4370fd-8db3-4988-8f78-cde9d1d41240",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "verry good",
+  "author": "Rv Ummer Rv",
+  "version": "",
+  "date": "2026-12-22",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-23"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-9a452ca6-1a1b-4ee1-821a-a094e6e95c8e",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "App is not working and I need to do a payment right now and I keep trying for how many hours already 😡😡😡",
+  "author": "Mohamed Amr",
+  "version": "1.65",
+  "date": "2026-12-22",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi, the app appears to be working fine. Kindly restart the app and try again. Please note that Service Requests are temporarily unavailable. We apologize for the inconvenience caused. M.A",
+   "date": "2026-12-23"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-88c3188a-538d-4d5e-bf6c-8813484ed0fa",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "I was very disappointed on learning that this app does not support any native accessibility features. The bank should have their programmers fix whatever issues are there to ensure that people with disabilities can access their app like all other major international banks around the world have done for ALL their customers, disabled or not... asking customers to remove any disability features is discriminating against people with disabilities!",
+  "author": "g calcon2015",
+  "version": "",
+  "date": "2026-12-22",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi, we sincerely apologize for the inconvenience caused. We understand your concerns regarding accessibility features, and we will share your feedback with the concerned team for review and improvement. Thank you for bringing this to our attention. M.A",
+   "date": "2026-12-23"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-33e24092-5831-4399-83ca-b70d5324b1fc",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 2,
+  "title": "",
+  "body": "outside of UAE and trying to reach customer care 3 days in a row - impossible. Spent all my roaming waiting in a queue🤦‍♀️ for hours.",
+  "author": "Merim Avasova",
+  "version": "1.65",
+  "date": "2026-12-22",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi, kindly send an email at contactus@adcb.com from your registered email with the details of the matter and I’ll have a team member get in touch. M.A",
+   "date": "2026-12-23"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-504df2b5-d0ec-4ec6-822d-fe73646200be",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "nice",
+  "author": "Siam ST kalamuria spb",
+  "version": "1.65",
+  "date": "2026-12-22",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-23"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-46fec8fa-b3cc-4440-b501-094455a6dbbb",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "عن جد هذا التطبيق رائع جدا",
+  "author": "Zyad Abo Gabl",
+  "version": "1.65",
+  "date": "2026-12-22",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
+ },
+ {
+  "id": "play-338222c9-9833-490e-a85f-b448ec57ec50",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "ممتاز",
+  "author": "Eyad AldAjah",
+  "version": "",
+  "date": "2026-12-22",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
   "generation": "new"
  }
 ]

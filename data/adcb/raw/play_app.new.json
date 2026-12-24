@@ -1,19 +1,19 @@
 {
  "title": "ADCB.",
- "score": 4.658904,
- "ratings": 95536,
- "reviews": 6061,
+ "score": 4.6591744,
+ "ratings": 95711,
+ "reviews": 6065,
  "histogram": [
-  4541,
-  944,
-  2023,
-  7526,
-  80494
+  4545,
+  946,
+  2029,
+  7534,
+  80652
  ],
- "version": "1.65",
+ "version": "1.66",
  "installs": "1,000,000+",
  "released": "Apr 20, 2026",
- "updated": 1797063697,
+ "updated": 1797961242,
  "developer": "Abu Dhabi Commercial Bank",
  "genre": "Finance"
 }
