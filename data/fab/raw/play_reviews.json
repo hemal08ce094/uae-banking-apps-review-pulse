@@ -277087,5 +277087,20 @@
   "votes_helpful": 0,
   "votes_total": null,
   "reply": null
+ },
+ {
+  "id": "play-ebfd9f3a-ebba-4b7c-8847-5ba63068fc63",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "its not opening in Africa guinea",
+  "author": "cipriano leitao",
+  "version": "3.7.98",
+  "date": "2026-12-23",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
  }
 ]

@@ -152623,5 +152623,154 @@
   "votes_total": null,
   "reply": null,
   "generation": "new"
+ },
+ {
+  "id": "play-e7a4474f-3d72-4d4d-ae91-e27ebd89f963",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good",
+  "author": "Sanchai Nath Ayyappan",
+  "version": "1.65",
+  "date": "2026-12-24",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-24"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-49d7d1e7-bb79-469e-a8c9-5257294d72b0",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Super 👍🌟🌟🌟🌟🌟",
+  "author": "Muhammad Al",
+  "version": "1.65",
+  "date": "2026-12-23",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-24"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-d0f76444-4cee-4ae9-a5eb-0c1e905c6269",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good",
+  "author": "Ahmed Elmasry",
+  "version": "1.65",
+  "date": "2026-12-23",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-24"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-2626430d-357d-4ce0-9e55-0b73f9a865d4",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "Frequent issues, app is down all the time, cant transfer money 50% of the times due to unrelated errors (e.g., saying Im in a phone call, when Im not)",
+  "author": "Ioannis",
+  "version": "",
+  "date": "2026-12-23",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi, the app appears to be working fine. Kindly restart the app and try again. We apologize for the inconvenience caused. M.A",
+   "date": "2026-12-24"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-d9866c89-243b-43f5-8b62-4adb4d1cb8c5",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 3,
+  "title": "",
+  "body": "glitch in the biometric process. it forces you to set up",
+  "author": "Fazil Sahnoun",
+  "version": "1.65",
+  "date": "2026-12-23",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi, we're very sorry to hear that. Please check if your device’s date and time settings are set to manual; if yes, change them to automatic, restart the device, and try logging in again. M.A",
+   "date": "2026-12-24"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-26b96723-2e38-4133-84b7-88eb7a2756db",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good service",
+  "author": "Parminder Sekhon",
+  "version": "1.65",
+  "date": "2026-12-23",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi there! Thanks a lot for your feedback! We’re delighted to see that you enjoy our app :) M.A",
+   "date": "2026-12-23"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-93aba60d-2684-433c-b2fe-daa985d6d4e6",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "worst app with continuous no use update. not working properly for account operations like transfer, payments and statement.",
+  "author": "Murshida AK",
+  "version": "",
+  "date": "2026-12-23",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi, the app appears to be working fine. Kindly restart the app and try again. We apologize for the inconvenience caused. M.A",
+   "date": "2026-12-24"
+  },
+  "generation": "new"
+ },
+ {
+  "id": "play-6964f415-b3b5-40f2-b536-4ed8531432d2",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "👍 good",
+  "author": "Mohamed Hamdinho",
+  "version": "1.62",
+  "date": "2026-12-24",
+  "votes_helpful": 1,
+  "votes_total": null,
+  "reply": null,
+  "generation": "new"
  }
 ]
