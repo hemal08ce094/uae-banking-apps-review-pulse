@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "months": [
   "2023-07",
   "2023-08",
@@ -44,7 +44,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-25",
+ "collected": "2026-12-26",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -74,16 +74,16 @@
     "version": "1.79.0"
    },
    "android": {
-    "avg": 4.592506,
-    "count": 6463,
-    "reviews": 575,
+    "avg": 4.5896225,
+    "count": 6467,
+    "reviews": 576,
     "version": "1.79.0",
     "histogram": [
-     453,
-     13,
-     120,
-     529,
-     5341
+     456,
+     15,
+     121,
+     532,
+     5337
     ],
     "installs": "500,000+"
    }
@@ -111,15 +111,15 @@
    "android": {
     "all": {
      "title": "Wio Personal",
-     "score": 4.592506,
-     "ratings": 6463,
-     "reviews": 575,
+     "score": 4.5896225,
+     "ratings": 6467,
+     "reviews": 576,
      "histogram": [
-      453,
-      13,
-      120,
-      529,
-      5341
+      456,
+      15,
+      121,
+      532,
+      5337
      ],
      "version": "1.79.0",
      "installs": "500,000+",
@@ -132,23 +132,23 @@
   }
  },
  "totals": {
-  "all": 1379,
-  "ios": 517,
-  "android": 862,
+  "all": 1381,
+  "ios": 518,
+  "android": 863,
   "first": "2023-07-25",
-  "last": "2026-12-23",
+  "last": "2026-12-25",
   "avg": 3.43,
   "avg_ios": 3.22,
   "avg_android": 3.56,
   "hist": [
-   441,
+   442,
    66,
    59,
    83,
-   730
+   731
   ],
   "hist_ios": [
-   188,
+   189,
    29,
    28,
    25,
@@ -159,17 +159,17 @@
    37,
    31,
    58,
-   483
+   484
   ],
   "sentiment": {
-   "negative": 510,
-   "neutral": 32,
-   "positive": 837
+   "positive": 838,
+   "negative": 511,
+   "neutral": 32
   },
   "langs": [
    [
     "en",
-    1262
+    1264
    ],
    [
     "ar",
@@ -215,7 +215,7 @@
    ],
    [
     "gb",
-    24
+    25
    ],
    [
     "ru",
@@ -250,8 +250,8 @@
     5
    ]
   ],
-  "with_text": 1379,
-  "untagged": 240
+  "with_text": 1381,
+  "untagged": 241
  },
  "monthly": {
   "all": [
@@ -831,16 +831,16 @@
    },
    {
     "month": "2026-12",
-    "count": 35,
-    "avg": 3.46,
-    "neg": 13,
-    "pos": 21,
+    "count": 37,
+    "avg": 3.43,
+    "neg": 14,
+    "pos": 22,
     "hist": [
-     11,
+     12,
      2,
      1,
      2,
-     19
+     20
     ]
    }
   ],
@@ -1421,12 +1421,12 @@
    },
    {
     "month": "2026-12",
-    "count": 17,
-    "avg": 3.82,
-    "neg": 5,
+    "count": 18,
+    "avg": 3.67,
+    "neg": 6,
     "pos": 12,
     "hist": [
-     4,
+     5,
      1,
      0,
      1,
@@ -2011,16 +2011,16 @@
    },
    {
     "month": "2026-12",
-    "count": 18,
-    "avg": 3.11,
+    "count": 19,
+    "avg": 3.21,
     "neg": 8,
-    "pos": 9,
+    "pos": 10,
     "hist": [
      7,
      1,
      1,
      1,
-     8
+     9
     ]
    }
   ]
@@ -2029,14 +2029,14 @@
   {
    "key": "usability",
    "label": "Design & usability",
-   "count": 293,
-   "negative": 33,
+   "count": 294,
+   "negative": 34,
    "positive": 258,
    "neutral": 2,
-   "avg": 4.47,
-   "ios": 139,
+   "avg": 4.46,
+   "ios": 140,
    "android": 154,
-   "share_of_negative": 0.065,
+   "share_of_negative": 0.067,
    "monthly": {
     "ios": [
      [
@@ -2245,8 +2245,8 @@
       2
      ],
      [
-      6,
-      1,
+      7,
+      2,
       5
      ]
     ],
@@ -2474,7 +2474,7 @@
    "avg": 1.81,
    "ios": 103,
    "android": 101,
-   "share_of_negative": 0.318,
+   "share_of_negative": 0.317,
    "monthly": {
     "ios": [
      [
@@ -2905,14 +2905,14 @@
   {
    "key": "features",
    "label": "Missing features",
-   "count": 175,
-   "negative": 76,
+   "count": 176,
+   "negative": 77,
    "positive": 90,
    "neutral": 9,
-   "avg": 3.03,
-   "ios": 95,
+   "avg": 3.02,
+   "ios": 96,
    "android": 80,
-   "share_of_negative": 0.149,
+   "share_of_negative": 0.151,
    "monthly": {
     "ios": [
      [
@@ -3121,8 +3121,8 @@
       2
      ],
      [
+      2,
       1,
-      0,
       1
      ]
     ],
@@ -3350,7 +3350,7 @@
    "avg": 1.96,
    "ios": 91,
    "android": 81,
-   "share_of_negative": 0.251,
+   "share_of_negative": 0.25,
    "monthly": {
     "ios": [
      [
@@ -4226,7 +4226,7 @@
    "avg": 2.51,
    "ios": 79,
    "android": 62,
-   "share_of_negative": 0.163,
+   "share_of_negative": 0.162,
    "monthly": {
     "ios": [
      [
@@ -4657,14 +4657,14 @@
   {
    "key": "login",
    "label": "Login & access",
-   "count": 134,
-   "negative": 105,
+   "count": 135,
+   "negative": 106,
    "positive": 23,
    "neutral": 6,
-   "avg": 1.82,
-   "ios": 51,
+   "avg": 1.81,
+   "ios": 52,
    "android": 83,
-   "share_of_negative": 0.206,
+   "share_of_negative": 0.207,
    "monthly": {
     "ios": [
      [
@@ -4873,8 +4873,8 @@
       0
      ],
      [
-      1,
-      1,
+      2,
+      2,
       0
      ]
     ],
@@ -5102,7 +5102,7 @@
    "avg": 2.6,
    "ios": 60,
    "android": 44,
-   "share_of_negative": 0.116,
+   "share_of_negative": 0.115,
    "monthly": {
     "ios": [
      [
@@ -7292,7 +7292,7 @@
    "avg": 2.08,
    "ios": 20,
    "android": 32,
-   "share_of_negative": 0.073,
+   "share_of_negative": 0.072,
    "monthly": {
     "ios": [
      [
@@ -7730,7 +7730,7 @@
    "avg": 3.48,
    "ios": 26,
    "android": 14,
-   "share_of_negative": 0.024,
+   "share_of_negative": 0.023,
    "monthly": {
     "ios": [
      [
@@ -9920,7 +9920,7 @@
    "avg": 1.67,
    "ios": 8,
    "android": 7,
-   "share_of_negative": 0.024,
+   "share_of_negative": 0.023,
    "monthly": {
     "ios": [
      [
@@ -10900,14 +10900,14 @@
   }
  ],
  "replies": {
-  "count": 1297,
-  "android": 841,
+  "count": 1298,
+  "android": 842,
   "ios": 456,
   "rate_android": 0.976,
-  "rate_ios": 0.882,
-  "median_lag_days": 2,
+  "rate_ios": 0.88,
+  "median_lag_days": 2.0,
   "by_year": {
-   "2026": 429,
+   "2026": 430,
    "2025": 357,
    "2024": 373,
    "2023": 138
@@ -10917,8 +10917,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 471,
-   "bytes": 273513
+   "count": 473,
+   "bytes": 274362
   },
   {
    "year": "2025",
@@ -10941,6 +10941,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 20791
+  "bytes": 20820
  }
 }

@@ -656,5 +656,19 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14940300441",
+  "platform": "ios",
+  "storefront": "gb",
+  "rating": 1,
+  "title": "Desperately needs an overhaul.",
+  "body": "Look at how smoothly bank apps like Revolut run. Take inspiration from them. This app is just not pleasant to use at all. Why do I need to submit an OTP every single time I login, for example?! It’s absolutely ridiculous. Horrible app.",
+  "author": "Chicken_ninja",
+  "version": "1.79.0",
+  "date": "2026-12-21",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

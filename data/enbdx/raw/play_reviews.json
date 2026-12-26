@@ -6379,7 +6379,7 @@
   "author": "Gareth B",
   "version": "26.11.11",
   "date": "2026-12-17",
-  "votes_helpful": 3,
+  "votes_helpful": 5,
   "votes_total": null,
   "reply": {
    "body": "Hello Gareth, thank you for sharing your experience with us. We're glad to know that the issue has been resolved, but we completely understand your frustration regarding the app's performance. Your feedback is valuable for our ongoing improvements.",
@@ -432985,7 +432985,7 @@
   "author": "Jesmar John Homena",
   "version": "26.12.0",
   "date": "2026-12-22",
-  "votes_helpful": 0,
+  "votes_helpful": 1,
   "votes_total": null,
   "reply": {
    "body": "Hi Jesmar, thank you for sharing your experience with our Mobile Banking App. Your feedback is valuable to us, and we want to understand the challenges you're facing. Please reach out to us at mobilebankingdev@emiratesnbd.com from your registered email ID and kindly include your reference number EBG-03133 in the subject line for better assistance.",
@@ -433188,6 +433188,114 @@
   "reply": {
    "body": "Hi Usman, thank you so much for your fantastic review of our Mobile Banking App. We're thrilled to hear that you find our features and convenience satisfying. Your support inspires us to continually improve our services for every user.",
    "date": "2026-12-24"
+  }
+ },
+ {
+  "id": "play-c3fe2a0c-afee-45cd-8394-9a22e297c60b",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 2,
+  "title": "",
+  "body": "I can't update new version",
+  "author": "muhammad abbas",
+  "version": "",
+  "date": "2026-12-25",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Muhammad Abbas, thank you for contacting us about the update issue. We strive to ensure a smooth experience with our Mobile Banking App. For additional help, please reach out to us at mobilebankingdev@emiratesnbd.com and include reference number EBG-03139 in the subject line.",
+   "date": "2026-12-25"
+  }
+ },
+ {
+  "id": "play-6d0f3a93-8769-46a8-b059-0b95b1f9caa6",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Mashallah fast and reliable since when I began using the app.its stays updated in every detail when you use the app you know how it feels. so many skins for card. ui differ. etc..",
+  "author": "Salman",
+  "version": "26.12.0",
+  "date": "2026-12-25",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Salman, we truly appreciate your fantastic review of our Mobile Banking App. It's great to hear that you enjoy the updates and features. Your satisfaction means a lot to us, and we are excited to keep fulfilling your banking needs.",
+   "date": "2026-12-25"
+  }
+ },
+ {
+  "id": "play-dde189bc-7032-433e-9601-859479ea9e4f",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "very good",
+  "author": "Shamsul Hoque",
+  "version": "26.12.0",
+  "date": "2026-12-25",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Shamsul, we appreciate your positive feedback about our Mobile Banking App. It’s wonderful to know that you find it very good. Your satisfaction means a lot to us, and we are excited to keep fulfilling your banking needs.",
+   "date": "2026-12-25"
+  }
+ },
+ {
+  "id": "play-f4e408f3-a51e-423a-b641-6348431a33e5",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "excellence",
+  "author": "Wajid Ali",
+  "version": "26.12.0",
+  "date": "2026-12-24",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Wajid Ali, thank you so much for your kind words about our Mobile Banking App. We're thrilled to hear that you find our services to be excellent. Your encouragement inspires us to keep providing outstanding experiences for all our valued customers.",
+   "date": "2026-12-25"
+  }
+ },
+ {
+  "id": "play-f3788390-f39b-4d60-8456-e8dbde068d54",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "The number one bank in the UAE!",
+  "author": "MEHEDI HASAN",
+  "version": "",
+  "date": "2026-12-24",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Mehedi, we appreciate your kind feedback regarding our Mobile Banking App. We're delighted to know that you consider us the leading bank in the UAE. Your support motivates us to keep providing outstanding banking experiences.",
+   "date": "2026-12-25"
+  }
+ },
+ {
+  "id": "play-f15b54a4-e3e0-4aa5-8382-38059ce8e778",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good",
+  "author": "Suleman Ahmed",
+  "version": "26.12.0",
+  "date": "2026-12-24",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hello Suleman, thank you for your kind words about our Mobile Banking App. We're delighted to hear that you're happy with our services. Your encouragement motivates us to keep providing outstanding banking experiences for all our customers.",
+   "date": "2026-12-25"
   }
  }
 ]
