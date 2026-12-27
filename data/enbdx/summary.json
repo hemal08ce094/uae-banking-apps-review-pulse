@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "months": [
   "2021-12",
   "2022-01",
@@ -63,7 +63,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-26",
+ "collected": "2026-12-27",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -88,21 +88,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.emiratesnbd.android",
   "store_rating": {
    "ios": {
-    "avg": 4.7341,
-    "count": 346170,
+    "avg": 4.73417,
+    "count": 346580,
     "version": "26.12.0"
    },
    "android": {
-    "avg": 4.754698,
-    "count": 245502,
-    "reviews": 18316,
+    "avg": 4.7553706,
+    "count": 245623,
+    "reviews": 18323,
     "version": "26.12.0",
     "histogram": [
-     7687,
-     1404,
+     7662,
+     1390,
      4281,
-     16688,
-     215436
+     16691,
+     215592
     ],
     "installs": "1,000,000+"
    }
@@ -112,8 +112,8 @@
     "all": {
      "trackName": "ENBD X",
      "sellerName": "EMIRATES NBD Bank (P.J.S.C)",
-     "averageUserRating": 4.7341,
-     "userRatingCount": 346170,
+     "averageUserRating": 4.73417,
+     "userRatingCount": 346580,
      "version": "26.12.0",
      "currentVersionReleaseDate": "2026-12-18T16:39:42Z",
      "releaseDate": "2021-12-19T08:00:00Z",
@@ -129,15 +129,15 @@
    "android": {
     "all": {
      "title": "ENBD X",
-     "score": 4.754698,
-     "ratings": 245502,
-     "reviews": 18316,
+     "score": 4.7553706,
+     "ratings": 245623,
+     "reviews": 18323,
      "histogram": [
-      7687,
-      1404,
+      7662,
+      1390,
       4281,
-      16688,
-      215436
+      16691,
+      215592
      ],
      "version": "26.12.0",
      "installs": "1,000,000+",
@@ -150,20 +150,20 @@
   }
  },
  "totals": {
-  "all": 39297,
+  "all": 39311,
   "ios": 15212,
-  "android": 24085,
+  "android": 24099,
   "first": "2021-12-19",
-  "last": "2026-12-25",
+  "last": "2026-12-26",
   "avg": 3.52,
   "avg_ios": 3.5,
   "avg_android": 3.53,
   "hist": [
-   12468,
+   12470,
    1413,
    1154,
    1889,
-   22373
+   22385
   ],
   "hist_ios": [
    4967,
@@ -173,29 +173,29 @@
    8747
   ],
   "hist_android": [
-   7501,
+   7503,
    861,
    756,
    1341,
-   13626
+   13638
   ],
   "sentiment": {
-   "negative": 14130,
-   "positive": 24591,
+   "negative": 14132,
+   "positive": 24603,
    "neutral": 576
   },
   "langs": [
    [
     "en",
-    37008
+    37020
    ],
    [
     "ar",
-    1835
+    1836
    ],
    [
     "ru",
-    154
+    155
    ],
    [
     "fr",
@@ -268,8 +268,8 @@
     85
    ]
   ],
-  "with_text": 39297,
-  "untagged": 5692
+  "with_text": 39311,
+  "untagged": 5695
  },
  "monthly": {
   "all": [
@@ -1115,16 +1115,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1197,
+    "count": 1211,
     "avg": 4.48,
-    "neg": 144,
-    "pos": 1048,
+    "neg": 146,
+    "pos": 1060,
     "hist": [
-     130,
+     132,
      14,
      6,
      47,
-     1000
+     1012
     ]
    }
   ],
@@ -2827,16 +2827,16 @@
    },
    {
     "month": "2026-12",
-    "count": 266,
-    "avg": 3.97,
-    "neg": 66,
-    "pos": 199,
+    "count": 280,
+    "avg": 3.99,
+    "neg": 68,
+    "pos": 211,
     "hist": [
-     60,
+     62,
      6,
      1,
      14,
-     185
+     197
     ]
    }
   ]
@@ -2845,13 +2845,13 @@
   {
    "key": "usability",
    "label": "Design & usability",
-   "count": 6746,
+   "count": 6747,
    "negative": 2433,
-   "positive": 4201,
+   "positive": 4202,
    "neutral": 112,
    "avg": 3.52,
    "ios": 3647,
-   "android": 3099,
+   "android": 3100,
    "share_of_negative": 0.172,
    "monthly": {
     "ios": [
@@ -3463,9 +3463,9 @@
       33
      ],
      [
-      22,
+      23,
       2,
-      20
+      21
      ]
     ]
    }
@@ -4729,13 +4729,13 @@
   {
    "key": "update",
    "label": "App updates",
-   "count": 3986,
-   "negative": 3044,
+   "count": 3987,
+   "negative": 3045,
    "positive": 873,
    "neutral": 69,
    "avg": 1.95,
    "ios": 1637,
-   "android": 2349,
+   "android": 2350,
    "share_of_negative": 0.215,
    "monthly": {
     "ios": [
@@ -5347,8 +5347,8 @@
       10
      ],
      [
-      19,
-      15,
+      20,
+      16,
       4
      ]
     ]
@@ -6613,13 +6613,13 @@
   {
    "key": "login",
    "label": "Login & access",
-   "count": 3101,
-   "negative": 2455,
+   "count": 3102,
+   "negative": 2456,
    "positive": 577,
    "neutral": 69,
    "avg": 1.84,
    "ios": 1080,
-   "android": 2021,
+   "android": 2022,
    "share_of_negative": 0.174,
    "monthly": {
     "ios": [
@@ -7231,8 +7231,8 @@
       5
      ],
      [
-      14,
-      14,
+      15,
+      15,
       0
      ]
     ]
@@ -9753,13 +9753,13 @@
   {
    "key": "products",
    "label": "Bank products",
-   "count": 1161,
+   "count": 1162,
    "negative": 742,
-   "positive": 396,
+   "positive": 397,
    "neutral": 23,
-   "avg": 2.42,
+   "avg": 2.43,
    "ios": 714,
-   "android": 447,
+   "android": 448,
    "share_of_negative": 0.053,
    "monthly": {
     "ios": [
@@ -10371,9 +10371,9 @@
       1
      ],
      [
-      6,
+      7,
       5,
-      1
+      2
      ]
     ]
    }
@@ -17376,11 +17376,11 @@
   {
    "platform": "android",
    "version": "26.11.10",
-   "count": 179,
-   "avg": 3.99,
-   "neg_share": 0.24,
+   "count": 180,
+   "avg": 4,
+   "neg_share": 0.239,
    "first": "2026-11-26",
-   "last": "2026-12-24",
+   "last": "2026-12-25",
    "top_themes": [
     "update",
     "login",
@@ -17390,11 +17390,11 @@
   {
    "platform": "android",
    "version": "26.11.11",
-   "count": 66,
-   "avg": 4.02,
-   "neg_share": 0.227,
+   "count": 68,
+   "avg": 4.04,
+   "neg_share": 0.221,
    "first": "2026-12-09",
-   "last": "2026-12-22",
+   "last": "2026-12-25",
    "top_themes": [
     "login",
     "features",
@@ -17404,11 +17404,11 @@
   {
    "platform": "android",
    "version": "26.12.0",
-   "count": 26,
-   "avg": 3.92,
-   "neg_share": 0.269,
+   "count": 36,
+   "avg": 4,
+   "neg_share": 0.25,
    "first": "2026-12-18",
-   "last": "2026-12-25",
+   "last": "2026-12-26",
    "top_themes": [
     "login",
     "update",
@@ -18845,14 +18845,14 @@
   }
  ],
  "replies": {
-  "count": 37629,
-  "android": 24008,
+  "count": 37631,
+  "android": 24010,
   "ios": 13621,
-  "rate_android": 0.997,
+  "rate_android": 0.996,
   "rate_ios": 0.895,
-  "median_lag_days": 1.0,
+  "median_lag_days": 1,
   "by_year": {
-   "2026": 8714,
+   "2026": 8716,
    "2025": 7343,
    "2024": 8040,
    "2023": 11597,
@@ -18864,8 +18864,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 10068,
-   "bytes": 5940203
+   "count": 10082,
+   "bytes": 5945851
   },
   {
    "year": "2025",
@@ -18900,6 +18900,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 567447
+  "bytes": 567632
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "months": [
   "2023-07",
   "2023-08",
@@ -44,7 +44,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-26",
+ "collected": "2026-12-27",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -69,21 +69,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=io.wio.retail",
   "store_rating": {
    "ios": {
-    "avg": 4.79585,
-    "count": 7333,
+    "avg": 4.79616,
+    "count": 7344,
     "version": "1.79.0"
    },
    "android": {
-    "avg": 4.5896225,
-    "count": 6467,
-    "reviews": 576,
+    "avg": 4.5788236,
+    "count": 6476,
+    "reviews": 577,
     "version": "1.79.0",
     "histogram": [
-     456,
+     471,
      15,
      121,
-     532,
-     5337
+     548,
+     5317
     ],
     "installs": "500,000+"
    }
@@ -93,8 +93,8 @@
     "all": {
      "trackName": "Wio Personal",
      "sellerName": "WIO BANK P.J.S.C",
-     "averageUserRating": 4.79585,
-     "userRatingCount": 7333,
+     "averageUserRating": 4.79616,
+     "userRatingCount": 7344,
      "version": "1.79.0",
      "currentVersionReleaseDate": "2026-12-18T04:29:01Z",
      "releaseDate": "2023-07-25T07:00:00Z",
@@ -111,15 +111,15 @@
    "android": {
     "all": {
      "title": "Wio Personal",
-     "score": 4.5896225,
-     "ratings": 6467,
-     "reviews": 576,
+     "score": 4.5788236,
+     "ratings": 6476,
+     "reviews": 577,
      "histogram": [
-      456,
+      471,
       15,
       121,
-      532,
-      5337
+      548,
+      5317
      ],
      "version": "1.79.0",
      "installs": "500,000+",
@@ -132,16 +132,16 @@
   }
  },
  "totals": {
-  "all": 1381,
+  "all": 1382,
   "ios": 518,
-  "android": 863,
+  "android": 864,
   "first": "2023-07-25",
   "last": "2026-12-25",
   "avg": 3.43,
   "avg_ios": 3.22,
   "avg_android": 3.56,
   "hist": [
-   442,
+   443,
    66,
    59,
    83,
@@ -155,7 +155,7 @@
    247
   ],
   "hist_android": [
-   253,
+   254,
    37,
    31,
    58,
@@ -163,13 +163,13 @@
   ],
   "sentiment": {
    "positive": 838,
-   "negative": 511,
+   "negative": 512,
    "neutral": 32
   },
   "langs": [
    [
     "en",
-    1264
+    1265
    ],
    [
     "ar",
@@ -250,7 +250,7 @@
     5
    ]
   ],
-  "with_text": 1381,
+  "with_text": 1382,
   "untagged": 241
  },
  "monthly": {
@@ -831,12 +831,12 @@
    },
    {
     "month": "2026-12",
-    "count": 37,
-    "avg": 3.43,
-    "neg": 14,
+    "count": 38,
+    "avg": 3.37,
+    "neg": 15,
     "pos": 22,
     "hist": [
-     12,
+     13,
      2,
      1,
      2,
@@ -2011,12 +2011,12 @@
    },
    {
     "month": "2026-12",
-    "count": 19,
-    "avg": 3.21,
-    "neg": 8,
+    "count": 20,
+    "avg": 3.1,
+    "neg": 9,
     "pos": 10,
     "hist": [
-     7,
+     8,
      1,
      1,
      1,
@@ -2036,7 +2036,7 @@
    "avg": 4.46,
    "ios": 140,
    "android": 154,
-   "share_of_negative": 0.067,
+   "share_of_negative": 0.066,
    "monthly": {
     "ios": [
      [
@@ -2467,14 +2467,14 @@
   {
    "key": "support",
    "label": "Call centre & chat",
-   "count": 204,
-   "negative": 162,
+   "count": 205,
+   "negative": 163,
    "positive": 40,
    "neutral": 2,
-   "avg": 1.81,
+   "avg": 1.8,
    "ios": 103,
-   "android": 101,
-   "share_of_negative": 0.317,
+   "android": 102,
+   "share_of_negative": 0.318,
    "monthly": {
     "ios": [
      [
@@ -2895,8 +2895,8 @@
       1
      ],
      [
-      2,
-      2,
+      3,
+      3,
       0
      ]
     ]
@@ -2912,7 +2912,7 @@
    "avg": 3.02,
    "ios": 96,
    "android": 80,
-   "share_of_negative": 0.151,
+   "share_of_negative": 0.15,
    "monthly": {
     "ios": [
      [
@@ -10903,7 +10903,7 @@
   "count": 1298,
   "android": 842,
   "ios": 456,
-  "rate_android": 0.976,
+  "rate_android": 0.975,
   "rate_ios": 0.88,
   "median_lag_days": 2.0,
   "by_year": {
@@ -10917,8 +10917,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 473,
-   "bytes": 274362
+   "count": 474,
+   "bytes": 274974
   },
   {
    "year": "2025",
@@ -10941,6 +10941,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 20820
+  "bytes": 20834
  }
 }

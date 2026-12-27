@@ -1,14 +1,14 @@
 {
  "trackName": "ADCB.",
  "sellerName": "Abu Dhabi Commercial Bank",
- "averageUserRating": 4.50514,
- "userRatingCount": 94847,
- "version": "1.66",
- "currentVersionReleaseDate": "2026-12-23T17:20:54Z",
+ "averageUserRating": 4.50569,
+ "userRatingCount": 95121,
+ "version": "1.67",
+ "currentVersionReleaseDate": "2026-12-25T23:51:41Z",
  "releaseDate": "2026-04-15T07:00:00Z",
  "minimumOsVersion": "15.1",
  "contentAdvisoryRating": "4+",
- "fileSizeBytes": "234608640",
+ "fileSizeBytes": "234612736",
  "genres": [
   "Finance"
  ],

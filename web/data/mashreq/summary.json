@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "months": [
   "2010-08",
   "2010-09",
@@ -187,7 +187,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-26",
+ "collected": "2026-12-27",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -212,21 +212,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.vipera.ts.starter.MashreqAE",
   "store_rating": {
    "ios": {
-    "avg": 4.79273,
-    "count": 151740,
+    "avg": 4.79261,
+    "count": 151961,
     "version": "9.25.0"
    },
    "android": {
-    "avg": 4.765559,
-    "count": 165182,
-    "reviews": 12187,
+    "avg": 4.7644496,
+    "count": 165344,
+    "reviews": 12194,
     "version": "9.25.0",
     "histogram": [
-     4413,
-     928,
-     3298,
-     11681,
-     144855
+     4442,
+     943,
+     3328,
+     11678,
+     144945
     ],
     "installs": "1,000,000+"
    }
@@ -236,8 +236,8 @@
     "all": {
      "trackName": "Mashreq UAE - Digital Banking",
      "sellerName": "Mashreq Bank PSC",
-     "averageUserRating": 4.79273,
-     "userRatingCount": 151740,
+     "averageUserRating": 4.79261,
+     "userRatingCount": 151961,
      "version": "9.25.0",
      "currentVersionReleaseDate": "2026-12-10T10:59:54Z",
      "releaseDate": "2010-06-30T15:18:28Z",
@@ -254,15 +254,15 @@
    "android": {
     "all": {
      "title": "Mashreq UAE - Digital Banking",
-     "score": 4.765559,
-     "ratings": 165182,
-     "reviews": 12187,
+     "score": 4.7644496,
+     "ratings": 165344,
+     "reviews": 12194,
      "histogram": [
-      4413,
-      928,
-      3298,
-      11681,
-      144855
+      4442,
+      943,
+      3328,
+      11678,
+      144945
      ],
      "version": "9.25.0",
      "installs": "1,000,000+",
@@ -275,11 +275,11 @@
   }
  },
  "totals": {
-  "all": 17913,
+  "all": 17918,
   "ios": 2132,
-  "android": 15781,
+  "android": 15786,
   "first": "2010-08-04",
-  "last": "2026-12-24",
+  "last": "2026-12-26",
   "avg": 3.87,
   "avg_ios": 3.36,
   "avg_android": 3.94,
@@ -288,7 +288,7 @@
    547,
    601,
    1213,
-   11499
+   11504
   ],
   "hist_ios": [
    755,
@@ -302,17 +302,17 @@
    465,
    530,
    1135,
-   10353
+   10358
   ],
   "sentiment": {
-   "positive": 12934,
+   "positive": 12939,
    "negative": 4711,
    "neutral": 268
   },
   "langs": [
    [
     "en",
-    15973
+    15978
    ],
    [
     "ar",
@@ -393,8 +393,8 @@
     7
    ]
   ],
-  "with_text": 17913,
-  "untagged": 2253
+  "with_text": 17918,
+  "untagged": 2254
  },
  "monthly": {
   "all": [
@@ -2976,16 +2976,16 @@
    },
    {
     "month": "2026-12",
-    "count": 312,
-    "avg": 4.17,
+    "count": 317,
+    "avg": 4.18,
     "neg": 59,
-    "pos": 250,
+    "pos": 255,
     "hist": [
      54,
      5,
      5,
      19,
-     229
+     234
     ]
    }
   ],
@@ -8160,16 +8160,16 @@
    },
    {
     "month": "2026-12",
-    "count": 266,
-    "avg": 4.28,
+    "count": 271,
+    "avg": 4.29,
     "neg": 42,
-    "pos": 221,
+    "pos": 226,
     "hist": [
      38,
      4,
      5,
      18,
-     201
+     206
     ]
    }
   ]
@@ -8178,13 +8178,13 @@
   {
    "key": "usability",
    "label": "Design & usability",
-   "count": 1630,
+   "count": 1631,
    "negative": 240,
-   "positive": 1371,
+   "positive": 1372,
    "neutral": 19,
    "avg": 4.3,
    "ios": 358,
-   "android": 1272,
+   "android": 1273,
    "share_of_negative": 0.051,
    "monthly": {
     "ios": [
@@ -10036,9 +10036,9 @@
       14
      ],
      [
-      17,
+      18,
       2,
-      15
+      16
      ]
     ]
    }
@@ -47898,11 +47898,11 @@
   {
    "platform": "android",
    "version": "9.25.0",
-   "count": 133,
-   "avg": 4.37,
-   "neg_share": 0.135,
+   "count": 138,
+   "avg": 4.39,
+   "neg_share": 0.13,
    "first": "2026-12-10",
-   "last": "2026-12-24",
+   "last": "2026-12-26",
    "top_themes": [
     "support",
     "login",
@@ -47967,14 +47967,14 @@
   }
  ],
  "replies": {
-  "count": 16946,
-  "android": 15130,
+  "count": 16951,
+  "android": 15135,
   "ios": 1816,
   "rate_android": 0.959,
   "rate_ios": 0.852,
-  "median_lag_days": 0.0,
+  "median_lag_days": 0,
   "by_year": {
-   "2026": 5252,
+   "2026": 5257,
    "2025": 5485,
    "2024": 1728,
    "2023": 1035,
@@ -47993,8 +47993,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 5372,
-   "bytes": 2945798
+   "count": 5377,
+   "bytes": 2948011
   },
   {
    "year": "2025",
@@ -48095,6 +48095,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 266613
+  "bytes": 266686
  }
 }

@@ -15469,5 +15469,20 @@
    "body": "Thank you.",
    "date": "2026-12-25"
   }
+ },
+ {
+  "id": "play-3033d724-08ed-4517-8df7-7560db248f69",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "I am disappointed with my experience. My application to open a personal account was rejected due to the bank's internal policies, but no specific reason was provided. I would appreciate more transparency and better assistance from customer support. I hope the bank improves its customer service and provides clearer guidance to applicants.",
+  "author": "Sharukh Ansari",
+  "version": "1.79.0",
+  "date": "2026-12-25",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
  }
 ]
