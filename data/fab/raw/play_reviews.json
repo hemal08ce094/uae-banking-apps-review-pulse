@@ -277177,5 +277177,50 @@
   "votes_helpful": 0,
   "votes_total": null,
   "reply": null
+ },
+ {
+  "id": "play-d94eb5d0-5162-4ac8-90d6-d57ebe5796e8",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "Half of the times the app is down. can't move the app to new device, no option to de link. such a disappointment from a bank like fab.",
+  "author": "Rishabh Jain",
+  "version": "3.7.98",
+  "date": "2026-12-27",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-250f3d81-990a-4fd4-967a-00ffed211042",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "very easy and secure banking. love it💓💓",
+  "author": "Ansal Icon",
+  "version": "",
+  "date": "2026-12-26",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-ae12671a-1297-45cc-9593-64238750aaaa",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "ممتاز",
+  "author": "hassan yousif",
+  "version": "3.7.98",
+  "date": "2026-12-26",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
  }
 ]

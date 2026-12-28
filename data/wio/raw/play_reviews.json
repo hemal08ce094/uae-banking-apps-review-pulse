@@ -15483,6 +15483,27 @@
   "date": "2026-12-25",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Hello. We’ve spoken to our Wio Care team and we‘re sorry the outcome offered you regarding your account application didn’t meet your expectations. We hope we can offer you an account in the future as we grow.",
+   "date": "2026-12-28"
+  }
+ },
+ {
+  "id": "play-549294d5-1dc0-43a4-a0e6-6225389dc3a0",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "With Wio Banking Services, life become easy. what's makes it wonderful is how everything is digital and great service also",
+  "author": "Zuberi Manariyo",
+  "version": "1.79.0",
+  "date": "2026-12-26",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thanks for the rating and feedback.",
+   "date": "2026-12-28"
+  }
  }
 ]

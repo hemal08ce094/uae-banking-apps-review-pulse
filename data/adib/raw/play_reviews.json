@@ -293880,10 +293880,10 @@
   "lang": "ar",
   "rating": 1,
   "title": "",
-  "body": "التطبيق ليمكن تحويل و الدفع الفواتير",
+  "body": "التطبيق ليمكن تحويل و الدفع الفواتير لم يتم إصلاح المشكلة حتى الآن و سوف يتم تغير و تحويل إلى مصرف اخر",
   "author": "saleh alkindi",
   "version": "8.12.0",
-  "date": "2026-12-22",
+  "date": "2026-12-26",
   "votes_helpful": 0,
   "votes_total": null,
   "reply": {
@@ -294123,6 +294123,114 @@
   "reply": {
    "body": "\"عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-261632)\nك.ي",
    "date": "2026-12-25"
+  }
+ },
+ {
+  "id": "play-ae5a27d6-bba2-43dc-85d6-5462fe277496",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "The latest version so bad.",
+  "author": "Hend Al Falahi",
+  "version": "8.12.0",
+  "date": "2026-12-26",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer, We are sorry for the inconvenient caused for while using ADIB App. We would like to know more about your experience.\nPlease write to us with your contact details on adibAppSupport@adib.com and our team will make this right for you. Please mention (TH-261805) in the subject line of your email.\nK.Y",
+   "date": "2026-12-28"
+  }
+ },
+ {
+  "id": "play-510044ac-1576-446e-9b3f-f8f1c23d1e20",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "Why I cannot open my adib mobile banking",
+  "author": "INGRID MUNCAL",
+  "version": "",
+  "date": "2026-12-26",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer, We are sorry for the inconvenient caused for while using ADIB App. We would like to know more about your experience.\nPlease write to us with your contact details on adibAppSupport@adib.com and our team will make this right for you. Please mention (TH-261803) in the subject line of your email.\nK.Y",
+   "date": "2026-12-28"
+  }
+ },
+ {
+  "id": "play-ab7491f0-488a-4c20-8d00-2ffff349c1dc",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good and speed 🚄",
+  "author": "Haja Shifana",
+  "version": "8.12.0",
+  "date": "2026-12-26",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer,\nThank you for your wonderful feedback. We are continuously working on adding more features to our app to make your experience better.\nWe appreciate your feedback and star rating. Please feel free to reach out to us anytime if you have any questions!\nK.Y",
+   "date": "2026-12-26"
+  }
+ },
+ {
+  "id": "play-fba3598d-200f-417c-b435-7dd54b1ea04e",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "ممتاز",
+  "author": "الجه ااز",
+  "version": "",
+  "date": "2026-12-26",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "عزيزي المتعامل,\nنفتخر برضاك عن خدماتنا. نواصل العمل بجد لإضافة ميزات وخدمات جديدة لتحسين تجربتك. في حال كان لديك أي استفسارات، لا تتردد في التواصل معنا في أي وقت!\nك.ي",
+   "date": "2026-12-26"
+  }
+ },
+ {
+  "id": "play-43316754-22b8-4707-9f44-90fdca0443ef",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good service",
+  "author": "Miraj Hossen",
+  "version": "8.12.0",
+  "date": "2026-12-26",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer,\nThank you for your wonderful feedback. We are continuously working on adding more features to our app to make your experience better.\nWe appreciate your feedback and star rating. Please feel free to reach out to us anytime if you have any questions!\nK.Y",
+   "date": "2026-12-26"
+  }
+ },
+ {
+  "id": "play-1ca5b3f3-a1ec-43a3-b962-b08b34ac4c09",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "جيد جدا",
+  "author": "Karim Moon",
+  "version": "8.12.0",
+  "date": "2026-12-27",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "عزيزي المتعامل, نفتخر برضاك عن خدماتنا. نواصل العمل بجد لإضافة ميزات وخدمات جديدة لتحسين تجربتك. في حال كان لديك أي استفسارات، لا تتردد في التواصل معنا في أي وقت!\nك.ي",
+   "date": "2026-12-28"
   }
  }
 ]

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "months": [
   "2023-07",
   "2023-08",
@@ -44,7 +44,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-27",
+ "collected": "2026-12-28",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -69,21 +69,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=io.wio.retail",
   "store_rating": {
    "ios": {
-    "avg": 4.79616,
-    "count": 7344,
+    "avg": 4.79554,
+    "count": 7351,
     "version": "1.79.0"
    },
    "android": {
-    "avg": 4.5788236,
-    "count": 6476,
-    "reviews": 577,
+    "avg": 4.5807962,
+    "count": 6482,
+    "reviews": 578,
     "version": "1.79.0",
     "histogram": [
-     471,
-     15,
-     121,
-     548,
-     5317
+     469,
+     13,
+     120,
+     545,
+     5327
     ],
     "installs": "500,000+"
    }
@@ -93,8 +93,8 @@
     "all": {
      "trackName": "Wio Personal",
      "sellerName": "WIO BANK P.J.S.C",
-     "averageUserRating": 4.79616,
-     "userRatingCount": 7344,
+     "averageUserRating": 4.79554,
+     "userRatingCount": 7351,
      "version": "1.79.0",
      "currentVersionReleaseDate": "2026-12-18T04:29:01Z",
      "releaseDate": "2023-07-25T07:00:00Z",
@@ -111,15 +111,15 @@
    "android": {
     "all": {
      "title": "Wio Personal",
-     "score": 4.5788236,
-     "ratings": 6476,
-     "reviews": 577,
+     "score": 4.5807962,
+     "ratings": 6482,
+     "reviews": 578,
      "histogram": [
-      471,
-      15,
-      121,
-      548,
-      5317
+      469,
+      13,
+      120,
+      545,
+      5327
      ],
      "version": "1.79.0",
      "installs": "500,000+",
@@ -132,11 +132,11 @@
   }
  },
  "totals": {
-  "all": 1382,
+  "all": 1383,
   "ios": 518,
-  "android": 864,
+  "android": 865,
   "first": "2023-07-25",
-  "last": "2026-12-25",
+  "last": "2026-12-26",
   "avg": 3.43,
   "avg_ios": 3.22,
   "avg_android": 3.56,
@@ -145,7 +145,7 @@
    66,
    59,
    83,
-   731
+   732
   ],
   "hist_ios": [
    189,
@@ -159,17 +159,17 @@
    37,
    31,
    58,
-   484
+   485
   ],
   "sentiment": {
-   "positive": 838,
+   "positive": 839,
    "negative": 512,
    "neutral": 32
   },
   "langs": [
    [
     "en",
-    1265
+    1266
    ],
    [
     "ar",
@@ -250,7 +250,7 @@
     5
    ]
   ],
-  "with_text": 1382,
+  "with_text": 1383,
   "untagged": 241
  },
  "monthly": {
@@ -831,16 +831,16 @@
    },
    {
     "month": "2026-12",
-    "count": 38,
-    "avg": 3.37,
+    "count": 39,
+    "avg": 3.41,
     "neg": 15,
-    "pos": 22,
+    "pos": 23,
     "hist": [
      13,
      2,
      1,
      2,
-     20
+     21
     ]
    }
   ],
@@ -2011,16 +2011,16 @@
    },
    {
     "month": "2026-12",
-    "count": 20,
-    "avg": 3.1,
+    "count": 21,
+    "avg": 3.19,
     "neg": 9,
-    "pos": 10,
+    "pos": 11,
     "hist": [
      8,
      1,
      1,
      1,
-     9
+     10
     ]
    }
   ]
@@ -2029,13 +2029,13 @@
   {
    "key": "usability",
    "label": "Design & usability",
-   "count": 294,
+   "count": 295,
    "negative": 34,
-   "positive": 258,
+   "positive": 259,
    "neutral": 2,
    "avg": 4.46,
    "ios": 140,
-   "android": 154,
+   "android": 155,
    "share_of_negative": 0.066,
    "monthly": {
     "ios": [
@@ -2457,9 +2457,9 @@
       1
      ],
      [
-      1,
+      2,
       0,
-      1
+      2
      ]
     ]
    }
@@ -10900,14 +10900,14 @@
   }
  ],
  "replies": {
-  "count": 1298,
-  "android": 842,
+  "count": 1300,
+  "android": 844,
   "ios": 456,
-  "rate_android": 0.975,
+  "rate_android": 0.976,
   "rate_ios": 0.88,
   "median_lag_days": 2.0,
   "by_year": {
-   "2026": 430,
+   "2026": 432,
    "2025": 357,
    "2024": 373,
    "2023": 138
@@ -10917,8 +10917,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 474,
-   "bytes": 274974
+   "count": 475,
+   "bytes": 275675
   },
   {
    "year": "2025",
@@ -10941,6 +10941,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 20834
+  "bytes": 20850
  }
 }
