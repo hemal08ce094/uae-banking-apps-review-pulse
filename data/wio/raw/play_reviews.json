@@ -1607,15 +1607,15 @@
  {
   "id": "play-54179da2-fca8-46c0-8ed9-2f92670be261",
   "platform": "android",
-  "storefront": "ae",
+  "storefront": "eg",
   "lang": "en",
   "rating": 1,
   "title": "",
-  "body": "Ignorant IT team using cookie cutter measures for \"security\". The app doesn't work on GrapheneOS.",
+  "body": "Ignorant IT team using cookie cutter measures for \"security\". The app doesn't work on GrapheneOS. Edit for wio team's reply: Imagine being so lazy and complacent that you can't look up GrapheneOS online. This is the level of complacency that got me to close my account and forget about this \"bank\". What a joke!",
   "author": "Samer Afach",
   "version": "1.64.0",
-  "date": "2026-06-12",
-  "votes_helpful": 1,
+  "date": "2026-12-28",
+  "votes_helpful": 2,
   "votes_total": null,
   "reply": {
    "body": "Hello. We apologize for the inconvenience caused. We're unable to identify you. We'd like to kindly ask you to share your contact details via DM through Facebook, Instagram, or X so that we can get this checked.",
@@ -15503,6 +15503,24 @@
   "votes_total": null,
   "reply": {
    "body": "Thanks for the rating and feedback.",
+   "date": "2026-12-28"
+  }
+ },
+ {
+  "id": "play-f9231072-72c9-46ae-bcf3-eb54689a0968",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "best bank ever",
+  "author": "Cristian Hedesiu",
+  "version": "1.79.0",
+  "date": "2026-12-28",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you.",
    "date": "2026-12-28"
   }
  }

@@ -1,7 +1,7 @@
 {
- "headline": "53% of Wio Personal's 1,383 written reviews are five stars and 37% are one or two. Praise is for onboarding and the interface; the complaints are about support that answers slowly and about access: video verification, device checks and VPN detection.",
- "lede": "Wio answers 94% of written reviews, typically within 2 day. The review base is small (1,383 reviews since 25 July 2023), so the months with at least 15 reviews hold 16 to 51 reviews and move on a handful of voices. Written reviews average 3.43; reviews from 2026 average 3.2, those before 2025 average 3.63.",
- "method": "Averages here are of written reviews only. Store ratings (4.80 App Store, 4.58 Google Play) include star-only ratings, which are not public and skew positive. Sentiment comes from the star rating (1-2 negative, 4-5 positive, 3 resolved by wording). Themes are keyword-tagged, so a review can carry several themes. Months with fewer than 15 reviews are not read as trends. App Store coverage: complete.",
+ "headline": "53% of Wio Personal's 1,384 written reviews are five stars and 37% are one or two. Praise is for onboarding and the interface; the complaints are about support that answers slowly and about access: video verification, device checks and VPN detection.",
+ "lede": "Wio answers 94% of written reviews, typically within 2 day. The review base is small (1,384 reviews since 25 July 2023), so the months with at least 15 reviews hold 16 to 51 reviews and move on a handful of voices. Written reviews average 3.43; reviews from 2026 average 3.2, those before 2025 average 3.63.",
+ "method": "Averages here are of written reviews only. Store ratings (4.80 App Store, 4.59 Google Play) include star-only ratings, which are not public and skew positive. Sentiment comes from the star rating (1-2 negative, 4-5 positive, 3 resolved by wording). Themes are keyword-tagged, so a review can carry several themes. Months with fewer than 15 reviews are not read as trends. App Store coverage: complete.",
  "events": [
   {
    "month": "2023-12",
@@ -145,14 +145,14 @@
      "body": "Suddenly couldn't run the app without updates. Not the first time. Want to use - update your app. Are your IT department okay? Or should check up their intelligent abilities Also often cannot log in from Hong Kong and Mainland China, no matter WiFi or cellular data, always says it's VPN, bot no VPN actually. Seems you have a real mental abilities crisis in your IT dep"
     },
     {
-     "id": "play-a2bcd016-33a4-4b1b-a7ba-f4afb7ad7f1a",
+     "id": "play-54179da2-fca8-46c0-8ed9-2f92670be261",
      "platform": "android",
      "rating": 1,
-     "date": "2026-09-15",
-     "version": "1.71.0",
-     "helpful": 1,
+     "date": "2026-12-28",
+     "version": "1.64.0",
+     "helpful": 2,
      "title": "",
-     "body": "It's crazy to think that this app doesn't work on GrapheneOS, the most secure OS out there. Please fix this."
+     "body": "Ignorant IT team using cookie cutter measures for \"security\". The app doesn't work on GrapheneOS. Edit for wio team's reply: Imagine being so lazy and complacent that you can't look up GrapheneOS online. This is the level of complacency that got me to close my account and forget about this \"bank\". What a joke!"
     }
    ]
   },
@@ -425,5 +425,5 @@
    ]
   }
  ],
- "generated": "2026-12-28"
+ "generated": "2026-12-29"
 }

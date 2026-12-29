@@ -277056,7 +277056,10 @@
   "date": "2026-12-23",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Usama, thank you for the kind words. Your feedback motivates us to provide a great user experience.",
+   "date": "2026-12-29"
+  }
  },
  {
   "id": "play-b0f2f4e5-0553-4ff5-902f-c546d0910163",
@@ -277071,7 +277074,10 @@
   "date": "2026-12-23",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Mkrishna, thank you for your kind words. We appreciate your support and feedback!",
+   "date": "2026-12-29"
+  }
  },
  {
   "id": "play-af4fe41f-dd5c-4930-ac79-b73e70e6af3a",
@@ -277086,7 +277092,10 @@
   "date": "2026-12-22",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Chintan, we understand your frustration. Kindly share your details in a private message on Facebook @FAB or X (formerly Twitter) @FABConnects so that our team can assist you.",
+   "date": "2026-12-29"
+  }
  },
  {
   "id": "play-ebfd9f3a-ebba-4b7c-8847-5ba63068fc63",
@@ -277101,7 +277110,10 @@
   "date": "2026-12-23",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Cipriano, we're sorry you're having difficulty opening the app in your region. Please send us a message on atyourservice@bankfab.com so we can help you sort out this issue.",
+   "date": "2026-12-29"
+  }
  },
  {
   "id": "play-7f6f6fb2-81e0-4d8e-895a-945c0b19b807",
@@ -277116,7 +277128,10 @@
   "date": "2026-12-25",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Raman, we're sorry to hear that. Try updating the app to its latest version or check your connectivity. If the issue persists, let us know using the 'Email us' option under the 'Help' section on the app.",
+   "date": "2026-12-29"
+  }
  },
  {
   "id": "play-7f41f846-b4d2-4225-8fe9-6a2cbe0ee13d",
@@ -277131,7 +277146,10 @@
   "date": "2026-12-24",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear MJ, we're sorry to hear that and understand your frustration. Your feedback will be shared with the relevant teams.",
+   "date": "2026-12-29"
+  }
  },
  {
   "id": "play-5dcf94d4-9146-4797-aa54-6324b3202a53",
@@ -277146,7 +277164,10 @@
   "date": "2026-12-25",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "عزيزي ياسر، نشكرك على تقييمك الرائع. نحن نقدر دعمك وثقتك بنا.",
+   "date": "2026-12-29"
+  }
  },
  {
   "id": "play-78d4f095-e705-490a-b27f-1f558f26b91a",
@@ -277161,7 +277182,10 @@
   "date": "2026-12-24",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "نشكر لك هذه الكلمات الرائعة!",
+   "date": "2026-12-29"
+  }
  },
  {
   "id": "play-59c2f6aa-4b16-4c54-8a0e-0647713e0672",
@@ -277176,7 +277200,10 @@
   "date": "2026-12-26",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Abu, thank you for the kind words. We're glad you're enjoying the app.",
+   "date": "2026-12-29"
+  }
  },
  {
   "id": "play-d94eb5d0-5162-4ac8-90d6-d57ebe5796e8",
@@ -277206,7 +277233,10 @@
   "date": "2026-12-26",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Ansal, thank you for your kind words. We appreciate your support and feedback.",
+   "date": "2026-12-29"
+  }
  },
  {
   "id": "play-ae12671a-1297-45cc-9593-64238750aaaa",
@@ -277221,6 +277251,81 @@
   "date": "2026-12-26",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "عزيزي حسن، نشكرك على تقييمك الرائع. نقدر دعمك ونفخر بخدمتك.",
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "id": "play-5db98e37-1bca-4c4f-8bca-98db124f8081",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "not open the account his provided the credit card atm.After the charges the atm and transction",
+  "author": "Ashish Rana",
+  "version": "",
+  "date": "2026-12-28",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Ashish, we understand your frustration and want to help resolve your concerns. Kindly write to us using the 'Email us' option under 'Help' section on the app. This will help us understand the issue better and provide a relevant solution.",
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "id": "play-daf9aa17-0be2-4c18-b63f-77ab2155625f",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Hi there, Please, we need a FAB mobile application for your clients in Oman.",
+  "author": "Salim Al Maqbali",
+  "version": "",
+  "date": "2026-12-27",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Salim, thank you for bringing this to our attention. The relevant teams will be notified.",
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "id": "play-338c6d01-1eda-4dbd-8c86-fe626b790221",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Good",
+  "author": "Muhammad Tejamul",
+  "version": "3.7.98",
+  "date": "2026-12-27",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Muhammed, we're happy to hear that you're enjoying the app.",
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "id": "play-7755ffdd-5ac8-451c-8373-77d8cf096803",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "You are My manager",
+  "author": "MAYIDALKAABI24",
+  "version": "",
+  "date": "2026-12-27",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer, thank you for the kind words!",
+   "date": "2026-12-29"
+  }
  }
 ]
