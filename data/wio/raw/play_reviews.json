@@ -15523,5 +15523,23 @@
    "body": "Thank you.",
    "date": "2026-12-28"
   }
+ },
+ {
+  "id": "play-c84631a8-39ea-4452-8951-0915a3d3bcfa",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "Every update is worse and worse, now removed filters in statements",
+  "author": "Vladislav Tishin",
+  "version": "1.79.0",
+  "date": "2026-12-29",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Hi Vladislav. We’re sorry to hear that the recent updates haven’t met your expectations. We appreciate your feedback on the statement filters and will share it with our team as we continue to improve the experience.",
+   "date": "2026-12-29"
+  }
  }
 ]

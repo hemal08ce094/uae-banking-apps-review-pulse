@@ -276951,7 +276951,10 @@
   "date": "2026-12-20",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Mohammed Salah, we're sorry to hear that you're not enjoying the app. Your feedback has been shared with the relevant teams.",
+   "date": "2026-12-29"
+  }
  },
  {
   "id": "play-e78d81fa-0a74-4eb5-9876-8604a459f1d5",
@@ -276996,7 +276999,10 @@
   "date": "2026-12-22",
   "votes_helpful": 1,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Customer, thank you for your kind words! We truly appreciate your support.",
+   "date": "2026-12-29"
+  }
  },
  {
   "id": "play-606313ad-c4f8-41a5-894b-af4081c65b43",
@@ -277011,7 +277017,10 @@
   "date": "2026-12-21",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Sharnjit, we're delighted to hear you had a great experience with transactions! Thank you for your feedback.",
+   "date": "2026-12-29"
+  }
  },
  {
   "id": "play-2c871a69-dc32-480d-82f3-9f31e7b0f4d8",
@@ -277026,7 +277035,10 @@
   "date": "2026-12-22",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "عزيزي العميل، نشكرك على تعليقك. نقدر دعمك ونأمل أن تستمر في الاستمتاع بالتطبيق.",
+   "date": "2026-12-29"
+  }
  },
  {
   "id": "play-9d858d92-a032-44b8-b970-fbb78caca53c",
@@ -277041,7 +277053,10 @@
   "date": "2026-12-21",
   "votes_helpful": 0,
   "votes_total": null,
-  "reply": null
+  "reply": {
+   "body": "Dear Anton, we're sorry to hear that you've had an unpleasant experience with our app. Please know that your feedback has been shared with the relevant teams. In the meantime, if you have any other issues, please don't hesitate to contact us using the 'Email us' option under the 'Help' section on the app.",
+   "date": "2026-12-29"
+  }
  },
  {
   "id": "play-7bcb8fae-f41a-436c-96ec-1edf57ff2c18",
@@ -277325,6 +277340,141 @@
   "votes_total": null,
   "reply": {
    "body": "Dear Customer, thank you for the kind words!",
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "id": "play-f1da364f-d036-467f-94c8-1853e25cb3b3",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Very good",
+  "author": "Irshad pasha",
+  "version": "3.7.98",
+  "date": "2026-12-29",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Irshad, we're sorry you're having trouble with digital banking. Please let us know what issues you're facing in detail using the 'Email us' option under the 'Help' section on the app.",
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "id": "play-86deb0d7-72d1-439e-a530-ad0f78c5e85b",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Awesome",
+  "author": "Sohail Shah",
+  "version": "3.7.98",
+  "date": "2026-12-29",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-1bb164a9-6492-4690-aed3-2c1c958d4655",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "useless application.",
+  "author": "Naseem Ahmad",
+  "version": "3.7.98",
+  "date": "2026-12-29",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-56eba2d9-ea2c-4257-a431-b2b5791b0568",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 4,
+  "title": "",
+  "body": "Please make a free call to customer service for emergency cases like wrong transfer of money or any problem with our bank. because sometimes we need to call and immediate solution. but we dont have enough balance to call. like late night 1am onwards. no baqala or machine near me to buy balance. and talking with a.i operator can drain my balance before i can talk to customer service agent. and please be advised the agent that please call us back if the call was cut. thank you for your understand",
+  "author": "oreo choco",
+  "version": "",
+  "date": "2026-12-28",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-39be870c-b76f-4b5b-bf04-6bdf9437cbb0",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "Has too many technical issues and support never responds.",
+  "author": "Mike Mustafa",
+  "version": "3.7.98",
+  "date": "2026-12-28",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Mike, we're so sorry to hear about your bad experience. Kindly share your details in a private message on Facebook @FAB or X (formerly Twitter) @FABConnects so that our team can investigate the matter.",
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "id": "play-782cdba6-7dee-4726-b0da-32bffe6da4be",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "FAB's customer service is completely useless and difficult, which is very annoying for the customer and a loss of money for the poor man. Please find a simple solution so that the customer gets some relief.",
+  "author": "Abid Ali Khan",
+  "version": "3.7.98",
+  "date": "2026-12-28",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Abid, we sincerely apologize for any inconveniences caused. Kindly share your details in a private message on Facebook @FAB or X (formerly Twitter) @FABConnects so that our team can make sure your issue is solved quickly.",
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "id": "play-bcc58b70-d0dd-4d00-bbb3-838af8c406d9",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "Good thanks",
+  "author": "Jafarsadique Js",
+  "version": "3.7.98",
+  "date": "2026-12-28",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Jafar, thank you for your kind words! We truly appreciate your support.",
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "id": "play-b1914016-bb78-46ef-8f28-5ab74902f458",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "سهولة في التعامل و إنجاز الخدمات",
+  "author": "Bassel Hassan",
+  "version": "3.7.98",
+  "date": "2026-12-28",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "عزيزي باسل، نشكرك على ملاحظاتك. نحن سعداء لأنك تجد سهولة في التعامل والخدمات.",
    "date": "2026-12-29"
   }
  }

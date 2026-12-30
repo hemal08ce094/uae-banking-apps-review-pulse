@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "months": [
   "2023-07",
   "2023-08",
@@ -44,7 +44,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-29",
+ "collected": "2026-12-30",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -74,16 +74,16 @@
     "version": "1.79.0"
    },
    "android": {
-    "avg": 4.5915494,
-    "count": 6485,
+    "avg": 4.58548,
+    "count": 6494,
     "reviews": 579,
     "version": "1.79.0",
     "histogram": [
-     455,
+     470,
      13,
      120,
-     531,
-     5358
+     516,
+     5368
     ],
     "installs": "500,000+"
    }
@@ -111,15 +111,15 @@
    "android": {
     "all": {
      "title": "Wio Personal",
-     "score": 4.5915494,
-     "ratings": 6485,
+     "score": 4.58548,
+     "ratings": 6494,
      "reviews": 579,
      "histogram": [
-      455,
+      470,
       13,
       120,
-      531,
-      5358
+      516,
+      5368
      ],
      "version": "1.79.0",
      "installs": "500,000+",
@@ -132,16 +132,16 @@
   }
  },
  "totals": {
-  "all": 1384,
+  "all": 1385,
   "ios": 518,
-  "android": 866,
+  "android": 867,
   "first": "2023-07-25",
-  "last": "2026-12-28",
+  "last": "2026-12-29",
   "avg": 3.43,
   "avg_ios": 3.22,
   "avg_android": 3.56,
   "hist": [
-   443,
+   444,
    66,
    59,
    83,
@@ -155,21 +155,21 @@
    247
   ],
   "hist_android": [
-   254,
+   255,
    37,
    31,
    58,
    486
   ],
   "sentiment": {
-   "negative": 512,
+   "negative": 513,
    "positive": 840,
    "neutral": 32
   },
   "langs": [
    [
     "en",
-    1267
+    1268
    ],
    [
     "ar",
@@ -250,7 +250,7 @@
     5
    ]
   ],
-  "with_text": 1384,
+  "with_text": 1385,
   "untagged": 241
  },
  "monthly": {
@@ -831,12 +831,12 @@
    },
    {
     "month": "2026-12",
-    "count": 41,
-    "avg": 3.39,
-    "neg": 16,
+    "count": 42,
+    "avg": 3.33,
+    "neg": 17,
     "pos": 24,
     "hist": [
-     14,
+     15,
      2,
      1,
      2,
@@ -2011,12 +2011,12 @@
    },
    {
     "month": "2026-12",
-    "count": 23,
-    "avg": 3.17,
-    "neg": 10,
+    "count": 24,
+    "avg": 3.08,
+    "neg": 11,
     "pos": 12,
     "hist": [
-     9,
+     10,
      1,
      1,
      1,
@@ -2905,14 +2905,14 @@
   {
    "key": "features",
    "label": "Missing features",
-   "count": 176,
-   "negative": 77,
+   "count": 177,
+   "negative": 78,
    "positive": 90,
    "neutral": 9,
-   "avg": 3.02,
+   "avg": 3.01,
    "ios": 96,
-   "android": 80,
-   "share_of_negative": 0.15,
+   "android": 81,
+   "share_of_negative": 0.152,
    "monthly": {
     "ios": [
      [
@@ -3333,8 +3333,8 @@
       2
      ],
      [
-      0,
-      0,
+      1,
+      1,
       0
      ]
     ]
@@ -6409,14 +6409,14 @@
   {
    "key": "update",
    "label": "App updates",
-   "count": 74,
-   "negative": 48,
+   "count": 75,
+   "negative": 49,
    "positive": 18,
    "neutral": 8,
-   "avg": 2.22,
+   "avg": 2.2,
    "ios": 41,
-   "android": 33,
-   "share_of_negative": 0.094,
+   "android": 34,
+   "share_of_negative": 0.096,
    "monthly": {
     "ios": [
      [
@@ -6837,8 +6837,8 @@
       1
      ],
      [
-      1,
-      1,
+      2,
+      2,
       0
      ]
     ]
@@ -10900,14 +10900,14 @@
   }
  ],
  "replies": {
-  "count": 1301,
-  "android": 845,
+  "count": 1302,
+  "android": 846,
   "ios": 456,
   "rate_android": 0.976,
   "rate_ios": 0.88,
-  "median_lag_days": 2.0,
+  "median_lag_days": 2,
   "by_year": {
-   "2026": 433,
+   "2026": 434,
    "2025": 357,
    "2024": 373,
    "2023": 138
@@ -10917,8 +10917,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 476,
-   "bytes": 276218
+   "count": 477,
+   "bytes": 276814
   },
   {
    "year": "2025",
@@ -10941,6 +10941,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 20865
+  "bytes": 20881
  }
 }
