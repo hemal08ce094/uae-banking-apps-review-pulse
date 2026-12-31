@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "months": [
   "2023-07",
   "2023-08",
@@ -44,7 +44,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-30",
+ "collected": "2026-12-31",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -69,21 +69,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=io.wio.retail",
   "store_rating": {
    "ios": {
-    "avg": 4.79568,
-    "count": 7356,
+    "avg": 4.79541,
+    "count": 7361,
     "version": "1.79.0"
    },
    "android": {
-    "avg": 4.58548,
-    "count": 6494,
-    "reviews": 579,
+    "avg": 4.5981307,
+    "count": 6507,
+    "reviews": 580,
     "version": "1.79.0",
     "histogram": [
-     470,
+     455,
      13,
      120,
-     516,
-     5368
+     501,
+     5411
     ],
     "installs": "500,000+"
    }
@@ -93,8 +93,8 @@
     "all": {
      "trackName": "Wio Personal",
      "sellerName": "WIO BANK P.J.S.C",
-     "averageUserRating": 4.79568,
-     "userRatingCount": 7356,
+     "averageUserRating": 4.79541,
+     "userRatingCount": 7361,
      "version": "1.79.0",
      "currentVersionReleaseDate": "2026-12-18T04:29:01Z",
      "releaseDate": "2023-07-25T07:00:00Z",
@@ -111,15 +111,15 @@
    "android": {
     "all": {
      "title": "Wio Personal",
-     "score": 4.58548,
-     "ratings": 6494,
-     "reviews": 579,
+     "score": 4.5981307,
+     "ratings": 6507,
+     "reviews": 580,
      "histogram": [
-      470,
+      455,
       13,
       120,
-      516,
-      5368
+      501,
+      5411
      ],
      "version": "1.79.0",
      "installs": "500,000+",
@@ -132,18 +132,18 @@
   }
  },
  "totals": {
-  "all": 1385,
+  "all": 1386,
   "ios": 518,
-  "android": 867,
+  "android": 868,
   "first": "2023-07-25",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "avg": 3.43,
   "avg_ios": 3.22,
   "avg_android": 3.56,
   "hist": [
    444,
    66,
-   59,
+   60,
    83,
    733
   ],
@@ -157,13 +157,13 @@
   "hist_android": [
    255,
    37,
-   31,
+   32,
    58,
    486
   ],
   "sentiment": {
+   "positive": 841,
    "negative": 513,
-   "positive": 840,
    "neutral": 32
   },
   "langs": [
@@ -177,7 +177,7 @@
    ],
    [
     "ru",
-    34
+    35
    ],
    [
     "fr",
@@ -250,7 +250,7 @@
     5
    ]
   ],
-  "with_text": 1385,
+  "with_text": 1386,
   "untagged": 241
  },
  "monthly": {
@@ -831,14 +831,14 @@
    },
    {
     "month": "2026-12",
-    "count": 42,
+    "count": 43,
     "avg": 3.33,
     "neg": 17,
-    "pos": 24,
+    "pos": 25,
     "hist": [
      15,
      2,
-     1,
+     2,
      2,
      22
     ]
@@ -2011,14 +2011,14 @@
    },
    {
     "month": "2026-12",
-    "count": 24,
+    "count": 25,
     "avg": 3.08,
     "neg": 11,
-    "pos": 12,
+    "pos": 13,
     "hist": [
      10,
      1,
-     1,
+     2,
      1,
      11
     ]
@@ -2467,13 +2467,13 @@
   {
    "key": "support",
    "label": "Call centre & chat",
-   "count": 205,
+   "count": 206,
    "negative": 163,
-   "positive": 40,
+   "positive": 41,
    "neutral": 2,
-   "avg": 1.8,
+   "avg": 1.81,
    "ios": 103,
-   "android": 102,
+   "android": 103,
    "share_of_negative": 0.318,
    "monthly": {
     "ios": [
@@ -2895,9 +2895,9 @@
       1
      ],
      [
+      4,
       3,
-      3,
-      0
+      1
      ]
     ]
    }
@@ -2905,13 +2905,13 @@
   {
    "key": "features",
    "label": "Missing features",
-   "count": 177,
+   "count": 178,
    "negative": 78,
-   "positive": 90,
+   "positive": 91,
    "neutral": 9,
    "avg": 3.01,
    "ios": 96,
-   "android": 81,
+   "android": 82,
    "share_of_negative": 0.152,
    "monthly": {
     "ios": [
@@ -3333,9 +3333,9 @@
       2
      ],
      [
+      2,
       1,
-      1,
-      0
+      1
      ]
     ]
    }
@@ -10900,14 +10900,14 @@
   }
  ],
  "replies": {
-  "count": 1302,
-  "android": 846,
+  "count": 1303,
+  "android": 847,
   "ios": 456,
   "rate_android": 0.976,
   "rate_ios": 0.88,
-  "median_lag_days": 2,
+  "median_lag_days": 2.0,
   "by_year": {
-   "2026": 434,
+   "2026": 435,
    "2025": 357,
    "2024": 373,
    "2023": 138
@@ -10917,8 +10917,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 477,
-   "bytes": 276814
+   "count": 478,
+   "bytes": 277718
   },
   {
    "year": "2025",
@@ -10941,6 +10941,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 20881
+  "bytes": 20897
  }
 }

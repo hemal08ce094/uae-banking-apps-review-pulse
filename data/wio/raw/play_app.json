@@ -1,14 +1,14 @@
 {
  "title": "Wio Personal",
- "score": 4.58548,
- "ratings": 6494,
- "reviews": 579,
+ "score": 4.5981307,
+ "ratings": 6507,
+ "reviews": 580,
  "histogram": [
-  470,
+  455,
   13,
   120,
-  516,
-  5368
+  501,
+  5411
  ],
  "version": "1.79.0",
  "installs": "500,000+",

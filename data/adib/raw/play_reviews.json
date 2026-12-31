@@ -294358,5 +294358,59 @@
    "body": "\"Hello Dear Customer,\nYour fantastic feedback is much appreciated! Our commitment to improving the app experience includes the addition of new features. Thank you for your star rating and valuable input. Feel free to reach out for any inquiries!\n\nS.A\"\n",
    "date": "2026-12-29"
   }
+ },
+ {
+  "id": "play-3e711aee-fa78-41fd-9588-10b512fbbb9b",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "good",
+  "author": "JOVIEL SAM ALEX",
+  "version": "8.12.0",
+  "date": "2026-12-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Dear Customer,\nThank you for your wonderful feedback. We are continuously working on adding more features to our app to make your experience better.\nWe appreciate your feedback and star rating. Please feel free to reach out to us anytime if you have any questions!\nK.Y",
+   "date": "2026-12-30"
+  }
+ },
+ {
+  "id": "play-f3abc63a-940a-4acd-ae45-a29bfe4e6574",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "ممتاز جدا يعطيكم العافيه",
+  "author": "القحطاني",
+  "version": "8.12.0",
+  "date": "2026-12-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "عزيزي المتعامل, نفتخر برضاك عن خدماتنا. نواصل العمل بجد لإضافة ميزات وخدمات جديدة لتحسين تجربتك. في حال كان لديك أي استفسارات، لا تتردد في التواصل معنا في أي وقت!\nك.ي",
+   "date": "2026-12-30"
+  }
+ },
+ {
+  "id": "play-6cad3635-6d49-462a-8f17-d5fec4fd82a6",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 1,
+  "title": "",
+  "body": "التطبيق لا يعمل، حاولت تثبيته من جديد مرتين ونفس الشي",
+  "author": "Amal Abdelwhab",
+  "version": "",
+  "date": "2026-12-29",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "عزيزي المتعامل,\nنعتذر عن تجربة الخدمة غير المرضية التي واجهتها. نرجو منك تزويدنا برقم الهاتف المسجل عن طريق إرسال بريد الكتروني إلى adibAppSupport@adib.com للاتصال بك و التحقق من الأمر.\nيرجى ذكر الرقم المرجعي في عنوان البريد الإلكتروني المرسل (TH-262158)\nك.ي",
+   "date": "2026-12-30"
+  }
  }
 ]
