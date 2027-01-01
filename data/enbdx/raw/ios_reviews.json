@@ -87988,5 +87988,47 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14980358420",
+  "platform": "ios",
+  "storefront": "in",
+  "rating": 1,
+  "title": "Security Risk",
+  "body": "Unauthorised transactions in my account when I had my phone my card with me. The suspicious transactions took place with debit card details no OTP asked neither I shared my card details with anyone. And the Bank is not able to trace it so far months are passes but no response from ENBD",
+  "author": "Ram mishra83",
+  "version": "26.12.0",
+  "date": "2026-12-30",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14977168256",
+  "platform": "ios",
+  "storefront": "in",
+  "rating": 1,
+  "title": "Poor Customer Care",
+  "body": "No response",
+  "author": "Aslam02",
+  "version": "26.12.0",
+  "date": "2026-12-30",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
+ },
+ {
+  "id": "ios-14977039014",
+  "platform": "ios",
+  "storefront": "in",
+  "rating": 5,
+  "title": "nice",
+  "body": "good",
+  "author": "skumarpatil",
+  "version": "26.12.0",
+  "date": "2026-12-30",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "months": [
   "2018-12",
   "2019-01",
@@ -99,7 +99,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-31",
+ "collected": "2027-01-01",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -124,21 +124,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=com.fab.personalbanking",
   "store_rating": {
    "ios": {
-    "avg": 4.63346,
-    "count": 120542,
+    "avg": 4.63332,
+    "count": 120732,
     "version": "3.0.03"
    },
    "android": {
-    "avg": 4.3502073,
-    "count": 45364,
+    "avg": 4.353842,
+    "count": 45374,
     "reviews": 12851,
     "version": "3.7.98",
     "histogram": [
-     5885,
-     664,
-     902,
-     2132,
-     35776
+     5848,
+     668,
+     908,
+     2095,
+     35848
     ],
     "installs": "1,000,000+"
    }
@@ -148,8 +148,8 @@
     "all": {
      "trackName": "FAB Mobile",
      "sellerName": "FIRST ABU DHABI BANK PJSC",
-     "averageUserRating": 4.63346,
-     "userRatingCount": 120542,
+     "averageUserRating": 4.63332,
+     "userRatingCount": 120732,
      "version": "3.0.03",
      "currentVersionReleaseDate": "2026-12-09T13:42:32Z",
      "releaseDate": "2018-12-04T03:28:01Z",
@@ -165,15 +165,15 @@
    "android": {
     "all": {
      "title": "FAB Mobile",
-     "score": 4.3502073,
-     "ratings": 45364,
+     "score": 4.353842,
+     "ratings": 45374,
      "reviews": 12851,
      "histogram": [
-      5885,
-      664,
-      902,
-      2132,
-      35776
+      5848,
+      668,
+      908,
+      2095,
+      35848
      ],
      "version": "3.7.98",
      "installs": "1,000,000+",
@@ -186,20 +186,20 @@
   }
  },
  "totals": {
-  "all": 19078,
+  "all": 19082,
   "ios": 2887,
-  "android": 16191,
+  "android": 16195,
   "first": "2018-12-04",
-  "last": "2026-12-29",
+  "last": "2026-12-31",
   "avg": 3.81,
   "avg_ios": 3.0,
   "avg_android": 3.96,
   "hist": [
-   4766,
-   541,
+   4767,
+   542,
    497,
    989,
-   12285
+   12287
   ],
   "hist_ios": [
    1240,
@@ -209,25 +209,25 @@
    1265
   ],
   "hist_android": [
-   3526,
-   390,
+   3527,
+   391,
    368,
    887,
-   11020
+   11022
   ],
   "sentiment": {
-   "positive": 13410,
-   "negative": 5409,
+   "positive": 13412,
+   "negative": 5411,
    "neutral": 259
   },
   "langs": [
    [
     "en",
-    15739
+    15742
    ],
    [
     "ar",
-    2945
+    2946
    ],
    [
     "es",
@@ -304,8 +304,8 @@
     10
    ]
   ],
-  "with_text": 19078,
-  "untagged": 2941
+  "with_text": 19082,
+  "untagged": 2942
  },
  "monthly": {
   "all": [
@@ -1655,16 +1655,16 @@
    },
    {
     "month": "2026-12",
-    "count": 158,
+    "count": 162,
     "avg": 3.34,
-    "neg": 64,
-    "pos": 93,
+    "neg": 66,
+    "pos": 95,
     "hist": [
-     61,
-     3,
+     62,
+     4,
      2,
      5,
-     87
+     89
     ]
    }
   ],
@@ -4375,16 +4375,16 @@
    },
    {
     "month": "2026-12",
-    "count": 109,
+    "count": 113,
     "avg": 3.34,
-    "neg": 44,
-    "pos": 64,
+    "neg": 46,
+    "pos": 66,
     "hist": [
-     41,
-     3,
+     42,
+     4,
      2,
      4,
-     59
+     61
     ]
    }
   ]
@@ -7357,13 +7357,13 @@
   {
    "key": "transfers",
    "label": "Transfers & payments",
-   "count": 1323,
-   "negative": 614,
+   "count": 1324,
+   "negative": 615,
    "positive": 668,
    "neutral": 41,
    "avg": 3.07,
    "ios": 468,
-   "android": 855,
+   "android": 856,
    "share_of_negative": 0.114,
    "monthly": {
     "ios": [
@@ -8335,8 +8335,8 @@
       5
      ],
      [
-      11,
-      8,
+      12,
+      9,
       2
      ]
     ]
@@ -9333,13 +9333,13 @@
   {
    "key": "features",
    "label": "Missing features",
-   "count": 1013,
-   "negative": 600,
+   "count": 1014,
+   "negative": 601,
    "positive": 378,
    "neutral": 35,
    "avg": 2.58,
    "ios": 374,
-   "android": 639,
+   "android": 640,
    "share_of_negative": 0.111,
    "monthly": {
     "ios": [
@@ -10311,8 +10311,8 @@
       5
      ],
      [
-      10,
-      7,
+      11,
+      8,
       3
      ]
     ]
@@ -11309,13 +11309,13 @@
   {
    "key": "cards",
    "label": "Cards",
-   "count": 811,
-   "negative": 627,
+   "count": 813,
+   "negative": 629,
    "positive": 154,
    "neutral": 30,
    "avg": 1.87,
    "ios": 295,
-   "android": 516,
+   "android": 518,
    "share_of_negative": 0.116,
    "monthly": {
     "ios": [
@@ -12287,8 +12287,8 @@
       1
      ],
      [
-      4,
-      3,
+      6,
+      5,
       1
      ]
     ]
@@ -12297,13 +12297,13 @@
   {
    "key": "fees",
    "label": "Fees & charges",
-   "count": 699,
-   "negative": 507,
+   "count": 701,
+   "negative": 509,
    "positive": 171,
    "neutral": 21,
-   "avg": 2.07,
+   "avg": 2.06,
    "ios": 227,
-   "android": 472,
+   "android": 474,
    "share_of_negative": 0.094,
    "monthly": {
     "ios": [
@@ -13275,8 +13275,8 @@
       2
      ],
      [
-      7,
-      6,
+      9,
+      8,
       1
      ]
     ]
@@ -13285,13 +13285,13 @@
   {
    "key": "branch",
    "label": "Branch & staff",
-   "count": 563,
-   "negative": 362,
+   "count": 564,
+   "negative": 363,
    "positive": 197,
    "neutral": 4,
    "avg": 2.42,
    "ios": 172,
-   "android": 391,
+   "android": 392,
    "share_of_negative": 0.067,
    "monthly": {
     "ios": [
@@ -14263,8 +14263,8 @@
       1
      ],
      [
-      7,
-      4,
+      8,
+      5,
       3
      ]
     ]
@@ -14273,13 +14273,13 @@
   {
    "key": "security",
    "label": "Security & fraud",
-   "count": 476,
-   "negative": 220,
+   "count": 477,
+   "negative": 221,
    "positive": 250,
    "neutral": 6,
    "avg": 3.1,
    "ios": 132,
-   "android": 344,
+   "android": 345,
    "share_of_negative": 0.041,
    "monthly": {
     "ios": [
@@ -15251,8 +15251,8 @@
       4
      ],
      [
-      5,
-      3,
+      6,
+      4,
       2
      ]
     ]
@@ -15261,13 +15261,13 @@
   {
    "key": "account",
    "label": "Account & onboarding",
-   "count": 458,
-   "negative": 356,
+   "count": 459,
+   "negative": 357,
    "positive": 88,
    "neutral": 14,
    "avg": 1.87,
    "ios": 125,
-   "android": 333,
+   "android": 334,
    "share_of_negative": 0.066,
    "monthly": {
     "ios": [
@@ -16239,8 +16239,8 @@
       0
      ],
      [
-      5,
-      3,
+      6,
+      4,
       2
      ]
     ]
@@ -23165,13 +23165,13 @@
   {
    "key": "smartpass",
    "label": "Smart Pass & approvals",
-   "count": 43,
-   "negative": 32,
+   "count": 44,
+   "negative": 33,
    "positive": 7,
    "neutral": 4,
    "avg": 1.86,
    "ios": 20,
-   "android": 23,
+   "android": 24,
    "share_of_negative": 0.006,
    "monthly": {
     "ios": [
@@ -24143,8 +24143,8 @@
       0
      ],
      [
-      0,
-      0,
+      1,
+      1,
       0
      ]
     ]
@@ -24911,15 +24911,15 @@
   {
    "platform": "android",
    "version": "3.7.98",
-   "count": 49,
-   "avg": 3.31,
-   "neg_share": 0.429,
+   "count": 52,
+   "avg": 3.27,
+   "neg_share": 0.442,
    "first": "2026-12-09",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "top_themes": [
-    "support",
     "features",
-    "login"
+    "support",
+    "fees"
    ]
   },
   {
@@ -25016,8 +25016,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 3649,
-   "bytes": 1906213
+   "count": 3653,
+   "bytes": 1908504
   },
   {
    "year": "2025",
@@ -25070,6 +25070,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 267922
+  "bytes": 267984
  }
 }

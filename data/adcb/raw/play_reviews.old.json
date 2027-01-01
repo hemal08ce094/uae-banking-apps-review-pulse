@@ -366013,5 +366013,21 @@
    "date": "2026-12-08"
   },
   "generation": "old"
+ },
+ {
+  "id": "play-18dc5f6d-989c-421b-b978-21866dceb649",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "the worst bank in the world",
+  "author": "Nancy Mlambo",
+  "version": "",
+  "date": "2026-12-30",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null,
+  "generation": "old"
  }
 ]

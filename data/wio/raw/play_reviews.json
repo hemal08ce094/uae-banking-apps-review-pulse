@@ -15499,7 +15499,7 @@
   "author": "Zuberi Manariyo",
   "version": "1.79.0",
   "date": "2026-12-26",
-  "votes_helpful": 0,
+  "votes_helpful": 2,
   "votes_total": null,
   "reply": {
    "body": "Thanks for the rating and feedback.",
@@ -15559,5 +15559,35 @@
    "body": "Hi Anton. We apologize for the inconvenience and frustration you've experienced. Please share your registered contact details with us via DM on any of our official social media channels so our team can look into this and assist you further.",
    "date": "2026-12-30"
   }
+ },
+ {
+  "id": "play-07e84de0-ef7c-4910-8b1b-af2d31c36027",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "I love wio Excellent experience with the Wio app and Team Wio! Their support team handled my case very professionally, reviewed everything quickly, communicated clearly, and restored full access to my account smoothly. The app itself is super clean, fast, and easy to use. Truly appreciate the great customer care and dedication—highly recommended! 5 stars!",
+  "author": "Nasir Muhammadbilal",
+  "version": "",
+  "date": "2026-12-31",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-c136ae55-f1e0-47b4-95d1-41ffbe26077e",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 1,
+  "title": "",
+  "body": "They installed a pop-up for a credit card that appears EVERY CLICK. Are you kidding me ? EVERY SINGLE ACTION ON THIS APP NOW REQUIRES ME TO CLOSE THIS DAMN POP-UP",
+  "author": "setop123",
+  "version": "1.79.0",
+  "date": "2026-12-31",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
  }
 ]

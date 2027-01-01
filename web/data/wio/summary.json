@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "months": [
   "2023-07",
   "2023-08",
@@ -44,7 +44,7 @@
   "2026-11",
   "2026-12"
  ],
- "collected": "2026-12-31",
+ "collected": "2027-01-01",
  "coverage": {
   "phase": 2,
   "text": "complete",
@@ -69,21 +69,21 @@
   "play_url": "https://play.google.com/store/apps/details?id=io.wio.retail",
   "store_rating": {
    "ios": {
-    "avg": 4.79541,
-    "count": 7361,
+    "avg": 4.79574,
+    "count": 7378,
     "version": "1.79.0"
    },
    "android": {
-    "avg": 4.5981307,
-    "count": 6507,
-    "reviews": 580,
+    "avg": 4.6060605,
+    "count": 6513,
+    "reviews": 581,
     "version": "1.79.0",
     "histogram": [
-     455,
-     13,
+     454,
+     0,
      120,
-     501,
-     5411
+     499,
+     5434
     ],
     "installs": "500,000+"
    }
@@ -93,8 +93,8 @@
     "all": {
      "trackName": "Wio Personal",
      "sellerName": "WIO BANK P.J.S.C",
-     "averageUserRating": 4.79541,
-     "userRatingCount": 7361,
+     "averageUserRating": 4.79574,
+     "userRatingCount": 7378,
      "version": "1.79.0",
      "currentVersionReleaseDate": "2026-12-18T04:29:01Z",
      "releaseDate": "2023-07-25T07:00:00Z",
@@ -111,15 +111,15 @@
    "android": {
     "all": {
      "title": "Wio Personal",
-     "score": 4.5981307,
-     "ratings": 6507,
-     "reviews": 580,
+     "score": 4.6060605,
+     "ratings": 6513,
+     "reviews": 581,
      "histogram": [
-      455,
-      13,
+      454,
+      0,
       120,
-      501,
-      5411
+      499,
+      5434
      ],
      "version": "1.79.0",
      "installs": "500,000+",
@@ -132,20 +132,20 @@
   }
  },
  "totals": {
-  "all": 1386,
+  "all": 1388,
   "ios": 518,
-  "android": 868,
+  "android": 870,
   "first": "2023-07-25",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "avg": 3.43,
   "avg_ios": 3.22,
   "avg_android": 3.56,
   "hist": [
-   444,
+   445,
    66,
    60,
    83,
-   733
+   734
   ],
   "hist_ios": [
    189,
@@ -155,21 +155,21 @@
    247
   ],
   "hist_android": [
-   255,
+   256,
    37,
    32,
    58,
-   486
+   487
   ],
   "sentiment": {
-   "positive": 841,
-   "negative": 513,
+   "positive": 842,
+   "negative": 514,
    "neutral": 32
   },
   "langs": [
    [
     "en",
-    1268
+    1270
    ],
    [
     "ar",
@@ -250,7 +250,7 @@
     5
    ]
   ],
-  "with_text": 1386,
+  "with_text": 1388,
   "untagged": 241
  },
  "monthly": {
@@ -831,16 +831,16 @@
    },
    {
     "month": "2026-12",
-    "count": 43,
-    "avg": 3.33,
-    "neg": 17,
-    "pos": 25,
+    "count": 45,
+    "avg": 3.31,
+    "neg": 18,
+    "pos": 26,
     "hist": [
-     15,
+     16,
      2,
      2,
      2,
-     22
+     23
     ]
    }
   ],
@@ -2011,16 +2011,16 @@
    },
    {
     "month": "2026-12",
-    "count": 25,
-    "avg": 3.08,
-    "neg": 11,
-    "pos": 13,
+    "count": 27,
+    "avg": 3.07,
+    "neg": 12,
+    "pos": 14,
     "hist": [
-     10,
+     11,
      1,
      2,
      1,
-     11
+     12
     ]
    }
   ]
@@ -2029,13 +2029,13 @@
   {
    "key": "usability",
    "label": "Design & usability",
-   "count": 295,
+   "count": 296,
    "negative": 34,
-   "positive": 259,
+   "positive": 260,
    "neutral": 2,
    "avg": 4.46,
    "ios": 140,
-   "android": 155,
+   "android": 156,
    "share_of_negative": 0.066,
    "monthly": {
     "ios": [
@@ -2457,9 +2457,9 @@
       1
      ],
      [
-      2,
+      3,
       0,
-      2
+      3
      ]
     ]
    }
@@ -2467,14 +2467,14 @@
   {
    "key": "support",
    "label": "Call centre & chat",
-   "count": 206,
+   "count": 207,
    "negative": 163,
-   "positive": 41,
+   "positive": 42,
    "neutral": 2,
-   "avg": 1.81,
+   "avg": 1.83,
    "ios": 103,
-   "android": 103,
-   "share_of_negative": 0.318,
+   "android": 104,
+   "share_of_negative": 0.317,
    "monthly": {
     "ios": [
      [
@@ -2895,9 +2895,9 @@
       1
      ],
      [
-      4,
+      5,
       3,
-      1
+      2
      ]
     ]
    }
@@ -3350,7 +3350,7 @@
    "avg": 1.96,
    "ios": 91,
    "android": 81,
-   "share_of_negative": 0.25,
+   "share_of_negative": 0.249,
    "monthly": {
     "ios": [
      [
@@ -3788,7 +3788,7 @@
    "avg": 2.92,
    "ios": 75,
    "android": 67,
-   "share_of_negative": 0.133,
+   "share_of_negative": 0.132,
    "monthly": {
     "ios": [
      [
@@ -4226,7 +4226,7 @@
    "avg": 2.51,
    "ios": 79,
    "android": 62,
-   "share_of_negative": 0.162,
+   "share_of_negative": 0.161,
    "monthly": {
     "ios": [
      [
@@ -4664,7 +4664,7 @@
    "avg": 1.81,
    "ios": 52,
    "android": 83,
-   "share_of_negative": 0.207,
+   "share_of_negative": 0.206,
    "monthly": {
     "ios": [
      [
@@ -5102,7 +5102,7 @@
    "avg": 2.41,
    "ios": 45,
    "android": 60,
-   "share_of_negative": 0.129,
+   "share_of_negative": 0.128,
    "monthly": {
     "ios": [
      [
@@ -5971,14 +5971,14 @@
   {
    "key": "cards",
    "label": "Cards",
-   "count": 84,
-   "negative": 44,
+   "count": 85,
+   "negative": 45,
    "positive": 38,
    "neutral": 2,
-   "avg": 2.82,
+   "avg": 2.8,
    "ios": 46,
-   "android": 38,
-   "share_of_negative": 0.086,
+   "android": 39,
+   "share_of_negative": 0.088,
    "monthly": {
     "ios": [
      [
@@ -6399,8 +6399,8 @@
       0
      ],
      [
-      0,
-      0,
+      1,
+      1,
       0
      ]
     ]
@@ -6416,7 +6416,7 @@
    "avg": 2.2,
    "ios": 41,
    "android": 34,
-   "share_of_negative": 0.096,
+   "share_of_negative": 0.095,
    "monthly": {
     "ios": [
      [
@@ -10903,7 +10903,7 @@
   "count": 1303,
   "android": 847,
   "ios": 456,
-  "rate_android": 0.976,
+  "rate_android": 0.974,
   "rate_ios": 0.88,
   "median_lag_days": 2.0,
   "by_year": {
@@ -10917,8 +10917,8 @@
   {
    "year": "2026",
    "file": "reviews/2026.json",
-   "count": 478,
-   "bytes": 277718
+   "count": 480,
+   "bytes": 278788
   },
   {
    "year": "2025",
@@ -10941,6 +10941,6 @@
  ],
  "index": {
   "file": "index.json",
-  "bytes": 20897
+  "bytes": 20927
  }
 }
