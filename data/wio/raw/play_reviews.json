@@ -15589,5 +15589,38 @@
   "votes_helpful": 0,
   "votes_total": null,
   "reply": null
+ },
+ {
+  "id": "play-e4055001-5035-4975-b977-cb0dfdf74781",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 2,
+  "title": "",
+  "body": "What is going on with Wio? For the past six months, I have not been getting cashback on my debit card anymore, and now I cannot download my statements as CSV files either.",
+  "author": "Nabil B",
+  "version": "1.79.0",
+  "date": "2027-01-01",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
+ },
+ {
+  "id": "play-52078e08-56eb-483e-a71b-a6ae3fc67855",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "amazingly flexible, easy, and powerful app ! well done, 10 ⭐",
+  "author": "J PM",
+  "version": "1.79.0",
+  "date": "2026-12-31",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "Thank you.",
+   "date": "2027-01-01"
+  }
  }
 ]

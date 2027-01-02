@@ -3078,5 +3078,19 @@
   "votes_helpful": 0,
   "votes_total": 0,
   "reply": null
+ },
+ {
+  "id": "ios-14977788370",
+  "platform": "ios",
+  "storefront": "sa",
+  "rating": 3,
+  "title": "دبي",
+  "body": "عدم القدرة على الحصول على سند التحويل و كشف الحساب اون لاين وعدم ظهور اسم المستفيد في كشف الحساب",
+  "author": "karim1443",
+  "version": "3.0.03",
+  "date": "2026-12-30",
+  "votes_helpful": 0,
+  "votes_total": 0,
+  "reply": null
  }
 ]

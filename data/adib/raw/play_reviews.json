@@ -294466,5 +294466,38 @@
    "body": "عزيزي المتعامل,\nنفتخر برضاك عن خدماتنا. نواصل العمل بجدية لإضافة مزايا وخدمات جديدة لتحسين تجربتك. في حال وجود أي استفسارات، يُرجى التواصل معنا في أي وقت!\nر.م",
    "date": "2026-12-31"
   }
+ },
+ {
+  "id": "play-1e404994-cb04-4742-be1b-b9182dd56624",
+  "platform": "android",
+  "storefront": "eg",
+  "lang": "en",
+  "rating": 5,
+  "title": "",
+  "body": "badabest",
+  "author": "Uncle Joe",
+  "version": "8.12.0",
+  "date": "2026-12-31",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": {
+   "body": "\"Dear Customer, Your feedback has brightened our day! We're committed to enriching our app experience through the addition of new features. Thank you for the star rating and valuable feedback. Don't hesitate to contact us for any assistance!\nA.H\"\n",
+   "date": "2026-12-31"
+  }
+ },
+ {
+  "id": "play-7a46809b-d2f3-4b23-a75b-45e435684199",
+  "platform": "android",
+  "storefront": "ae",
+  "lang": "ar",
+  "rating": 5,
+  "title": "",
+  "body": "👍",
+  "author": "ابو غيث",
+  "version": "",
+  "date": "2026-12-31",
+  "votes_helpful": 0,
+  "votes_total": null,
+  "reply": null
  }
 ]
